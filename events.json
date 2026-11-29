@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:03:12+00:00",
+ "updated": "2026-11-29T18:02:06+00:00",
  "events": [
   {
    "name": "Veteran's Cup - S1",
@@ -59,6 +59,54 @@
    "listAt": "2026-11-28T06:30:00Z"
   },
   {
+   "name": "Mega Evolutions ONLY Cup // FazzCup Championships",
+   "org": "",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": "Bo3",
+   "date": "2026-11-29",
+   "time": "13:15",
+   "players": 21,
+   "url": "https://play.limitlesstcg.com/tournament/6afcb394b2fccaf0272d4f28/details",
+   "bo_letto": true
+  },
+  {
+   "name": "⛩️Chadweezy95 VGC | Best Charizard User Tourney!⛩️",
+   "org": "Chadweezy95",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": null,
+   "date": "2026-11-29",
+   "time": "18:00",
+   "players": 27,
+   "url": "https://play.limitlesstcg.com/tournament/6b0a4d9ae0b5cca158bbf4aa/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Xperience Play-Monthly Champions $500 Tournament#1",
+   "org": "Xperience Play",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "$500",
+   "reg": "M-C",
+   "bo": null,
+   "date": "2026-11-29",
+   "time": "18:00",
+   "players": 43,
+   "url": "https://play.limitlesstcg.com/tournament/6ad589528a8383117e3eefe7/details",
+   "reg_letto": true
+  },
+  {
    "name": "FINISTERRAE SERIES VGC #6",
    "org": "FINISTERRAE SERIES",
    "mode": "online",
@@ -107,22 +155,6 @@
    "reg_letto": true
   },
   {
-   "name": "Mega Evolutions ONLY Cup // FazzCup Championships",
-   "org": "Fazz Cup",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": null,
-   "date": "2026-11-29",
-   "time": "13:00",
-   "players": 25,
-   "url": "https://play.limitlesstcg.com/tournament/6afcb394b2fccaf0272d4f28/details",
-   "reg_letto": true
-  },
-  {
    "name": "Extreme Speed Adios MC",
    "org": "Ewokpadawan",
    "mode": "online",
@@ -136,38 +168,6 @@
    "time": "01:07",
    "players": 13,
    "url": "https://play.limitlesstcg.com/tournament/6b050cc2ada8eea1c94d1944/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Xperience Play-Monthly Champions $500 Tournament#1",
-   "org": "Xperience Play",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": true,
-   "prize": "$500",
-   "reg": "M-C",
-   "bo": null,
-   "date": "2026-11-29",
-   "time": "18:00",
-   "players": 43,
-   "url": "https://play.limitlesstcg.com/tournament/6ad589528a8383117e3eefe7/details",
-   "reg_letto": true
-  },
-  {
-   "name": "⛩️Chadweezy95 VGC | Best Charizard User Tourney!⛩️",
-   "org": "Chadweezy95",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": null,
-   "date": "2026-11-29",
-   "time": "18:00",
-   "players": 27,
-   "url": "https://play.limitlesstcg.com/tournament/6b0a4d9ae0b5cca158bbf4aa/details",
    "reg_letto": true
   },
   {
@@ -203,6 +203,22 @@
    "reg_letto": true
   },
   {
+   "name": "Chaos League Sunday Slam #122",
+   "org": "Chaos League",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": "Bo3",
+   "date": "2026-11-29",
+   "time": "23:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b0c5e27e0b5cca158bc03d4/details",
+   "reg_letto": true
+  },
+  {
    "name": "Teeter Dance",
    "org": "Play N' Connect",
    "mode": "online",
@@ -230,7 +246,7 @@
    "bo": null,
    "date": "2026-11-30",
    "time": "03:00",
-   "players": 17,
+   "players": 24,
    "url": "https://play.limitlesstcg.com/tournament/6af17730c931f53978d9707c/details",
    "reg_letto": true
   },
@@ -342,7 +358,7 @@
    "bo": null,
    "date": "2026-12-02",
    "time": "12:00",
-   "players": 21,
+   "players": 22,
    "url": "https://play.limitlesstcg.com/tournament/6aff0e979c256f7bbd23ff05/details",
    "reg_letto": true
   },
@@ -519,7 +535,7 @@
    "bo": "Bo3",
    "date": "2026-12-04",
    "time": "19:00",
-   "players": 5,
+   "players": 6,
    "url": "https://play.limitlesstcg.com/tournament/6b0c07d0e0b5cca158bc0185/details",
    "reg_letto": true
   },
@@ -563,7 +579,7 @@
    "bo": null,
    "date": "2026-12-05",
    "time": "00:00",
-   "players": 13,
+   "players": 14,
    "url": "https://play.limitlesstcg.com/tournament/6b0a89e0e0b5cca158bbf696/details",
    "reg_letto": true
   },
@@ -579,7 +595,7 @@
    "bo": null,
    "date": "2026-12-05",
    "time": "11:00",
-   "players": 4,
+   "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6b0c21f5e0b5cca158bc0217/details",
    "reg_letto": true
   },
@@ -1034,22 +1050,6 @@
    "reg_letto": true
   },
   {
-   "name": "Make-A-Wish Team Tour",
-   "org": "WonderWorld",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-B",
-   "bo": null,
-   "date": "2026-12-26",
-   "time": "18:00",
-   "players": 150,
-   "url": "https://play.limitlesstcg.com/tournament/6a7d22852b308b6067b52844/details",
-   "reg_letto": true
-  },
-  {
    "name": "RookideeVGC Qualifier| Prize Shiny TBD",
    "org": "RookideeVGC",
    "mode": "online",
@@ -1063,6 +1063,22 @@
    "time": "18:00",
    "players": 0,
    "url": "https://play.limitlesstcg.com/tournament/6b051320ada8eea1c94d1967/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Make-A-Wish Team Tour",
+   "org": "WonderWorld",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-B",
+   "bo": null,
+   "date": "2026-12-26",
+   "time": "18:00",
+   "players": 150,
+   "url": "https://play.limitlesstcg.com/tournament/6a7d22852b308b6067b52844/details",
    "reg_letto": true
   },
   {
