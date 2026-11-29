@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:33:02+00:00",
+ "updated": "2026-11-29T20:33:10+00:00",
  "events": [
   {
    "name": "Veteran's Cup - S1",
@@ -59,7 +59,7 @@
    "listAt": "2026-11-28T06:30:00Z"
   },
   {
-   "name": "Mega Evolutions ONLY Cup // FazzCup Championships",
+   "name": "FINISTERRAE SERIES VGC #6",
    "org": "",
    "mode": "online",
    "type": "Torneo",
@@ -69,14 +69,46 @@
    "reg": "M-C",
    "bo": "Bo3",
    "date": "2026-11-29",
-   "time": "13:15",
-   "players": 21,
-   "url": "https://play.limitlesstcg.com/tournament/6afcb394b2fccaf0272d4f28/details",
+   "time": "17:00",
+   "players": 13,
+   "url": "https://play.limitlesstcg.com/tournament/6acbff3b115c12b73a5a19ad/details",
    "bo_letto": true
   },
   {
-   "name": "⛩️Chadweezy95 VGC | Best Charizard User Tourney!⛩️",
-   "org": "Chadweezy95",
+   "name": "✨👑 King's Gambit #13 | Reg M-C 👑✨",
+   "org": "",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": "Bo3",
+   "date": "2026-11-29",
+   "time": "15:00",
+   "players": 34,
+   "url": "https://play.limitlesstcg.com/tournament/6b05dd14ada8eea1c94d1d4a/details",
+   "bo_letto": true
+  },
+  {
+   "name": "League Challenge -  Zatu Card Shop",
+   "org": "Pokegiohorganization",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": "Bo3",
+   "date": "2026-11-29",
+   "time": "21:15",
+   "players": null,
+   "url": "https://play.limitlesstcg.com/tournament/6b0c814de0b5cca158bc04b0/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Women's League VGC #22",
+   "org": "The Underground",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
@@ -85,9 +117,9 @@
    "reg": "M-C",
    "bo": null,
    "date": "2026-11-29",
-   "time": "18:00",
-   "players": 27,
-   "url": "https://play.limitlesstcg.com/tournament/6b0a4d9ae0b5cca158bbf4aa/details",
+   "time": "21:00",
+   "players": 5,
+   "url": "https://play.limitlesstcg.com/tournament/6ae78cedae67092a40740d51/details",
    "reg_letto": true
   },
   {
@@ -107,8 +139,8 @@
    "reg_letto": true
   },
   {
-   "name": "FINISTERRAE SERIES VGC #6",
-   "org": "FINISTERRAE SERIES",
+   "name": "⛩️Chadweezy95 VGC | Best Charizard User Tourney!⛩️",
+   "org": "Chadweezy95",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
@@ -117,25 +149,9 @@
    "reg": "M-C",
    "bo": null,
    "date": "2026-11-29",
-   "time": "17:00",
-   "players": 13,
-   "url": "https://play.limitlesstcg.com/tournament/6acbff3b115c12b73a5a19ad/details",
-   "reg_letto": true
-  },
-  {
-   "name": "✨👑 King's Gambit #13 | Reg M-C 👑✨",
-   "org": "Astral Community",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": null,
-   "date": "2026-11-29",
-   "time": "15:00",
-   "players": 37,
-   "url": "https://play.limitlesstcg.com/tournament/6b05dd14ada8eea1c94d1d4a/details",
+   "time": "18:00",
+   "players": 27,
+   "url": "https://play.limitlesstcg.com/tournament/6b0a4d9ae0b5cca158bbf4aa/details",
    "reg_letto": true
   },
   {
@@ -171,22 +187,6 @@
    "reg_letto": true
   },
   {
-   "name": "Women's League VGC #22",
-   "org": "The Underground",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": null,
-   "date": "2026-11-29",
-   "time": "21:00",
-   "players": 5,
-   "url": "https://play.limitlesstcg.com/tournament/6ae78cedae67092a40740d51/details",
-   "reg_letto": true
-  },
-  {
    "name": "biffpipp’s Battle Frontier - Reg M-C Invitational",
    "org": "biffpipp's Battle Frontier",
    "mode": "online",
@@ -214,7 +214,7 @@
    "bo": "Bo3",
    "date": "2026-11-29",
    "time": "23:00",
-   "players": 0,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b0c5e27e0b5cca158bc03d4/details",
    "reg_letto": true
   },
@@ -246,7 +246,7 @@
    "bo": null,
    "date": "2026-11-30",
    "time": "03:00",
-   "players": 24,
+   "players": 28,
    "url": "https://play.limitlesstcg.com/tournament/6af17730c931f53978d9707c/details",
    "reg_letto": true
   },
@@ -358,7 +358,7 @@
    "bo": null,
    "date": "2026-12-02",
    "time": "12:00",
-   "players": 22,
+   "players": 23,
    "url": "https://play.limitlesstcg.com/tournament/6aff0e979c256f7bbd23ff05/details",
    "reg_letto": true
   },
@@ -374,7 +374,7 @@
    "bo": null,
    "date": "2026-12-02",
    "time": "19:00",
-   "players": 3,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6afd9c84ee43ef7891477ea1/details",
    "reg_letto": true
   },
@@ -579,7 +579,7 @@
    "bo": null,
    "date": "2026-12-05",
    "time": "00:00",
-   "players": 14,
+   "players": 15,
    "url": "https://play.limitlesstcg.com/tournament/6b0a89e0e0b5cca158bbf696/details",
    "reg_letto": true
   },
@@ -661,6 +661,22 @@
    "time": "02:00",
    "players": 1,
    "url": "https://play.limitlesstcg.com/tournament/6b03b1a3e0b5cca158bbb8d3/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Hanta Cup #1",
+   "org": "Evaperio",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": "Bo3",
+   "date": "2026-12-06",
+   "time": "10:00",
+   "players": 1,
+   "url": "https://play.limitlesstcg.com/tournament/6af7a126ee43ef7891473d15/details",
    "reg_letto": true
   },
   {
