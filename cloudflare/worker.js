@@ -137,7 +137,7 @@ function contaChiavi(g) {
 
 
 // ======================= ARGOMENTI FIREBASE =======================
-const VERSIONE = "2026-11-22d";
+const VERSIONE = "2026-11-29o";
 const MAX_CHIAMATE = 40;     // chiamate a Google per messaggio della coda (il limite del piano gratuito e' 50 per esecuzione, con GET e firma ne servono altre 2)
 const PARALLELE = 6;
 const MAX_CONTINUAZIONI = 10;
@@ -864,6 +864,13 @@ async function autoGiro(env) {
   if (JSON.stringify(s) !== prima) await autoSalva(env, s);   // si scrive solo se e' cambiato qualcosa
 }
 
+// Siti da cui il browser puo' scrivere iscrizioni, like, visite e segnalazioni.
+const ORIGINI_SITO = ["https://rakings.github.io"];
+function originePermessa(env, o) {
+  const extra = String(env.ORIGINI_PERMESSE || "").split(",").map(x => x.trim()).filter(Boolean);
+  return ORIGINI_SITO.concat(extra).includes(o);
+}
+
 export default {
   async fetch(req, env) {
     const cors = {
@@ -876,6 +883,16 @@ export default {
     if (req.method === "OPTIONS") return new Response(null, { headers: cors });
     const url = new URL(req.url);
     const admin = () => env.ADMIN_TOKEN && req.headers.get("Authorization") === "Bearer " + env.ADMIN_TOKEN;
+
+    // ORIGINE (2026-11-29o): le scritture pubbliche dal browser (iscrizione, like, visite, segnalazioni) si accettano solo dal sito.
+    // Si rifiuta SOLO chi arriva con l'etichetta Origin di un ALTRO sito: le richieste senza Origin (flussi GitHub, script,
+    // browser che non la mettono) passano come prima. Admin, partner e Twitch/YouTube (/admin/, /partner/, /auto/, /remove) non cambiano.
+    // Per aggiungere un indirizzo: variabile ORIGINI_PERMESSE su Cloudflare, separati da virgola (facoltativa).
+    if (req.method === "POST") {
+      const origine = req.headers.get("Origin");
+      const libero = /^\/(admin|partner|auto)\//.test(url.pathname) || url.pathname === "/remove";
+      if (origine && !libero && !originePermessa(env, origine)) return out({ error: "origine non permessa" }, 403);
+    }
 
     if (url.pathname === "/partner/stato" || url.pathname === "/partner/invia" || url.pathname === "/partner/statistiche") return partnerRoute(req, env, url, out);
     if (url.pathname === "/like" || url.pathname === "/like/conteggi") {
