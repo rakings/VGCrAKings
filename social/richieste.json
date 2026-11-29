@@ -5,6 +5,30 @@
  ],
  "richieste": [
   {
+   "id": "sto-247250579",
+   "v": 3,
+   "tipo": "storia",
+   "storia": true,
+   "rif": 0,
+   "creata": "2026-11-29T19:30:31Z",
+   "titolo": "Storia: Koen van Cann vince",
+   "sotto": "2027 Stuttgart Pokémon VGC Regional Championships",
+   "img": "social/img/sto-247250579.jpg",
+   "link": "https://rakings.github.io/VGCrAKings/#stats-reg-1000090",
+   "ig": {
+    "stato": "da approvare",
+    "testo": "Tag:"
+   },
+   "x": {
+    "stato": "da approvare",
+    "testo": "🏆 Koen van Cann (NL) wins 2027 Stuttgart Pokémon VGC Regional Championships!\nTop 8: 2nd Frederik Nielsen, 3rd Antoine Guyader, 4th Federico Camporesi, 5th Luca Ceribelli, 6th Matteo Ghisini\nTeams and results in the app 👇\nhttps://rakings.github.io/VGCrAKings/#stats-reg-1000090\n#PokemonChampions #VGC"
+   },
+   "yt": {
+    "stato": "da approvare",
+    "testo": "Tag #Shorts"
+   }
+  },
+  {
    "id": "reg-33661298",
    "v": 3,
    "tipo": "regionale",
@@ -162,7 +186,8 @@
   "sto-133445398",
   "sto-150574390",
   "mon-202648",
-  "reg-33661298"
+  "reg-33661298",
+  "sto-247250579"
  ],
  "tornei_dal": "2026-11-16T07:51:42Z",
  "storie_dal": "2026-11-16T08:29:54Z",
