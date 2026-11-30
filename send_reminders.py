@@ -2,7 +2,7 @@
 """Promemoria circa un'ora prima dell'inizio dei tornei con orario noto.
 Legge solo events.json (nessuna richiesta ad altri siti) e scrive su ntfy.sh nei canali PREFISSO-categoria-1h."""
 import json, os, urllib.request, urllib.error
-from update_events import sito_url
+from update_events import sito_url, card_url, con_premi
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
@@ -43,7 +43,7 @@ def tipo(e):
     if e.get("mode") == "live" or "lega" in (e.get("type") or "").lower() or e.get("local") is True:
         return "Torneo locale"
     if e.get("cash") is True:
-        return "Money tournament"
+        return "Torneo con premi"
     return "Torneo online"
 
 def messaggio(e, start, now):
@@ -156,7 +156,8 @@ def main():
             continue
         try:
             titolo, testo = messaggio(e, start, now)
-            deliver_union(topics, titolo, testo, e.get("signup") or e.get("url") or sito_url(topics[0]))
+            # tornei con premi: il tocco apre la scheda del torneo in rAKings (vedi con_premi in update_events.py)
+            deliver_union(topics, titolo, testo, card_url(e) if con_premi(e) else (e.get("signup") or e.get("url") or sito_url(topics[0])))
             sent[key] = start.isoformat()
             print("Promemoria:", e["name"], topics)
         except Exception as ex:

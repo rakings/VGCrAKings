@@ -2,10 +2,10 @@
     <string name="w_tornei">大会</string>
     <string name="w_cp">CP bar</string>
     <string name="w_bk">掲示板</string>
-    <string name="d_tornei">次のVR・リージョナル・賞金付き大会</string>
+    <string name="d_tornei">次のVR・リージョナル・賞品付き大会</string>
     <string name="d_cp">選んだプレイヤーとCPランキング</string>
     <string name="d_bk">最新のお知らせ</string>
-    <string name="money">賞金付き大会</string>
+    <string name="money">賞品付き大会</string>
     <string name="vr">Victory Road</string>
     <string name="reg">リージョナル</string>
     <string name="intl">インターナショナル</string>
@@ -68,7 +68,7 @@
     <string name="cal_prec">前の月</string>
     <string name="cal_succ">次の月</string>
     <string name="cal_on">オンライン</string>
-    <string name="cal_mo">賞金</string>
+    <string name="cal_mo">賞品</string>
     <string name="cal_vr">Victory Road</string>
     <string name="cal_gc">Global Ch.</string>
     <string name="cal_rg">地域大会</string>
@@ -76,7 +76,7 @@
     <string name="cal_in">国際大会</string>
     <string name="cal_ww">世界大会</string>
     <string name="cfg_cal_tipi">表示する内容</string>
-    <string name="cfg_cal_fissi">賞金大会・Victory Road・地域大会は常に表示されます。</string>
+    <string name="cfg_cal_fissi">賞品付き大会・Victory Road・地域大会は常に表示されます。</string>
     <string name="cfg_cal_lun">週の始まり</string>
     <string name="cfg_lunedi">月曜日</string>
     <string name="cfg_domenica">日曜日</string>

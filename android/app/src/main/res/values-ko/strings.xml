@@ -2,10 +2,10 @@
     <string name="w_tornei">대회</string>
     <string name="w_cp">CP bar</string>
     <string name="w_bk">게시판</string>
-    <string name="d_tornei">다음 VR, 리저널, 상금 대회</string>
+    <string name="d_tornei">다음 VR, 리저널, 상품 있는 대회</string>
     <string name="d_cp">내 플레이어와 CP 순위</string>
     <string name="d_bk">최신 공지</string>
-    <string name="money">상금 대회</string>
+    <string name="money">상품 있는 대회</string>
     <string name="vr">Victory Road</string>
     <string name="reg">리저널</string>
     <string name="intl">인터내셔널</string>
@@ -68,7 +68,7 @@
     <string name="cal_prec">이전 달</string>
     <string name="cal_succ">다음 달</string>
     <string name="cal_on">온라인</string>
-    <string name="cal_mo">상금</string>
+    <string name="cal_mo">상품</string>
     <string name="cal_vr">Victory Road</string>
     <string name="cal_gc">Global Ch.</string>
     <string name="cal_rg">지역 대회</string>
@@ -76,7 +76,7 @@
     <string name="cal_in">국제 대회</string>
     <string name="cal_ww">월드</string>
     <string name="cfg_cal_tipi">표시할 항목</string>
-    <string name="cfg_cal_fissi">상금 대회, Victory Road, 지역 대회는 항상 표시됩니다.</string>
+    <string name="cfg_cal_fissi">상품 있는 대회, Victory Road, 지역 대회는 항상 표시됩니다.</string>
     <string name="cfg_cal_lun">한 주의 시작</string>
     <string name="cfg_lunedi">월요일</string>
     <string name="cfg_domenica">일요일</string>

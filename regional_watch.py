@@ -150,7 +150,7 @@ def check():
             title = "Regionali: orario iscrizioni aggiornato" if changed else "Regionali: iscrizioni annunciate"
             body = "%s\nApertura iscrizioni: %s (ora italiana)" % (clean(e["name"]), it_time(e["opens"]))
             try:
-                ue.deliver(TOPIC, title, body, e["link"])
+                ue.deliver(TOPIC, title, body, ue.sito_url(TOPIC))   # tocco: sezione Regionali di rAKings (regola Google sui tornei con premi)
                 log("regional_watch: annuncio inviato:", clean(e["name"]))
             except Exception as ex:
                 log("regional_watch: annuncio non inviato:", ex)
@@ -276,14 +276,14 @@ def vr_check(st, cur):
                 prima = bool((s.get("waves") or []) or rk9)
                 titolo = "Regionali: nuova wave di iscrizioni" if prima else "Regionali: iscrizioni annunciate"
                 try:
-                    ue.deliver(TOPIC, titolo, "%s\nApertura iscrizioni: %s (ora italiana)" % (nome, it_time(d)), e.get("link") or LIST_URL)
+                    ue.deliver(TOPIC, titolo, "%s\nApertura iscrizioni: %s (ora italiana)" % (nome, it_time(d)), ue.sito_url(TOPIC))
                     log("regional_watch: VR, %s -> %s %s" % (titolo, nome, d.isoformat()))
                 except Exception as ex:
                     log("regional_watch: avviso VR non inviato:", ex)
                     r["aperture"] = [x for x in r["aperture"] if x != d]   # si riprova al giro dopo
             if r["sorpresa"] > (s.get("sorpresa") or 0) and r["stato"] == "open":
                 try:
-                    ue.deliver(TOPIC, "Regionali: nuovi posti disponibili", "%s\nSi sono liberati posti: iscrizioni di nuovo aperte" % nome, e.get("link") or LIST_URL)
+                    ue.deliver(TOPIC, "Regionali: nuovi posti disponibili", "%s\nSi sono liberati posti: iscrizioni di nuovo aperte" % nome, ue.sito_url(TOPIC))
                     log("regional_watch: VR, nuovi posti ->", nome)
                 except Exception as ex:
                     log("regional_watch: avviso VR non inviato:", ex)
@@ -338,7 +338,7 @@ def timer():
         else:
             title, body = "Iscrizioni aperte ora", "%s\nApertura prevista alle %s (ora italiana)" % (s.get("name"), hhmm)
         try:
-            ue.deliver(TOPIC, title, body, s.get("link") or LIST_URL)
+            ue.deliver(TOPIC, title, body, ue.sito_url(TOPIC))
             log("regional_watch: %s -> %s" % (title, s.get("name")))
         except Exception as ex:
             log("regional_watch: avviso non inviato:", ex)

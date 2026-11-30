@@ -538,9 +538,9 @@ def candidates(e):
     low = ((e.get("name") or "") + " " + (e.get("org") or "")).lower()
     opened = bool(e.get("signup")) or "limitlesstcg.com" in (e.get("url") or "")
     if e.get("mode") == "online" and e.get("cash") is True:
-        out.append(("money", "new", "Money tournament"))
+        out.append(("money", "new", "Torneo con premi"))
         if (e.get("players") or 0) > 33:
-            out.append(("money33", "big", "Money tournament (oltre 33 iscritti)"))
+            out.append(("money33", "big", "Torneo con premi (oltre 33 iscritti)"))
     if e.get("type") == "Global Challenge":
         out.append(("gc", "new", "Global Challenge"))
     if e.get("mode") == "regional":
@@ -574,6 +574,27 @@ def sito_url(topic=""):
     if not base.startswith("http"):
         base = SITO_DEFAULT          # se la variabile SITE_URL manca, il collegamento resta comunque valido
     return base + "/" + ("#" + SEZIONI[topic] if topic in SEZIONI else "")
+
+def eh(u):
+    """Stesso codice corto del sito (eh() in index.html) per aprire la scheda di un torneo: #e=..."""
+    h = 5381
+    b = (u or "").encode("utf-16-le")
+    for i in range(0, len(b), 2):
+        h = (h * 33 + (b[i] | (b[i + 1] << 8))) & 0xFFFFFFFF
+    s, a = "", "0123456789abcdefghijklmnopqrstuvwxyz"
+    while True:
+        h, r = divmod(h, 36)
+        s = a[r] + s
+        if not h:
+            return s
+
+# Tornei con premi (2026-11-30, regola di Google sui tornei a soldi veri): il tocco sulla notifica apre la scheda del torneo
+# dentro rAKings, non la pagina d'iscrizione esterna. Dalla scheda, sul sito c'e' «Iscriviti», nell'app del Play Store «Pagina del torneo».
+def con_premi(e):
+    return e.get("cash") is True or e.get("mode") == "regional" or e.get("org") == "Victory Road"
+
+def card_url(e, topic=""):
+    return sito_url(topic).split("#")[0] + "#e=" + eh(e.get("url")) if e.get("url") else sito_url(topic)
 
 def say(topic, title, body, click):
     head = {"Title": title.encode("ascii", "ignore").decode(), "Tags": "trophy"}
@@ -1026,7 +1047,8 @@ def notify_all(events):
                     if e.get("where") and topic == "locali":
                         quando += " - " + e["where"]
                     extra = (" - iscrizioni fino al " + e["regClose"]) if e.get("regClose") else ""
-                    deliver(topic, title, "%s\n%s%s" % (e["name"], quando, extra), e.get("signup") or e.get("url") or sito_url(topic))
+                    click = card_url(e, topic) if con_premi(e) else (e.get("signup") or e.get("url") or sito_url(topic))
+                    deliver(topic, title, "%s\n%s%s" % (e["name"], quando, extra), click)
             print("Avvisi inviati su %s: %d" % (topic, len(items)))
         except Exception as ex:
             print("Avviso non inviato su %s: %s" % (topic, ex))

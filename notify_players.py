@@ -460,7 +460,7 @@ def main():
                 ue.deliver(TOPIC, "Player in evidenza: %s" % x["pl"], "%s a %s%s" % (place(x["p"]), x["t"], (" (%s)" % x["d"]) if x.get("d") else ""),
                            ue.sito_url(TOPIC))   # il tocco apre la sezione Italiani dell'app (prima portava fuori, su Limitless)
         for nome, link, ev in ann:
-            ue.deliver_multi(["vrreg", "vr"], "Victory Road: iscrizioni aperte", "%s\n%s" % (nome, dataita(ev)), link)  # chi ha attivo "Victory Road" o la casella dedicata: un solo avviso
+            ue.deliver_multi(["vrreg", "vr"], "Victory Road: iscrizioni aperte", "%s\n%s" % (nome, dataita(ev)), ue.sito_url("vr"))  # chi ha attivo "Victory Road" o la casella dedicata: un solo avviso
         for pl, ev, link in vr_new:
             data = vr_page(link)
             art = vr_article(ev, link, data)

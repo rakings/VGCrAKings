@@ -2,10 +2,10 @@
     <string name="w_tornei">Tournois</string>
     <string name="w_cp">CP bar</string>
     <string name="w_bk">Tableau</string>
-    <string name="d_tornei">Prochains VR, Régionaux et money tournaments</string>
+    <string name="d_tornei">Prochains VR, Régionaux et tournois avec prix</string>
     <string name="d_cp">Ton joueur et le classement CP</string>
     <string name="d_bk">Dernières annonces</string>
-    <string name="money">Money tournament</string>
+    <string name="money">Tournoi avec prix</string>
     <string name="vr">Victory Road</string>
     <string name="reg">Régional</string>
     <string name="intl">International</string>
@@ -68,7 +68,7 @@
     <string name="cal_prec">Mois précédent</string>
     <string name="cal_succ">Mois suivant</string>
     <string name="cal_on">Online</string>
-    <string name="cal_mo">Money</string>
+    <string name="cal_mo">Prix</string>
     <string name="cal_vr">Victory Road</string>
     <string name="cal_gc">Global Ch.</string>
     <string name="cal_rg">Régional</string>
@@ -76,7 +76,7 @@
     <string name="cal_in">Internat.</string>
     <string name="cal_ww">Mondial</string>
     <string name="cfg_cal_tipi">Quoi afficher</string>
-    <string name="cfg_cal_fissi">Les money tournaments, Victory Road et Régionaux sont toujours affichés.</string>
+    <string name="cfg_cal_fissi">Les tournois avec prix, Victory Road et Régionaux sont toujours affichés.</string>
     <string name="cfg_cal_lun">La semaine commence le</string>
     <string name="cfg_lunedi">Lundi</string>
     <string name="cfg_domenica">Dimanche</string>

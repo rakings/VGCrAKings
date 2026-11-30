@@ -130,7 +130,7 @@ def main():
         e["_p"] = premio_testo(e)
         e["_v"] = valore_eur(e["_p"]) or valore_eur(e.get("name"))
     mon.sort(key=lambda e: (e["_v"] is None, -(e["_v"] or 0), e["date"]))
-    money = [{"p": e["_p"], "n": e["name"], "d": e["date"], "t": e.get("time") or "", "u": SITO + "#e=" + eh(e["url"])} for e in mon[:6] if e.get("url")]
+    money = [{"p": e["_p"] if re.search(r"\d", e["_p"] or "") else "🏆", "n": e["name"], "d": e["date"], "t": e.get("time") or "", "u": SITO + "#e=" + eh(e["url"])} for e in mon[:6] if e.get("url")]
 
     cp = {}
     try:
