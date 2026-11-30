@@ -5,6 +5,35 @@
  ],
  "richieste": [
   {
+   "id": "mon-202649",
+   "v": 3,
+   "tipo": "money",
+   "rif": 0,
+   "creata": "2026-11-30T07:30:31Z",
+   "titolo": "Money tournament · 30 nov – 6 dic",
+   "sotto": "6 tornei, dal premio piu' alto",
+   "img": "social/img/mon-202649-1.jpg",
+   "imgs": [
+    "social/img/mon-202649-1.jpg",
+    "social/img/mon-202649-2.jpg",
+    "social/img/mon-202649-3.jpg",
+    "social/img/mon-202649-4.jpg"
+   ],
+   "link": "https://rakings.github.io/VGCrAKings/#online",
+   "ig": {
+    "stato": "da approvare",
+    "testo": "💰 Pokémon VGC money tournaments this week · Nov 30 – Dec 6\n\n1. 50€ · Torre Lotta Cup #5 50€ Amazon Gift Cards (Sat Dec 5 · 14:00 CET)\n2. $50 · Friday Fight Night 84! $50 Prize & Team Report (Sat Dec 5 · 00:00 CET)\n3. $20 · Fort Tournaments REGULATION M-D $20+ SHINY (Sat Dec 5 · 11:00 CET)\n4. $10 · Mons at Noon - #1 - $10 Prize! (Thu Dec 3 · 19:00 CET)\n5. Cash · Amyverse VGC Champions Arena #21 Cash Prize! (Mon Nov 30 · 20:00 CET)\n6. Cash · Amyverse VGC Arena Reg. M-D Special Cash Prize! (Thu Dec 3 · 20:00 CET)\n\n🔖 Save it for the week and share it with your teammates.\nSign-ups and reminders: rAKings VGC app, link in bio 📲\n\n#PokemonChampions #VGC #PokemonVGC #MoneyTournament #Pokemon"
+   },
+   "x": {
+    "stato": "da approvare",
+    "testo": "💰 Money tournaments of the week (Nov 30 – Dec 6)\n1) 50€ Torre Lotta Cup #5 50€ Amazon Gift Cards\n2) $50 Friday Fight Night 84! $50 Prize & Team…\n3) $20 Fort Tournaments REGULATION M-D $20+…\nAll of them in the app 👇\nhttps://rakings.github.io/VGCrAKings/#online\n#PokemonChampions #VGC"
+   },
+   "yt": {
+    "stato": "da approvare",
+    "testo": "💰 Pokémon VGC money tournaments this week · Nov 30 – Dec 6 #Shorts"
+   }
+  },
+  {
    "id": "sto-247250579",
    "v": 3,
    "tipo": "storia",
@@ -189,7 +218,8 @@
   "sto-150574390",
   "mon-202648",
   "reg-33661298",
-  "sto-247250579"
+  "sto-247250579",
+  "mon-202649"
  ],
  "tornei_dal": "2026-11-16T07:51:42Z",
  "storie_dal": "2026-11-16T08:29:54Z",
