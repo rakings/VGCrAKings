@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:32:58+00:00",
+ "updated": "2026-11-30T17:02:56+00:00",
  "events": [
   {
    "name": "Veteran's Cup - S1",
@@ -61,7 +61,7 @@
    "bo": null,
    "date": "2026-11-30",
    "time": "20:00",
-   "players": 25,
+   "players": 37,
    "url": "https://play.limitlesstcg.com/tournament/6b050886ada8eea1c94d1935/details",
    "reg_letto": true
   },
@@ -77,7 +77,7 @@
    "bo": null,
    "date": "2026-11-30",
    "time": "23:00",
-   "players": 16,
+   "players": 18,
    "url": "https://play.limitlesstcg.com/tournament/6ac16db585920e4d25363415/details",
    "reg_letto": true
   },
@@ -93,7 +93,7 @@
    "bo": "Bo1",
    "date": "2026-12-01",
    "time": "00:00",
-   "players": 9,
+   "players": 16,
    "url": "https://play.limitlesstcg.com/tournament/6b0d5f67ada8eea1c94d5f55/details",
    "reg_letto": true
   },
@@ -141,7 +141,7 @@
    "bo": null,
    "date": "2026-12-01",
    "time": "17:30",
-   "players": 4,
+   "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6b06a635e0b5cca158bbd108/details",
    "reg_letto": true
   },
@@ -173,7 +173,7 @@
    "bo": null,
    "date": "2026-12-02",
    "time": "12:00",
-   "players": 34,
+   "players": 35,
    "url": "https://play.limitlesstcg.com/tournament/6aff0e979c256f7bbd23ff05/details",
    "reg_letto": true
   },
@@ -189,7 +189,7 @@
    "bo": null,
    "date": "2026-12-02",
    "time": "17:00",
-   "players": 3,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b0666d0e0b5cca158bbd01d/details",
    "reg_letto": true
   },
@@ -205,7 +205,7 @@
    "bo": "Bo3",
    "date": "2026-12-02",
    "time": "19:00",
-   "players": 11,
+   "players": 16,
    "url": "https://play.limitlesstcg.com/tournament/6ad8f1978a8383117e3f0c28/details",
    "reg_letto": true
   },
@@ -226,7 +226,7 @@
    "reg_letto": true
   },
   {
-   "name": "Chilled Beans - Regulation M-D VGC Testfire",
+   "name": "Chilled Beans - M-D VGC Testfire 4x Heatran Prizes",
    "org": "Bean Battles",
    "mode": "online",
    "type": "Torneo",
@@ -253,7 +253,7 @@
    "bo": "Bo3",
    "date": "2026-12-03",
    "time": "02:00",
-   "players": 3,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b0ccc55ada8eea1c94d5c33/details",
    "reg_letto": true
   },
@@ -317,7 +317,7 @@
    "bo": null,
    "date": "2026-12-03",
    "time": "19:30",
-   "players": 12,
+   "players": 13,
    "url": "https://play.limitlesstcg.com/tournament/6ad7442e8a8383117e3efee1/details",
    "reg_letto": true
   },
@@ -458,8 +458,24 @@
    "bo": null,
    "date": "2026-12-05",
    "time": "00:00",
-   "players": 21,
+   "players": 24,
    "url": "https://play.limitlesstcg.com/tournament/6b0a89e0e0b5cca158bbf696/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Floette Champions Cheese #03 - Regulation M-D",
+   "org": "Floette Supremacy",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo1",
+   "date": "2026-12-05",
+   "time": "00:00",
+   "players": 2,
+   "url": "https://play.limitlesstcg.com/tournament/6b0d85f4ada8eea1c94d5ff7/details",
    "reg_letto": true
   },
   {
@@ -474,7 +490,7 @@
    "bo": null,
    "date": "2026-12-05",
    "time": "11:00",
-   "players": 7,
+   "players": 8,
    "url": "https://play.limitlesstcg.com/tournament/6b0c21f5e0b5cca158bc0217/details",
    "reg_letto": true
   },
@@ -602,7 +618,7 @@
    "bo": "Bo1",
    "date": "2026-12-06",
    "time": "14:30",
-   "players": 0,
+   "players": 8,
    "url": "https://play.limitlesstcg.com/tournament/6b0d71a9ada8eea1c94d5fa8/details",
    "reg_letto": true
   },
@@ -746,7 +762,7 @@
    "bo": "Bo3",
    "date": "2026-12-10",
    "time": "00:00",
-   "players": 0,
+   "players": 1,
    "url": "https://play.limitlesstcg.com/tournament/6b0cd4e8e0b5cca158bc07f1/details",
    "reg_letto": true
   },
@@ -843,7 +859,7 @@
    "bo": null,
    "date": "2026-12-12",
    "time": "10:00",
-   "players": 30,
+   "players": 31,
    "url": "https://play.limitlesstcg.com/tournament/6af9f938b2fccaf0272d3610/details",
    "reg_letto": true
   },
