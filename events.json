@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T10:32:46+00:00",
+ "updated": "2026-11-30T12:03:05+00:00",
  "events": [
   {
    "name": "Veteran's Cup - S1",
@@ -61,7 +61,7 @@
    "bo": null,
    "date": "2026-11-30",
    "time": "20:00",
-   "players": 16,
+   "players": 17,
    "url": "https://play.limitlesstcg.com/tournament/6b050886ada8eea1c94d1935/details",
    "reg_letto": true
   },
@@ -77,8 +77,24 @@
    "bo": null,
    "date": "2026-11-30",
    "time": "23:00",
-   "players": 13,
+   "players": 14,
    "url": "https://play.limitlesstcg.com/tournament/6ac16db585920e4d25363415/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Intimidators Champions Challenge #57 REG M-C",
+   "org": "INTIMIDATORS VGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": "Bo1",
+   "date": "2026-12-01",
+   "time": "00:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b0d5f67ada8eea1c94d5f55/details",
    "reg_letto": true
   },
   {
@@ -109,7 +125,7 @@
    "bo": "Bo3",
    "date": "2026-12-01",
    "time": "13:00",
-   "players": 3,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b0cc242e0b5cca158bc06e5/details",
    "reg_letto": true
   },
@@ -178,6 +194,22 @@
    "reg_letto": true
   },
   {
+   "name": "Chilled Beans - Regulation M-D VGC Testfire",
+   "org": "Bean Battles",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": null,
+   "date": "2026-12-02",
+   "time": "19:00",
+   "players": 5,
+   "url": "https://play.limitlesstcg.com/tournament/6afd9c84ee43ef7891477ea1/details",
+   "reg_letto": true
+  },
+  {
    "name": "Hatterene Series Weekly #14 2027 - 7PM UTC - M-D",
    "org": "Hatterene Series",
    "mode": "online",
@@ -207,22 +239,6 @@
    "time": "19:00",
    "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6ad8f1978a8383117e3f0c28/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Chilled Beans - Regulation M-D VGC Testfire",
-   "org": "Bean Battles",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": null,
-   "date": "2026-12-02",
-   "time": "19:00",
-   "players": 5,
-   "url": "https://play.limitlesstcg.com/tournament/6afd9c84ee43ef7891477ea1/details",
    "reg_letto": true
   },
   {
@@ -258,22 +274,6 @@
    "reg_letto": true
   },
   {
-   "name": "Mons at Noon - #1 - $10 Prize!",
-   "org": "Cards At Night",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": true,
-   "prize": "$10",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-03",
-   "time": "19:00",
-   "players": 1,
-   "url": "https://play.limitlesstcg.com/tournament/6b0ce453ada8eea1c94d5d7f/details",
-   "reg_letto": true
-  },
-  {
    "name": "VGC Gemeinde Showdown #15",
    "org": "VGC Gemeinde",
    "mode": "online",
@@ -287,6 +287,22 @@
    "time": "19:00",
    "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6ab2b515e905c1db68747d6a/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Mons at Noon - #1 - $10 Prize!",
+   "org": "Cards At Night",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "$10",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "players": 1,
+   "url": "https://play.limitlesstcg.com/tournament/6b0ce453ada8eea1c94d5d7f/details",
    "reg_letto": true
   },
   {
@@ -322,22 +338,6 @@
    "reg_letto": true
   },
   {
-   "name": "🇧🇷 Hit Break #11 | Pokémon Champions",
-   "org": "Hit Legends TCG",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": null,
-   "date": "2026-12-04",
-   "time": "01:00",
-   "players": 0,
-   "url": "https://play.limitlesstcg.com/tournament/6b0a0021ada8eea1c94d42cc/details",
-   "reg_letto": true
-  },
-  {
    "name": "Talon's FIGHT CLUB #112 POKEMON CHAMPIONS REG M-D",
    "org": "TalonMasterJ",
    "mode": "online",
@@ -351,6 +351,22 @@
    "time": "01:00",
    "players": 0,
    "url": "https://play.limitlesstcg.com/tournament/6ad8ecc3115c12b73a5a905e/details",
+   "reg_letto": true
+  },
+  {
+   "name": "🇧🇷 Hit Break #11 | Pokémon Champions",
+   "org": "Hit Legends TCG",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": null,
+   "date": "2026-12-04",
+   "time": "01:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b0a0021ada8eea1c94d42cc/details",
    "reg_letto": true
   },
   {
@@ -1036,7 +1052,7 @@
    "bo": null,
    "date": "2026-12-19",
    "time": "18:00",
-   "players": 1,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b01d2d5ada8eea1c94cfb1b/details",
    "reg_letto": true
   },
