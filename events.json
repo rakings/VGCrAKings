@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:33:10+00:00",
+ "updated": "2026-11-30T05:32:51+00:00",
  "events": [
   {
    "name": "Veteran's Cup - S1",
@@ -32,38 +32,6 @@
    "players": 45,
    "url": "https://play.limitlesstcg.com/tournament/6b036e63ada8eea1c94d07c5/details",
    "reg_letto": true
-  },
-  {
-   "name": "League Challenge -  Zatu Card Shop",
-   "org": "",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": "Bo3",
-   "date": "2026-11-29",
-   "time": "21:15",
-   "players": 32,
-   "url": "https://play.limitlesstcg.com/tournament/6b0c814de0b5cca158bc04b0/details",
-   "bo_letto": true
-  },
-  {
-   "name": "Women's League VGC #22",
-   "org": "",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": "Bo3",
-   "date": "2026-11-29",
-   "time": "21:00",
-   "players": 3,
-   "url": "https://play.limitlesstcg.com/tournament/6ae78cedae67092a40740d51/details",
-   "bo_letto": true
   },
   {
    "name": "Extreme Speed Adios MC",
@@ -114,22 +82,6 @@
    "reg_letto": true
   },
   {
-   "name": "˗ˋˏ❤︎ˎˊ˗ Pomelo Late Night Practice",
-   "org": "Pomelo",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": "Bo3",
-   "date": "2026-11-30",
-   "time": "05:00",
-   "players": 4,
-   "url": "https://play.limitlesstcg.com/tournament/6b0ca30ce0b5cca158bc05ed/details",
-   "reg_letto": true
-  },
-  {
    "name": "Amyverse VGC Champions Arena #21 ❤️ Cash Prize!",
    "org": "The Amyverse",
    "mode": "online",
@@ -141,7 +93,7 @@
    "bo": null,
    "date": "2026-11-30",
    "time": "20:00",
-   "players": 11,
+   "players": 12,
    "url": "https://play.limitlesstcg.com/tournament/6b050886ada8eea1c94d1935/details",
    "reg_letto": true
   },
@@ -157,7 +109,7 @@
    "bo": null,
    "date": "2026-11-30",
    "time": "23:00",
-   "players": 9,
+   "players": 10,
    "url": "https://play.limitlesstcg.com/tournament/6ac16db585920e4d25363415/details",
    "reg_letto": true
   },
@@ -205,7 +157,7 @@
    "bo": null,
    "date": "2026-12-01",
    "time": "17:30",
-   "players": 3,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b06a635e0b5cca158bbd108/details",
    "reg_letto": true
   },
@@ -258,19 +210,19 @@
    "reg_letto": true
   },
   {
-   "name": "Alpensee Tour (Reg M-D) #86",
-   "org": "Alpensee eSports e.V.",
+   "name": "Chilled Beans - Regulation M-D VGC Testfire",
+   "org": "Bean Battles",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
    "cash": null,
    "prize": "",
    "reg": "M-D",
-   "bo": "Bo3",
+   "bo": null,
    "date": "2026-12-02",
    "time": "19:00",
-   "players": 2,
-   "url": "https://play.limitlesstcg.com/tournament/6ad8f1978a8383117e3f0c28/details",
+   "players": 4,
+   "url": "https://play.limitlesstcg.com/tournament/6afd9c84ee43ef7891477ea1/details",
    "reg_letto": true
   },
   {
@@ -290,19 +242,19 @@
    "reg_letto": true
   },
   {
-   "name": "Chilled Beans - Regulation M-D VGC Testfire",
-   "org": "Bean Battles",
+   "name": "Alpensee Tour (Reg M-D) #86",
+   "org": "Alpensee eSports e.V.",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
    "cash": null,
    "prize": "",
    "reg": "M-D",
-   "bo": null,
+   "bo": "Bo3",
    "date": "2026-12-02",
    "time": "19:00",
-   "players": 4,
-   "url": "https://play.limitlesstcg.com/tournament/6afd9c84ee43ef7891477ea1/details",
+   "players": 3,
+   "url": "https://play.limitlesstcg.com/tournament/6ad8f1978a8383117e3f0c28/details",
    "reg_letto": true
   },
   {
@@ -317,7 +269,7 @@
    "bo": "Bo3",
    "date": "2026-12-03",
    "time": "02:00",
-   "players": 0,
+   "players": 1,
    "url": "https://play.limitlesstcg.com/tournament/6b0ccc55ada8eea1c94d5c33/details",
    "reg_letto": true
   },
@@ -351,6 +303,22 @@
    "time": "19:00",
    "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6ab2b515e905c1db68747d6a/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Mons at Noon - #1 - $10 Prize!",
+   "org": "Cards At Night",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "$10",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "players": 1,
+   "url": "https://play.limitlesstcg.com/tournament/6b0ce453ada8eea1c94d5d7f/details",
    "reg_letto": true
   },
   {
@@ -506,7 +474,7 @@
    "bo": null,
    "date": "2026-12-05",
    "time": "00:00",
-   "players": 16,
+   "players": 17,
    "url": "https://play.limitlesstcg.com/tournament/6b0a89e0e0b5cca158bbf696/details",
    "reg_letto": true
   },
