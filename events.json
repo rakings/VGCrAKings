@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:02:09+00:00",
+ "updated": "2026-11-30T18:32:39+00:00",
  "events": [
   {
    "name": "Veteran's Cup - S1",
@@ -61,7 +61,7 @@
    "bo": null,
    "date": "2026-11-30",
    "time": "20:00",
-   "players": 44,
+   "players": 54,
    "url": "https://play.limitlesstcg.com/tournament/6b050886ada8eea1c94d1935/details",
    "reg_letto": true
   },
@@ -93,7 +93,7 @@
    "bo": "Bo1",
    "date": "2026-12-01",
    "time": "00:00",
-   "players": 21,
+   "players": 23,
    "url": "https://play.limitlesstcg.com/tournament/6b0d5f67ada8eea1c94d5f55/details",
    "reg_letto": true
   },
@@ -205,7 +205,7 @@
    "bo": "Bo3",
    "date": "2026-12-02",
    "time": "19:00",
-   "players": 19,
+   "players": 20,
    "url": "https://play.limitlesstcg.com/tournament/6ad8f1978a8383117e3f0c28/details",
    "reg_letto": true
   },
@@ -253,7 +253,7 @@
    "bo": "Bo3",
    "date": "2026-12-03",
    "time": "00:30",
-   "players": 63,
+   "players": 81,
    "url": "https://play.limitlesstcg.com/tournament/6b0dab6ee0b5cca158bc0c77/details",
    "reg_letto": true
   },
@@ -430,7 +430,7 @@
    "bo": "Bo3",
    "date": "2026-12-04",
    "time": "19:00",
-   "players": 7,
+   "players": 8,
    "url": "https://play.limitlesstcg.com/tournament/6b0c07d0e0b5cca158bc0185/details",
    "reg_letto": true
   },
@@ -1052,7 +1052,7 @@
    "bo": null,
    "date": "2026-12-19",
    "time": "17:00",
-   "players": 3,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6af4db92dcbca32da6c4ea4c/details",
    "reg_letto": true
   },
