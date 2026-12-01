@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:32:52+00:00",
+ "updated": "2026-12-01T02:33:07+00:00",
  "events": [
   {
    "name": "Extreme Speed Adios MC",
@@ -18,6 +18,22 @@
    "reg_letto": true
   },
   {
+   "name": "Amyverse VGC Champions Arena #21 ❤️ Cash Prize!",
+   "org": "",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "Cash",
+   "reg": "M-C",
+   "bo": "Bo3",
+   "date": "2026-11-30",
+   "time": "20:00",
+   "players": 58,
+   "url": "https://play.limitlesstcg.com/tournament/6b050886ada8eea1c94d1935/details",
+   "bo_letto": true
+  },
+  {
    "name": "RookideeVGC Qualifier| Prize Shiny Blastoise",
    "org": "RookideeVGC",
    "mode": "online",
@@ -34,20 +50,36 @@
    "reg_letto": true
   },
   {
-   "name": "Amyverse VGC Champions Arena #21 ❤️ Cash Prize!",
-   "org": "The Amyverse",
+   "name": "Semanal os Caba #1 edição",
+   "org": "",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
-   "cash": true,
-   "prize": "Cash",
+   "cash": null,
+   "prize": "",
    "reg": "M-C",
-   "bo": null,
-   "date": "2026-11-30",
-   "time": "20:00",
-   "players": 54,
-   "url": "https://play.limitlesstcg.com/tournament/6b050886ada8eea1c94d1935/details",
-   "reg_letto": true
+   "bo": "Bo3",
+   "date": "2026-12-01",
+   "time": "01:00",
+   "players": 5,
+   "url": "https://play.limitlesstcg.com/tournament/6b0dc19cada8eea1c94d6359/details",
+   "bo_letto": true
+  },
+  {
+   "name": "HOTG Online Series - Champions - S105",
+   "org": "",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": "Bo3",
+   "date": "2026-12-01",
+   "time": "01:00",
+   "players": 4,
+   "url": "https://play.limitlesstcg.com/tournament/6b047217ada8eea1c94d0e8a/details",
+   "bo_letto": true
   },
   {
    "name": "Intimidators Champions Challenge #57 REG M-C",
@@ -66,38 +98,6 @@
    "reg_letto": true
   },
   {
-   "name": "HOTG Online Series - Champions - S105",
-   "org": "Competitive Corner RD",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": null,
-   "date": "2026-12-01",
-   "time": "01:00",
-   "players": 4,
-   "url": "https://play.limitlesstcg.com/tournament/6b047217ada8eea1c94d0e8a/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Semanal os Caba #1 edição",
-   "org": "Pokegiohorganization",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": "Bo3",
-   "date": "2026-12-01",
-   "time": "01:00",
-   "players": 6,
-   "url": "https://play.limitlesstcg.com/tournament/6b0dc19cada8eea1c94d6359/details",
-   "reg_letto": true
-  },
-  {
    "name": "ValkrixVGC Rising Champions League #13",
    "org": "Valkrix/ Pokemon Champions VGC",
    "mode": "online",
@@ -109,7 +109,7 @@
    "bo": "Bo3",
    "date": "2026-12-01",
    "time": "13:00",
-   "players": 6,
+   "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6b0cc242e0b5cca158bc06e5/details",
    "reg_letto": true
   },
@@ -125,7 +125,7 @@
    "bo": null,
    "date": "2026-12-01",
    "time": "17:30",
-   "players": 6,
+   "players": 8,
    "url": "https://play.limitlesstcg.com/tournament/6b06a635e0b5cca158bbd108/details",
    "reg_letto": true
   },
@@ -146,22 +146,6 @@
    "reg_letto": true
   },
   {
-   "name": "🍋Sitrus-Series🍋|Champions-MD|#85",
-   "org": "HM4coach & The Boys",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": null,
-   "date": "2026-12-02",
-   "time": "12:00",
-   "players": 38,
-   "url": "https://play.limitlesstcg.com/tournament/6aff0e979c256f7bbd23ff05/details",
-   "reg_letto": true
-  },
-  {
    "name": "ApexVGC REG MD TOUR-1 (Prize-Shiny Tastugiri)",
    "org": "ApexVGC",
    "mode": "online",
@@ -175,38 +159,6 @@
    "time": "17:00",
    "players": 6,
    "url": "https://play.limitlesstcg.com/tournament/6b0666d0e0b5cca158bbd01d/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Alpensee Tour (Reg M-D) #86",
-   "org": "Alpensee eSports e.V.",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-02",
-   "time": "19:00",
-   "players": 25,
-   "url": "https://play.limitlesstcg.com/tournament/6ad8f1978a8383117e3f0c28/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Hatterene Series Weekly #14 2027 - 7PM UTC - M-D",
-   "org": "Hatterene Series",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": null,
-   "date": "2026-12-02",
-   "time": "19:00",
-   "players": 1,
-   "url": "https://play.limitlesstcg.com/tournament/6b08764ee0b5cca158bbe0ca/details",
    "reg_letto": true
   },
   {
@@ -226,6 +178,38 @@
    "reg_letto": true
   },
   {
+   "name": "Hatterene Series Weekly #14 2027 - 7PM UTC - M-D",
+   "org": "Hatterene Series",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": null,
+   "date": "2026-12-02",
+   "time": "19:00",
+   "players": 1,
+   "url": "https://play.limitlesstcg.com/tournament/6b08764ee0b5cca158bbe0ca/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Alpensee Tour (Reg M-D) #86",
+   "org": "Alpensee eSports e.V.",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-02",
+   "time": "19:00",
+   "players": 26,
+   "url": "https://play.limitlesstcg.com/tournament/6ad8f1978a8383117e3f0c28/details",
+   "reg_letto": true
+  },
+  {
    "name": "r/VGC Regulation M-D Kickoff Cup",
    "org": "r/VGC",
    "mode": "online",
@@ -237,8 +221,24 @@
    "bo": "Bo3",
    "date": "2026-12-02",
    "time": "23:30",
-   "players": 151,
+   "players": 163,
    "url": "https://play.limitlesstcg.com/tournament/6b0dab6ee0b5cca158bc0c77/details",
+   "reg_letto": true
+  },
+  {
+   "name": "🍋Sitrus-Series🍋|Champions-MD|#85",
+   "org": "HM4coach & The Boys",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": null,
+   "date": "2026-12-03",
+   "time": "00:00",
+   "players": 41,
+   "url": "https://play.limitlesstcg.com/tournament/6aff0e979c256f7bbd23ff05/details",
    "reg_letto": true
   },
   {
@@ -269,7 +269,7 @@
    "bo": "Bo3",
    "date": "2026-12-03",
    "time": "02:00",
-   "players": 7,
+   "players": 9,
    "url": "https://play.limitlesstcg.com/tournament/6b0ccc55ada8eea1c94d5c33/details",
    "reg_letto": true
   },
@@ -290,6 +290,22 @@
    "reg_letto": true
   },
   {
+   "name": "Mons at Noon - #1 - $10 Prize!",
+   "org": "Cards At Night",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "$10",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "players": 3,
+   "url": "https://play.limitlesstcg.com/tournament/6b0ce453ada8eea1c94d5d7f/details",
+   "reg_letto": true
+  },
+  {
    "name": "VGC Gemeinde Showdown #15",
    "org": "VGC Gemeinde",
    "mode": "online",
@@ -303,22 +319,6 @@
    "time": "19:00",
    "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6ab2b515e905c1db68747d6a/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Mons at Noon - #1 - $10 Prize!",
-   "org": "Cards At Night",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": true,
-   "prize": "$10",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-03",
-   "time": "19:00",
-   "players": 2,
-   "url": "https://play.limitlesstcg.com/tournament/6b0ce453ada8eea1c94d5d7f/details",
    "reg_letto": true
   },
   {
@@ -413,7 +413,7 @@
    "bo": "Bo3",
    "date": "2026-12-04",
    "time": "16:30",
-   "players": 28,
+   "players": 30,
    "url": "https://play.limitlesstcg.com/tournament/6b0b8345e0b5cca158bbfe37/details",
    "reg_letto": true
   },
@@ -490,7 +490,7 @@
    "bo": null,
    "date": "2026-12-05",
    "time": "00:00",
-   "players": 29,
+   "players": 30,
    "url": "https://play.limitlesstcg.com/tournament/6b0a89e0e0b5cca158bbf696/details",
    "reg_letto": true
   },
@@ -522,7 +522,7 @@
    "bo": null,
    "date": "2026-12-05",
    "time": "11:00",
-   "players": 9,
+   "players": 10,
    "url": "https://play.limitlesstcg.com/tournament/6b0c21f5e0b5cca158bc0217/details",
    "reg_letto": true
   },
@@ -618,7 +618,7 @@
    "bo": null,
    "date": "2026-12-06",
    "time": "02:00",
-   "players": 1,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b03b1a3e0b5cca158bbb8d3/details",
    "reg_letto": true
   },
@@ -650,7 +650,7 @@
    "bo": "Bo1",
    "date": "2026-12-06",
    "time": "14:30",
-   "players": 11,
+   "players": 13,
    "url": "https://play.limitlesstcg.com/tournament/6b0d71a9ada8eea1c94d5fa8/details",
    "reg_letto": true
   },
@@ -748,6 +748,22 @@
    "time": "03:00",
    "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b0d27f1e0b5cca158bc099a/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Amyverse VGC Champions Arena #22 ❤️ Cash Prize!",
+   "org": "The Amyverse",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "Cash",
+   "reg": "M-C",
+   "bo": "Bo3",
+   "date": "2026-12-07",
+   "time": "20:00",
+   "players": 1,
+   "url": "https://play.limitlesstcg.com/tournament/6b0e28fee0b5cca158bc15e7/details",
    "reg_letto": true
   },
   {
@@ -891,7 +907,7 @@
    "bo": null,
    "date": "2026-12-12",
    "time": "10:00",
-   "players": 44,
+   "players": 45,
    "url": "https://play.limitlesstcg.com/tournament/6af9f938b2fccaf0272d3610/details",
    "reg_letto": true
   },

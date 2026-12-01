@@ -1,6 +1,682 @@
 {
-"updated": "2026-11-30T23:32:53+00:00",
+"updated": "2026-12-01T02:33:19+00:00",
 "news": [
+{
+"t": "Regionale",
+"n": "Regional Stuttgart",
+"d": "28 novembre 2026 · 982 giocatori · Regolamento M-C",
+"top": 8,
+"real": true,
+"src": "https://limitlessvgc.com/tournaments/451",
+"rows": [
+{
+"pl": "Koen van Cann",
+"cc": "NL",
+"team": [
+{
+"n": "Sneasler",
+"i": "Grassy Seed",
+"a": "Unburden",
+"nt": "Adamant",
+"m": [
+"Protect",
+"Dire Claw",
+"Close Combat",
+"Acrobatics"
+]
+},
+{
+"n": "Salamence",
+"i": "Salamencite",
+"a": "Intimidate",
+"nt": "Timid",
+"m": [
+"Protect",
+"Hyper Voice",
+"Draco Meteor",
+"Tailwind"
+]
+},
+{
+"n": "Raichu",
+"i": "Raichunite Y",
+"a": "Lightning Rod",
+"nt": "Timid",
+"m": [
+"Protect",
+"Zap Cannon",
+"Focus Blast",
+"Fake Out"
+]
+},
+{
+"n": "Rillaboom",
+"i": "Miracle Seed",
+"a": "Grassy Surge",
+"nt": "Adamant",
+"m": [
+"Wood Hammer",
+"U-turn",
+"Grassy Glide",
+"Fake Out"
+]
+},
+{
+"n": "Kingambit",
+"i": "Life Orb",
+"a": "Defiant",
+"nt": "Adamant",
+"m": [
+"Protect",
+"Kowtow Cleave",
+"Sucker Punch",
+"Swords Dance"
+]
+},
+{
+"n": "Arcanine (Hisui)",
+"i": "Focus Sash",
+"a": "Rock Head",
+"nt": "Jolly",
+"m": [
+"Protect",
+"Flare Blitz",
+"Head Smash",
+"Extreme Speed"
+]
+}
+]
+},
+{
+"pl": "Frederik Høj Nielsen",
+"cc": "DK",
+"team": [
+{
+"n": "Charizard",
+"i": "Charizardite Y",
+"a": "Blaze",
+"nt": "Modest",
+"m": [
+"Heat Wave",
+"Ancient Power",
+"Weather Ball",
+"Protect"
+]
+},
+{
+"n": "Incineroar",
+"i": "Chople Berry",
+"a": "Intimidate",
+"nt": "Sassy",
+"m": [
+"Flare Blitz",
+"Snarl",
+"Parting Shot",
+"Fake Out"
+]
+},
+{
+"n": "Venusaur",
+"i": "Focus Sash",
+"a": "Chlorophyll",
+"nt": "Modest",
+"m": [
+"Sleep Powder",
+"Leaf Storm",
+"Sludge Bomb",
+"Protect"
+]
+},
+{
+"n": "Annihilape",
+"i": "Spell Tag",
+"a": "Defiant",
+"nt": "Brave",
+"m": [
+"Rage Fist",
+"Drain Punch",
+"Bulk Up",
+"Protect"
+]
+},
+{
+"n": "Primarina",
+"i": "Leftovers",
+"a": "Liquid Voice",
+"nt": "Modest",
+"m": [
+"Protect",
+"Hyper Voice",
+"Moonblast",
+"Calm Mind"
+]
+},
+{
+"n": "Farigiraf",
+"i": "Sitrus Berry",
+"a": "Armor Tail",
+"nt": "Bold",
+"m": [
+"Psychic",
+"Thunderbolt",
+"Trick Room",
+"Beat Up"
+]
+}
+]
+},
+{
+"pl": "Antoine Guyader",
+"cc": "FR",
+"team": [
+{
+"n": "Sneasler",
+"i": "White Herb",
+"a": "Unburden",
+"nt": "Jolly",
+"m": [
+"Close Combat",
+"Dire Claw",
+"Rock Tomb",
+"Protect"
+]
+},
+{
+"n": "Basculegion",
+"i": "Choice Scarf",
+"a": "Adaptability",
+"nt": "Jolly",
+"m": [
+"Wave Crash",
+"Aqua Jet",
+"Flip Turn",
+"Last Respects"
+]
+},
+{
+"n": "Rillaboom",
+"i": "Miracle Seed",
+"a": "Grassy Surge",
+"nt": "Adamant",
+"m": [
+"Wood Hammer",
+"Grassy Glide",
+"Fake Out",
+"High Horsepower"
+]
+},
+{
+"n": "Dragonite",
+"i": "Dragoninite",
+"a": "Multiscale",
+"nt": "Modest",
+"m": [
+"Dragon Pulse",
+"Heat Wave",
+"Tailwind",
+"Protect"
+]
+},
+{
+"n": "Floette (Eternal)",
+"i": "Floettite",
+"a": "Flower Veil",
+"nt": "Modest",
+"m": [
+"Draining Kiss",
+"Dazzling Gleam",
+"Calm Mind",
+"Protect"
+]
+},
+{
+"n": "Incineroar",
+"i": "Sitrus Berry",
+"a": "Intimidate",
+"nt": "Careful",
+"m": [
+"Flare Blitz",
+"Taunt",
+"Fake Out",
+"Parting Shot"
+]
+}
+]
+},
+{
+"pl": "Federico Camporesi",
+"cc": "IT",
+"team": [
+{
+"n": "Salamence",
+"i": "Salamencite",
+"a": "Intimidate",
+"nt": "Timid",
+"m": [
+"Draco Meteor",
+"Hyper Voice",
+"Tailwind",
+"Protect"
+]
+},
+{
+"n": "Froslass",
+"i": "Froslassite",
+"a": "Cursed Body",
+"nt": "Modest",
+"m": [
+"Blizzard",
+"Shadow Ball",
+"Aurora Veil",
+"Protect"
+]
+},
+{
+"n": "Basculegion",
+"i": "Mystic Water",
+"a": "Adaptability",
+"nt": "Adamant",
+"m": [
+"Wave Crash",
+"Aqua Jet",
+"Last Respects",
+"Protect"
+]
+},
+{
+"n": "Sneasler",
+"i": "White Herb",
+"a": "Unburden",
+"nt": "Adamant",
+"m": [
+"Close Combat",
+"Dire Claw",
+"Fake Out",
+"Protect"
+]
+},
+{
+"n": "Rillaboom",
+"i": "Life Orb",
+"a": "Grassy Surge",
+"nt": "Adamant",
+"m": [
+"Wood Hammer",
+"Grassy Glide",
+"High Horsepower",
+"Fake Out"
+]
+},
+{
+"n": "Kingambit",
+"i": "Black Glasses",
+"a": "Defiant",
+"nt": "Adamant",
+"m": [
+"Kowtow Cleave",
+"Sucker Punch",
+"Swords Dance",
+"Protect"
+]
+}
+]
+},
+{
+"pl": "Luca Ceribelli",
+"cc": "IT",
+"team": [
+{
+"n": "Incineroar",
+"i": "Chople Berry",
+"a": "Intimidate",
+"nt": "Adamant",
+"m": [
+"Flare Blitz",
+"Darkest Lariat",
+"Fake Out",
+"Parting Shot"
+]
+},
+{
+"n": "Rhyperior",
+"i": "Life Orb",
+"a": "Solid Rock",
+"nt": "Brave",
+"m": [
+"High Horsepower",
+"Rock Slide",
+"Rock Wrecker",
+"Protect"
+]
+},
+{
+"n": "Sylveon",
+"i": "Fairy Feather",
+"a": "Pixilate",
+"nt": "Quiet",
+"m": [
+"Hyper Voice",
+"Yawn",
+"Moonblast",
+"Protect"
+]
+},
+{
+"n": "Farigiraf",
+"i": "Sitrus Berry",
+"a": "Armor Tail",
+"nt": "Calm",
+"m": [
+"Psychic",
+"Helping Hand",
+"Trick Room",
+"Protect"
+]
+},
+{
+"n": "Venusaur",
+"i": "Focus Sash",
+"a": "Chlorophyll",
+"nt": "Modest",
+"m": [
+"Leaf Storm",
+"Sludge Bomb",
+"Sleep Powder",
+"Protect"
+]
+},
+{
+"n": "Charizard",
+"i": "Charizardite Y",
+"a": "Blaze",
+"nt": "Timid",
+"m": [
+"Heat Wave",
+"Weather Ball",
+"Ancient Power",
+"Protect"
+]
+}
+]
+},
+{
+"pl": "Matteo Ghisini",
+"cc": "IT",
+"team": [
+{
+"n": "Volcarona",
+"i": "Focus Sash",
+"a": "Flame Body",
+"nt": "Timid",
+"m": [
+"Overheat",
+"Struggle Bug",
+"Rage Powder",
+"Protect"
+]
+},
+{
+"n": "Kingambit",
+"i": "Black Glasses",
+"a": "Defiant",
+"nt": "Adamant",
+"m": [
+"Kowtow Cleave",
+"Sucker Punch",
+"Swords Dance",
+"Protect"
+]
+},
+{
+"n": "Staraptor",
+"i": "Staraptite",
+"a": "Intimidate",
+"nt": "Jolly",
+"m": [
+"Brave Bird",
+"Close Combat",
+"Tailwind",
+"Protect"
+]
+},
+{
+"n": "Glimmora",
+"i": "Glimmoranite",
+"a": "Toxic Debris",
+"nt": "Modest",
+"m": [
+"Sludge Bomb",
+"Power Gem",
+"Earth Power",
+"Spiky Shield"
+]
+},
+{
+"n": "Rillaboom",
+"i": "Miracle Seed",
+"a": "Grassy Surge",
+"nt": "Adamant",
+"m": [
+"Wood Hammer",
+"Grassy Glide",
+"High Horsepower",
+"Fake Out"
+]
+},
+{
+"n": "Dragapult",
+"i": "Life Orb",
+"a": "Clear Body",
+"nt": "Modest",
+"m": [
+"Draco Meteor",
+"Shadow Ball",
+"Will-O-Wisp",
+"Light Screen"
+]
+}
+]
+},
+{
+"pl": "Louis Fontvieille",
+"cc": "FR",
+"team": [
+{
+"n": "Froslass",
+"i": "Froslassite",
+"a": "Cursed Body",
+"nt": "Timid",
+"m": [
+"Blizzard",
+"Shadow Ball",
+"Aurora Veil",
+"Protect"
+]
+},
+{
+"n": "Toxapex",
+"i": "Leftovers",
+"a": "Regenerator",
+"nt": "Relaxed",
+"m": [
+"Infestation",
+"Toxic",
+"Wide Guard",
+"Baneful Bunker"
+]
+},
+{
+"n": "Sneasler",
+"i": "White Herb",
+"a": "Unburden",
+"nt": "Jolly",
+"m": [
+"Dire Claw",
+"Close Combat",
+"Fake Out",
+"Protect"
+]
+},
+{
+"n": "Kingambit",
+"i": "Life Orb",
+"a": "Defiant",
+"nt": "Adamant",
+"m": [
+"Kowtow Cleave",
+"Sucker Punch",
+"Swords Dance",
+"Protect"
+]
+},
+{
+"n": "Rillaboom",
+"i": "Miracle Seed",
+"a": "Grassy Surge",
+"nt": "Adamant",
+"m": [
+"Wood Hammer",
+"Grassy Glide",
+"High Horsepower",
+"Fake Out"
+]
+},
+{
+"n": "Garchomp",
+"i": "Garchompite Z",
+"a": "Rough Skin",
+"nt": "Modest",
+"m": [
+"Draco Meteor",
+"Power Gem",
+"Earth Power",
+"Protect"
+]
+}
+]
+},
+{
+"pl": "Marcus Koh",
+"cc": "UK",
+"team": [
+{
+"n": "Charizard",
+"i": "Charizardite Y",
+"a": "Blaze",
+"nt": "Timid",
+"m": [
+"Heat Wave",
+"Weather Ball",
+"Solar Beam",
+"Protect"
+]
+},
+{
+"n": "Mudsdale",
+"i": "Life Orb",
+"a": "Inner Focus",
+"nt": "Adamant",
+"m": [
+"High Horsepower",
+"Heavy Slam",
+"Rock Slide",
+"Protect"
+]
+},
+{
+"n": "Sneasler",
+"i": "Focus Sash",
+"a": "Poison Touch",
+"nt": "Jolly",
+"m": [
+"Fake Out",
+"Dire Claw",
+"Close Combat",
+"Protect"
+]
+},
+{
+"n": "Basculegion",
+"i": "Choice Scarf",
+"a": "Adaptability",
+"nt": "Jolly",
+"m": [
+"Wave Crash",
+"Last Respects",
+"Flip Turn",
+"Aqua Jet"
+]
+},
+{
+"n": "Salamence",
+"i": "Salamencite",
+"a": "Intimidate",
+"nt": "Timid",
+"m": [
+"Hyper Voice",
+"Draco Meteor",
+"Tailwind",
+"Protect"
+]
+},
+{
+"n": "Farigiraf",
+"i": "Sitrus Berry",
+"a": "Armor Tail",
+"nt": "Calm",
+"m": [
+"Psychic",
+"Thunderbolt",
+"Helping Hand",
+"Trick Room"
+]
+}
+]
+}
+],
+"stats": [
+[
+"Rillaboom",
+53.9
+],
+[
+"Sneasler",
+48.94
+],
+[
+"Kingambit",
+39.01
+],
+[
+"Incineroar",
+37.59
+],
+[
+"Basculegion",
+30.5
+],
+[
+"Salamence",
+24.82
+],
+[
+"Charizard",
+24.82
+],
+[
+"Garchomp",
+23.4
+],
+[
+"Floette (Eternal)",
+21.99
+],
+[
+"Raichu",
+21.99
+]
+]
+},
 {
 "t": "Internazionale",
 "n": "LAIC 2026–27, São Paulo",
@@ -16356,6 +17032,679 @@
 ]
 },
 {
+"t": "Special Event",
+"n": "Special Event Lima",
+"d": "23 maggio 2026 · 77 giocatori",
+"top": 8,
+"real": true,
+"src": "https://limitlessvgc.com/tournaments/433",
+"rows": [
+{
+"pl": "Cristhian Andrade",
+"cc": "BR",
+"team": [
+{
+"n": "Sinistcha",
+"i": "Eject Button",
+"a": "Hospitality",
+"nt": "",
+"m": [
+"Shadow Ball",
+"Rage Powder",
+"Life Dew",
+"Protect"
+]
+},
+{
+"n": "Terapagos",
+"i": "Electric Seed",
+"a": "Tera Shift",
+"nt": "",
+"m": [
+"Earth Power",
+"Protect",
+"Calm Mind"
+]
+},
+{
+"n": "Miraidon",
+"i": "Choice Scarf",
+"a": "Hadron Engine",
+"nt": "",
+"m": [
+"Electro Drift",
+"Volt Switch",
+"Draco Meteor",
+"Snarl"
+]
+},
+{
+"n": "Incineroar",
+"i": "Assault Vest",
+"a": "Intimidate",
+"nt": "",
+"m": [
+"Knock Off",
+"Fake Out",
+"Flare Blitz",
+"U-turn"
+]
+},
+{
+"n": "Urshifu (Rapid Strike)",
+"i": "Focus Sash",
+"a": "Unseen Fist",
+"nt": "",
+"m": [
+"Surging Strikes",
+"Close Combat",
+"Aqua Jet",
+"Detect"
+]
+},
+{
+"n": "Toxapex",
+"i": "Leftovers",
+"a": "Regenerator",
+"nt": "",
+"m": [
+"Infestation",
+"Toxic",
+"Wide Guard",
+"Baneful Bunker"
+]
+}
+]
+},
+{
+"pl": "Eduardo Ramirez",
+"cc": "DO",
+"team": [
+{
+"n": "Dragonite",
+"i": "Choice Band",
+"a": "Inner Focus",
+"nt": "",
+"m": [
+"Extreme Speed",
+"Outrage",
+"Low Kick",
+"Aqua Jet"
+]
+},
+{
+"n": "Zamazenta",
+"i": "Rusted Shield",
+"a": "Dauntless Shield",
+"nt": "",
+"m": [
+"Body Press",
+"Iron Head",
+"Wide Guard",
+"Protect"
+]
+},
+{
+"n": "Raging Bolt",
+"i": "Life Orb",
+"a": "Protosynthesis",
+"nt": "",
+"m": [
+"Thunderclap",
+"Thunderbolt",
+"Draco Meteor",
+"Protect"
+]
+},
+{
+"n": "Chien (Pao)",
+"i": "Assault Vest",
+"a": "Sword of Ruin",
+"nt": "",
+"m": [
+"Ice Spinner",
+"Sucker Punch",
+"Ruination",
+"Icy Wind"
+]
+},
+{
+"n": "Ogerpon (Hearthflame)",
+"i": "Hearthflame Mask",
+"a": "Mold Breaker",
+"nt": "",
+"m": [
+"Ivy Cudgel",
+"Follow Me",
+"Spiky Shield",
+"Taunt"
+]
+},
+{
+"n": "Calyrex (Shadow)",
+"i": "Focus Sash",
+"a": "As One",
+"nt": "",
+"m": [
+"Astral Barrage",
+"Psychic",
+"Encore",
+"Protect"
+]
+}
+]
+},
+{
+"pl": "Javier Nain",
+"cc": "CL",
+"team": [
+{
+"n": "Koraidon",
+"i": "Clear Amulet",
+"a": "Orichalcum Pulse",
+"nt": "",
+"m": [
+"Low Kick",
+"Flare Blitz",
+"Protect",
+"Flame Charge"
+]
+},
+{
+"n": "Smeargle",
+"i": "Focus Sash",
+"a": "Moody",
+"nt": "",
+"m": [
+"Spore",
+"Follow Me",
+"Spiky Shield",
+"Ruination"
+]
+},
+{
+"n": "Landorus",
+"i": "Life Orb",
+"a": "Sheer Force",
+"nt": "",
+"m": [
+"Earth Power",
+"Sludge Bomb",
+"Protect",
+"Sandsear Storm"
+]
+},
+{
+"n": "Incineroar",
+"i": "Safety Goggles",
+"a": "Intimidate",
+"nt": "",
+"m": [
+"Flare Blitz",
+"Knock Off",
+"Fake Out",
+"Parting Shot"
+]
+},
+{
+"n": "Rillaboom",
+"i": "Assault Vest",
+"a": "Grassy Surge",
+"nt": "",
+"m": [
+"Wood Hammer",
+"U-turn",
+"Fake Out",
+"Grassy Glide"
+]
+},
+{
+"n": "Calyrex (Ice)",
+"i": "Leftovers",
+"a": "As One",
+"nt": "",
+"m": [
+"Glacial Lance",
+"Leech Seed",
+"Protect",
+"Trick Room"
+]
+}
+]
+},
+{
+"pl": "Len Deuel",
+"cc": "US",
+"team": [
+{
+"n": "Terapagos",
+"i": "Leftovers",
+"a": "Tera Shift",
+"nt": "",
+"m": [
+"Earth Power",
+"Calm Mind",
+"Protect"
+]
+},
+{
+"n": "Calyrex (Shadow)",
+"i": "Focus Sash",
+"a": "As One",
+"nt": "",
+"m": [
+"Astral Barrage",
+"Will-O-Wisp",
+"Pollen Puff",
+"Protect"
+]
+},
+{
+"n": "Rillaboom",
+"i": "Assault Vest",
+"a": "Grassy Surge",
+"nt": "",
+"m": [
+"Fake Out",
+"Wood Hammer",
+"U-turn",
+"Grassy Glide"
+]
+},
+{
+"n": "Ogerpon (Cornerstone)",
+"i": "Cornerstone Mask",
+"a": "Sturdy",
+"nt": "",
+"m": [
+"Ivy Cudgel",
+"Follow Me",
+"Power Whip",
+"Spiky Shield"
+]
+},
+{
+"n": "Incineroar",
+"i": "Safety Goggles",
+"a": "Intimidate",
+"nt": "",
+"m": [
+"Will-O-Wisp",
+"Knock Off",
+"Fake Out",
+"Parting Shot"
+]
+},
+{
+"n": "Amoonguss",
+"i": "Rocky Helmet",
+"a": "Regenerator",
+"nt": "",
+"m": [
+"Protect",
+"Rage Powder",
+"Pollen Puff",
+"Spore"
+]
+}
+]
+},
+{
+"pl": "Gonzalo Barrera",
+"cc": "PE",
+"team": [
+{
+"n": "Miraidon",
+"i": "Choice Specs",
+"a": "Hadron Engine",
+"nt": "",
+"m": [
+"Electro Drift",
+"Volt Switch",
+"Draco Meteor",
+"Dazzling Gleam"
+]
+},
+{
+"n": "Ursaluna",
+"i": "Flame Orb",
+"a": "Guts",
+"nt": "",
+"m": [
+"Facade",
+"Earthquake",
+"Headlong Rush",
+"Protect"
+]
+},
+{
+"n": "Lunala",
+"i": "Electric Seed",
+"a": "Shadow Shield",
+"nt": "",
+"m": [
+"Moongeist Beam",
+"Moonblast",
+"Wide Guard",
+"Trick Room"
+]
+},
+{
+"n": "Urshifu (Rapid Strike)",
+"i": "Choice Band",
+"a": "Unseen Fist",
+"nt": "",
+"m": [
+"Surging Strikes",
+"Aqua Jet",
+"Close Combat",
+"U-turn"
+]
+},
+{
+"n": "Whimsicott",
+"i": "Covert Cloak",
+"a": "Prankster",
+"nt": "",
+"m": [
+"Moonblast",
+"Tailwind",
+"Light Screen",
+"Encore"
+]
+},
+{
+"n": "Incineroar",
+"i": "Assault Vest",
+"a": "Intimidate",
+"nt": "",
+"m": [
+"Flare Blitz",
+"Knock Off",
+"U-turn",
+"Fake Out"
+]
+}
+]
+},
+{
+"pl": "Valentino Parra",
+"cc": "PE",
+"team": [
+{
+"n": "Miraidon",
+"i": "Choice Scarf",
+"a": "Hadron Engine",
+"nt": "",
+"m": [
+"Electro Drift",
+"Draco Meteor",
+"Snarl",
+"Volt Switch"
+]
+},
+{
+"n": "Zamazenta",
+"i": "Rusted Shield",
+"a": "Dauntless Shield",
+"nt": "",
+"m": [
+"Protect",
+"Body Press",
+"Wide Guard",
+"Iron Head"
+]
+},
+{
+"n": "Chien (Pao)",
+"i": "Focus Sash",
+"a": "Sword of Ruin",
+"nt": "",
+"m": [
+"Protect",
+"Icicle Crash",
+"Crunch",
+"Ice Shard"
+]
+},
+{
+"n": "Dragonite",
+"i": "Choice Band",
+"a": "Inner Focus",
+"nt": "",
+"m": [
+"Extreme Speed",
+"Low Kick",
+"Aqua Jet",
+"Iron Head"
+]
+},
+{
+"n": "Volcarona",
+"i": "Rocky Helmet",
+"a": "Flame Body",
+"nt": "",
+"m": [
+"Rage Powder",
+"Struggle Bug",
+"Fiery Dance",
+"Protect"
+]
+},
+{
+"n": "Incineroar",
+"i": "Assault Vest",
+"a": "Intimidate",
+"nt": "",
+"m": [
+"Fake Out",
+"Flare Blitz",
+"Knock Off",
+"U-turn"
+]
+}
+]
+},
+{
+"pl": "Dorian Quiñonez",
+"cc": "PE",
+"team": [
+{
+"n": "Miraidon",
+"i": "Choice Scarf",
+"a": "Hadron Engine",
+"nt": "",
+"m": [
+"Electro Drift",
+"Snarl",
+"Draco Meteor",
+"Volt Switch"
+]
+},
+{
+"n": "Incineroar",
+"i": "Clear Amulet",
+"a": "Intimidate",
+"nt": "",
+"m": [
+"Flare Blitz",
+"Knock Off",
+"Fake Out",
+"Parting Shot"
+]
+},
+{
+"n": "Terapagos",
+"i": "Electric Seed",
+"a": "Tera Shift",
+"nt": "",
+"m": [
+"Earth Power",
+"Calm Mind",
+"Protect"
+]
+},
+{
+"n": "Ogerpon (Wellspring)",
+"i": "Wellspring Mask",
+"a": "Water Absorb",
+"nt": "",
+"m": [
+"Ivy Cudgel",
+"Encore",
+"Follow Me",
+"Spiky Shield"
+]
+},
+{
+"n": "Sinistcha",
+"i": "Focus Sash",
+"a": "Hospitality",
+"nt": "",
+"m": [
+"Shadow Ball",
+"Rage Powder",
+"Trick Room",
+"Protect"
+]
+},
+{
+"n": "Iron (Treads)",
+"i": "Life Orb",
+"a": "Quark Drive",
+"nt": "",
+"m": [
+"High Horsepower",
+"Steel Roller",
+"Iron Head",
+"Protect"
+]
+}
+]
+},
+{
+"pl": "Renzo Navarro",
+"cc": "PE",
+"team": [
+{
+"n": "Brute (Bonnet)",
+"i": "Covert Cloak",
+"a": "Protosynthesis",
+"nt": "",
+"m": [
+"Spore",
+"Rage Powder",
+"Seed Bomb",
+"Sucker Punch"
+]
+},
+{
+"n": "Flutter Mane",
+"i": "Focus Sash",
+"a": "Protosynthesis",
+"nt": "",
+"m": [
+"Moonblast",
+"Icy Wind",
+"Taunt",
+"Protect"
+]
+},
+{
+"n": "Iron Hands",
+"i": "Assault Vest",
+"a": "Quark Drive",
+"nt": "",
+"m": [
+"Low Kick",
+"Wild Charge",
+"Fake Out",
+"Volt Switch"
+]
+},
+{
+"n": "Koraidon",
+"i": "Clear Amulet",
+"a": "Orichalcum Pulse",
+"nt": "",
+"m": [
+"Flare Blitz",
+"Flame Charge",
+"Collision Course",
+"Protect"
+]
+},
+{
+"n": "Incineroar",
+"i": "Safety Goggles",
+"a": "Intimidate",
+"nt": "",
+"m": [
+"Knock Off",
+"Fake Out",
+"Parting Shot",
+"Helping Hand"
+]
+},
+{
+"n": "Calyrex (Shadow)",
+"i": "Life Orb",
+"a": "As One",
+"nt": "",
+"m": [
+"Astral Barrage",
+"Psychic",
+"Protect",
+"Pollen Puff"
+]
+}
+]
+}
+],
+"stats": [
+[
+"Incineroar",
+72.22
+],
+[
+"Miraidon",
+55.56
+],
+[
+"Calyrex (Shadow)",
+33.33
+],
+[
+"Urshifu (Rapid Strike)",
+33.33
+],
+[
+"Zamazenta",
+27.78
+],
+[
+"Chien (Pao)",
+27.78
+],
+[
+"Calyrex (Ice)",
+27.78
+],
+[
+"Terapagos",
+22.22
+],
+[
+"Rillaboom",
+22.22
+],
+[
+"Dragonite",
+22.22
+]
+]
+},
+{
 "t": "Regionale",
 "n": "Regional Melbourne",
 "d": "23 maggio 2026 · 291 giocatori",
@@ -17028,679 +18377,6 @@
 [
 "Koraidon",
 19.51
-]
-]
-},
-{
-"t": "Special Event",
-"n": "Special Event Lima",
-"d": "23 maggio 2026 · 77 giocatori",
-"top": 8,
-"real": true,
-"src": "https://limitlessvgc.com/tournaments/433",
-"rows": [
-{
-"pl": "Cristhian Andrade",
-"cc": "BR",
-"team": [
-{
-"n": "Sinistcha",
-"i": "Eject Button",
-"a": "Hospitality",
-"nt": "",
-"m": [
-"Shadow Ball",
-"Rage Powder",
-"Life Dew",
-"Protect"
-]
-},
-{
-"n": "Terapagos",
-"i": "Electric Seed",
-"a": "Tera Shift",
-"nt": "",
-"m": [
-"Earth Power",
-"Protect",
-"Calm Mind"
-]
-},
-{
-"n": "Miraidon",
-"i": "Choice Scarf",
-"a": "Hadron Engine",
-"nt": "",
-"m": [
-"Electro Drift",
-"Volt Switch",
-"Draco Meteor",
-"Snarl"
-]
-},
-{
-"n": "Incineroar",
-"i": "Assault Vest",
-"a": "Intimidate",
-"nt": "",
-"m": [
-"Knock Off",
-"Fake Out",
-"Flare Blitz",
-"U-turn"
-]
-},
-{
-"n": "Urshifu (Rapid Strike)",
-"i": "Focus Sash",
-"a": "Unseen Fist",
-"nt": "",
-"m": [
-"Surging Strikes",
-"Close Combat",
-"Aqua Jet",
-"Detect"
-]
-},
-{
-"n": "Toxapex",
-"i": "Leftovers",
-"a": "Regenerator",
-"nt": "",
-"m": [
-"Infestation",
-"Toxic",
-"Wide Guard",
-"Baneful Bunker"
-]
-}
-]
-},
-{
-"pl": "Eduardo Ramirez",
-"cc": "DO",
-"team": [
-{
-"n": "Dragonite",
-"i": "Choice Band",
-"a": "Inner Focus",
-"nt": "",
-"m": [
-"Extreme Speed",
-"Outrage",
-"Low Kick",
-"Aqua Jet"
-]
-},
-{
-"n": "Zamazenta",
-"i": "Rusted Shield",
-"a": "Dauntless Shield",
-"nt": "",
-"m": [
-"Body Press",
-"Iron Head",
-"Wide Guard",
-"Protect"
-]
-},
-{
-"n": "Raging Bolt",
-"i": "Life Orb",
-"a": "Protosynthesis",
-"nt": "",
-"m": [
-"Thunderclap",
-"Thunderbolt",
-"Draco Meteor",
-"Protect"
-]
-},
-{
-"n": "Chien (Pao)",
-"i": "Assault Vest",
-"a": "Sword of Ruin",
-"nt": "",
-"m": [
-"Ice Spinner",
-"Sucker Punch",
-"Ruination",
-"Icy Wind"
-]
-},
-{
-"n": "Ogerpon (Hearthflame)",
-"i": "Hearthflame Mask",
-"a": "Mold Breaker",
-"nt": "",
-"m": [
-"Ivy Cudgel",
-"Follow Me",
-"Spiky Shield",
-"Taunt"
-]
-},
-{
-"n": "Calyrex (Shadow)",
-"i": "Focus Sash",
-"a": "As One",
-"nt": "",
-"m": [
-"Astral Barrage",
-"Psychic",
-"Encore",
-"Protect"
-]
-}
-]
-},
-{
-"pl": "Javier Nain",
-"cc": "CL",
-"team": [
-{
-"n": "Koraidon",
-"i": "Clear Amulet",
-"a": "Orichalcum Pulse",
-"nt": "",
-"m": [
-"Low Kick",
-"Flare Blitz",
-"Protect",
-"Flame Charge"
-]
-},
-{
-"n": "Smeargle",
-"i": "Focus Sash",
-"a": "Moody",
-"nt": "",
-"m": [
-"Spore",
-"Follow Me",
-"Spiky Shield",
-"Ruination"
-]
-},
-{
-"n": "Landorus",
-"i": "Life Orb",
-"a": "Sheer Force",
-"nt": "",
-"m": [
-"Earth Power",
-"Sludge Bomb",
-"Protect",
-"Sandsear Storm"
-]
-},
-{
-"n": "Incineroar",
-"i": "Safety Goggles",
-"a": "Intimidate",
-"nt": "",
-"m": [
-"Flare Blitz",
-"Knock Off",
-"Fake Out",
-"Parting Shot"
-]
-},
-{
-"n": "Rillaboom",
-"i": "Assault Vest",
-"a": "Grassy Surge",
-"nt": "",
-"m": [
-"Wood Hammer",
-"U-turn",
-"Fake Out",
-"Grassy Glide"
-]
-},
-{
-"n": "Calyrex (Ice)",
-"i": "Leftovers",
-"a": "As One",
-"nt": "",
-"m": [
-"Glacial Lance",
-"Leech Seed",
-"Protect",
-"Trick Room"
-]
-}
-]
-},
-{
-"pl": "Len Deuel",
-"cc": "US",
-"team": [
-{
-"n": "Terapagos",
-"i": "Leftovers",
-"a": "Tera Shift",
-"nt": "",
-"m": [
-"Earth Power",
-"Calm Mind",
-"Protect"
-]
-},
-{
-"n": "Calyrex (Shadow)",
-"i": "Focus Sash",
-"a": "As One",
-"nt": "",
-"m": [
-"Astral Barrage",
-"Will-O-Wisp",
-"Pollen Puff",
-"Protect"
-]
-},
-{
-"n": "Rillaboom",
-"i": "Assault Vest",
-"a": "Grassy Surge",
-"nt": "",
-"m": [
-"Fake Out",
-"Wood Hammer",
-"U-turn",
-"Grassy Glide"
-]
-},
-{
-"n": "Ogerpon (Cornerstone)",
-"i": "Cornerstone Mask",
-"a": "Sturdy",
-"nt": "",
-"m": [
-"Ivy Cudgel",
-"Follow Me",
-"Power Whip",
-"Spiky Shield"
-]
-},
-{
-"n": "Incineroar",
-"i": "Safety Goggles",
-"a": "Intimidate",
-"nt": "",
-"m": [
-"Will-O-Wisp",
-"Knock Off",
-"Fake Out",
-"Parting Shot"
-]
-},
-{
-"n": "Amoonguss",
-"i": "Rocky Helmet",
-"a": "Regenerator",
-"nt": "",
-"m": [
-"Protect",
-"Rage Powder",
-"Pollen Puff",
-"Spore"
-]
-}
-]
-},
-{
-"pl": "Gonzalo Barrera",
-"cc": "PE",
-"team": [
-{
-"n": "Miraidon",
-"i": "Choice Specs",
-"a": "Hadron Engine",
-"nt": "",
-"m": [
-"Electro Drift",
-"Volt Switch",
-"Draco Meteor",
-"Dazzling Gleam"
-]
-},
-{
-"n": "Ursaluna",
-"i": "Flame Orb",
-"a": "Guts",
-"nt": "",
-"m": [
-"Facade",
-"Earthquake",
-"Headlong Rush",
-"Protect"
-]
-},
-{
-"n": "Lunala",
-"i": "Electric Seed",
-"a": "Shadow Shield",
-"nt": "",
-"m": [
-"Moongeist Beam",
-"Moonblast",
-"Wide Guard",
-"Trick Room"
-]
-},
-{
-"n": "Urshifu (Rapid Strike)",
-"i": "Choice Band",
-"a": "Unseen Fist",
-"nt": "",
-"m": [
-"Surging Strikes",
-"Aqua Jet",
-"Close Combat",
-"U-turn"
-]
-},
-{
-"n": "Whimsicott",
-"i": "Covert Cloak",
-"a": "Prankster",
-"nt": "",
-"m": [
-"Moonblast",
-"Tailwind",
-"Light Screen",
-"Encore"
-]
-},
-{
-"n": "Incineroar",
-"i": "Assault Vest",
-"a": "Intimidate",
-"nt": "",
-"m": [
-"Flare Blitz",
-"Knock Off",
-"U-turn",
-"Fake Out"
-]
-}
-]
-},
-{
-"pl": "Valentino Parra",
-"cc": "PE",
-"team": [
-{
-"n": "Miraidon",
-"i": "Choice Scarf",
-"a": "Hadron Engine",
-"nt": "",
-"m": [
-"Electro Drift",
-"Draco Meteor",
-"Snarl",
-"Volt Switch"
-]
-},
-{
-"n": "Zamazenta",
-"i": "Rusted Shield",
-"a": "Dauntless Shield",
-"nt": "",
-"m": [
-"Protect",
-"Body Press",
-"Wide Guard",
-"Iron Head"
-]
-},
-{
-"n": "Chien (Pao)",
-"i": "Focus Sash",
-"a": "Sword of Ruin",
-"nt": "",
-"m": [
-"Protect",
-"Icicle Crash",
-"Crunch",
-"Ice Shard"
-]
-},
-{
-"n": "Dragonite",
-"i": "Choice Band",
-"a": "Inner Focus",
-"nt": "",
-"m": [
-"Extreme Speed",
-"Low Kick",
-"Aqua Jet",
-"Iron Head"
-]
-},
-{
-"n": "Volcarona",
-"i": "Rocky Helmet",
-"a": "Flame Body",
-"nt": "",
-"m": [
-"Rage Powder",
-"Struggle Bug",
-"Fiery Dance",
-"Protect"
-]
-},
-{
-"n": "Incineroar",
-"i": "Assault Vest",
-"a": "Intimidate",
-"nt": "",
-"m": [
-"Fake Out",
-"Flare Blitz",
-"Knock Off",
-"U-turn"
-]
-}
-]
-},
-{
-"pl": "Dorian Quiñonez",
-"cc": "PE",
-"team": [
-{
-"n": "Miraidon",
-"i": "Choice Scarf",
-"a": "Hadron Engine",
-"nt": "",
-"m": [
-"Electro Drift",
-"Snarl",
-"Draco Meteor",
-"Volt Switch"
-]
-},
-{
-"n": "Incineroar",
-"i": "Clear Amulet",
-"a": "Intimidate",
-"nt": "",
-"m": [
-"Flare Blitz",
-"Knock Off",
-"Fake Out",
-"Parting Shot"
-]
-},
-{
-"n": "Terapagos",
-"i": "Electric Seed",
-"a": "Tera Shift",
-"nt": "",
-"m": [
-"Earth Power",
-"Calm Mind",
-"Protect"
-]
-},
-{
-"n": "Ogerpon (Wellspring)",
-"i": "Wellspring Mask",
-"a": "Water Absorb",
-"nt": "",
-"m": [
-"Ivy Cudgel",
-"Encore",
-"Follow Me",
-"Spiky Shield"
-]
-},
-{
-"n": "Sinistcha",
-"i": "Focus Sash",
-"a": "Hospitality",
-"nt": "",
-"m": [
-"Shadow Ball",
-"Rage Powder",
-"Trick Room",
-"Protect"
-]
-},
-{
-"n": "Iron (Treads)",
-"i": "Life Orb",
-"a": "Quark Drive",
-"nt": "",
-"m": [
-"High Horsepower",
-"Steel Roller",
-"Iron Head",
-"Protect"
-]
-}
-]
-},
-{
-"pl": "Renzo Navarro",
-"cc": "PE",
-"team": [
-{
-"n": "Brute (Bonnet)",
-"i": "Covert Cloak",
-"a": "Protosynthesis",
-"nt": "",
-"m": [
-"Spore",
-"Rage Powder",
-"Seed Bomb",
-"Sucker Punch"
-]
-},
-{
-"n": "Flutter Mane",
-"i": "Focus Sash",
-"a": "Protosynthesis",
-"nt": "",
-"m": [
-"Moonblast",
-"Icy Wind",
-"Taunt",
-"Protect"
-]
-},
-{
-"n": "Iron Hands",
-"i": "Assault Vest",
-"a": "Quark Drive",
-"nt": "",
-"m": [
-"Low Kick",
-"Wild Charge",
-"Fake Out",
-"Volt Switch"
-]
-},
-{
-"n": "Koraidon",
-"i": "Clear Amulet",
-"a": "Orichalcum Pulse",
-"nt": "",
-"m": [
-"Flare Blitz",
-"Flame Charge",
-"Collision Course",
-"Protect"
-]
-},
-{
-"n": "Incineroar",
-"i": "Safety Goggles",
-"a": "Intimidate",
-"nt": "",
-"m": [
-"Knock Off",
-"Fake Out",
-"Parting Shot",
-"Helping Hand"
-]
-},
-{
-"n": "Calyrex (Shadow)",
-"i": "Life Orb",
-"a": "As One",
-"nt": "",
-"m": [
-"Astral Barrage",
-"Psychic",
-"Protect",
-"Pollen Puff"
-]
-}
-]
-}
-],
-"stats": [
-[
-"Incineroar",
-72.22
-],
-[
-"Miraidon",
-55.56
-],
-[
-"Calyrex (Shadow)",
-33.33
-],
-[
-"Urshifu (Rapid Strike)",
-33.33
-],
-[
-"Zamazenta",
-27.78
-],
-[
-"Chien (Pao)",
-27.78
-],
-[
-"Calyrex (Ice)",
-27.78
-],
-[
-"Terapagos",
-22.22
-],
-[
-"Rillaboom",
-22.22
-],
-[
-"Dragonite",
-22.22
 ]
 ]
 },
@@ -20280,640 +20956,6 @@
 },
 {
 "t": "Regionale",
-"n": "Regional Querétaro",
-"d": "4 aprile 2026 · 270 giocatori",
-"top": 8,
-"real": true,
-"src": "https://limitlessvgc.com/tournaments/427",
-"rows": [
-{
-"pl": "Alexander Canseco",
-"cc": "MX",
-"team": [
-{
-"n": "Flutter Mane",
-"i": "Focus Sash",
-"a": "Protosynthesis",
-"nt": "",
-"m": [
-"Moonblast",
-"Shadow Ball",
-"Icy Wind",
-"Protect"
-]
-},
-{
-"n": "Lunala",
-"i": "Power Herb",
-"a": "Shadow Shield",
-"nt": "",
-"m": [
-"Moongeist Beam",
-"Meteor Beam",
-"Trick Room",
-"Wide Guard"
-]
-},
-{
-"n": "Brute (Bonnet)",
-"i": "Covert Cloak",
-"a": "Protosynthesis",
-"nt": "",
-"m": [
-"Seed Bomb",
-"Sucker Punch",
-"Rage Powder",
-"Spore"
-]
-},
-{
-"n": "Chi (Yu)",
-"i": "Choice Scarf",
-"a": "Beads of Ruin",
-"nt": "",
-"m": [
-"Heat Wave",
-"Dark Pulse",
-"Overheat",
-"Snarl"
-]
-},
-{
-"n": "Koraidon",
-"i": "Life Orb",
-"a": "Orichalcum Pulse",
-"nt": "",
-"m": [
-"Close Combat",
-"Flare Blitz",
-"Flame Charge",
-"Protect"
-]
-},
-{
-"n": "Ursaluna",
-"i": "Flame Orb",
-"a": "Guts",
-"nt": "",
-"m": [
-"Headlong Rush",
-"Facade",
-"Earthquake",
-"Protect"
-]
-}
-]
-},
-{
-"pl": "Otoniel Longorio López",
-"cc": "MX",
-"team": [
-{
-"n": "Miraidon",
-"i": "Choice Specs",
-"a": "Hadron Engine",
-"nt": "",
-"m": [
-"Volt Switch",
-"Electro Drift",
-"Dazzling Gleam",
-"Draco Meteor"
-]
-},
-{
-"n": "Whimsicott",
-"i": "Covert Cloak",
-"a": "Prankster",
-"nt": "",
-"m": [
-"Moonblast",
-"Tailwind",
-"Encore",
-"Light Screen"
-]
-},
-{
-"n": "Incineroar",
-"i": "Assault Vest",
-"a": "Intimidate",
-"nt": "",
-"m": [
-"Fake Out",
-"Flare Blitz",
-"Knock Off",
-"U-turn"
-]
-},
-{
-"n": "Urshifu (Rapid Strike)",
-"i": "Choice Band",
-"a": "Unseen Fist",
-"nt": "",
-"m": [
-"Surging Strikes",
-"Close Combat",
-"Aqua Jet",
-"U-turn"
-]
-},
-{
-"n": "Lunala",
-"i": "Electric Seed",
-"a": "Shadow Shield",
-"nt": "",
-"m": [
-"Dazzling Gleam",
-"Moongeist Beam",
-"Trick Room",
-"Wide Guard"
-]
-},
-{
-"n": "Ursaluna",
-"i": "Flame Orb",
-"a": "Guts",
-"nt": "",
-"m": [
-"Earthquake",
-"Headlong Rush",
-"Facade",
-"Protect"
-]
-}
-]
-},
-{
-"pl": "Enrique Grimaldo",
-"cc": "US",
-"team": [
-{
-"n": "Pelipper",
-"i": "Ability Shield",
-"a": "Drizzle",
-"nt": "",
-"m": [
-"Hurricane",
-"Weather Ball",
-"Protect",
-"Wide Guard"
-]
-},
-{
-"n": "Urshifu (Rapid Strike)",
-"i": "Choice Scarf",
-"a": "Unseen Fist",
-"nt": "",
-"m": [
-"Surging Strikes",
-"Close Combat",
-"U-turn",
-"Iron Head"
-]
-},
-{
-"n": "Amoonguss",
-"i": "Rocky Helmet",
-"a": "Regenerator",
-"nt": "",
-"m": [
-"Pollen Puff",
-"Spore",
-"Rage Powder",
-"Clear Smog"
-]
-},
-{
-"n": "Miraidon",
-"i": "Choice Specs",
-"a": "Hadron Engine",
-"nt": "",
-"m": [
-"Electro Drift",
-"Dragon Pulse",
-"Volt Switch",
-"Dazzling Gleam"
-]
-},
-{
-"n": "Incineroar",
-"i": "Safety Goggles",
-"a": "Intimidate",
-"nt": "",
-"m": [
-"Will-O-Wisp",
-"Knock Off",
-"Fake Out",
-"Parting Shot"
-]
-},
-{
-"n": "Calyrex (Ice)",
-"i": "Clear Amulet",
-"a": "As One",
-"nt": "",
-"m": [
-"Glacial Lance",
-"High Horsepower",
-"Trick Room",
-"Protect"
-]
-}
-]
-},
-{
-"pl": "Roi Gómez García",
-"cc": "ES",
-"team": [
-{
-"n": "Calyrex (Ice)",
-"i": "Leftovers",
-"a": "As One",
-"nt": "",
-"m": [
-"Protect",
-"Glacial Lance",
-"Leech Seed",
-"Trick Room"
-]
-},
-{
-"n": "Iron Hands",
-"i": "Assault Vest",
-"a": "Quark Drive",
-"nt": "",
-"m": [
-"Fake Out",
-"Drain Punch",
-"Low Kick",
-"Wild Charge"
-]
-},
-{
-"n": "Incineroar",
-"i": "Covert Cloak",
-"a": "Intimidate",
-"nt": "",
-"m": [
-"Fake Out",
-"Will-O-Wisp",
-"Knock Off",
-"Parting Shot"
-]
-},
-{
-"n": "Grimmsnarl",
-"i": "Light Clay",
-"a": "Prankster",
-"nt": "",
-"m": [
-"Spirit Break",
-"Reflect",
-"Light Screen",
-"Thunder Wave"
-]
-},
-{
-"n": "Araquanid",
-"i": "Electric Seed",
-"a": "Water Bubble",
-"nt": "",
-"m": [
-"Protect",
-"Liquidation",
-"Infestation",
-"Wide Guard"
-]
-},
-{
-"n": "Miraidon",
-"i": "Life Orb",
-"a": "Hadron Engine",
-"nt": "",
-"m": [
-"Protect",
-"Electro Drift",
-"Volt Switch",
-"Draco Meteor"
-]
-}
-]
-},
-{
-"pl": "Jeshua Rivera",
-"cc": "MX",
-"team": [
-{
-"n": "Whimsicott",
-"i": "Covert Cloak",
-"a": "Prankster",
-"nt": "",
-"m": [
-"Moonblast",
-"Tailwind",
-"Light Screen",
-"Encore"
-]
-},
-{
-"n": "Urshifu (Rapid Strike)",
-"i": "Choice Band",
-"a": "Unseen Fist",
-"nt": "",
-"m": [
-"Close Combat",
-"Surging Strikes",
-"U-turn",
-"Aqua Jet"
-]
-},
-{
-"n": "Miraidon",
-"i": "Choice Specs",
-"a": "Hadron Engine",
-"nt": "",
-"m": [
-"Volt Switch",
-"Dazzling Gleam",
-"Electro Drift",
-"Draco Meteor"
-]
-},
-{
-"n": "Ursaluna",
-"i": "Flame Orb",
-"a": "Guts",
-"nt": "",
-"m": [
-"Headlong Rush",
-"Facade",
-"Earthquake",
-"Protect"
-]
-},
-{
-"n": "Incineroar",
-"i": "Assault Vest",
-"a": "Intimidate",
-"nt": "",
-"m": [
-"Knock Off",
-"Flare Blitz",
-"U-turn",
-"Fake Out"
-]
-},
-{
-"n": "Lunala",
-"i": "Electric Seed",
-"a": "Shadow Shield",
-"nt": "",
-"m": [
-"Moongeist Beam",
-"Moonblast",
-"Trick Room",
-"Wide Guard"
-]
-}
-]
-},
-{
-"pl": "Aditya Subramanian",
-"cc": "US",
-"team": [
-{
-"n": "Dragonite",
-"i": "Choice Band",
-"a": "Inner Focus",
-"nt": "",
-"m": [
-"Extreme Speed",
-"Outrage",
-"Low Kick",
-"Aqua Jet"
-]
-},
-{
-"n": "Calyrex (Shadow)",
-"i": "Focus Sash",
-"a": "As One",
-"nt": "",
-"m": [
-"Astral Barrage",
-"Encore",
-"Psychic",
-"Protect"
-]
-},
-{
-"n": "Zamazenta",
-"i": "Rusted Shield",
-"a": "Dauntless Shield",
-"nt": "",
-"m": [
-"Body Press",
-"Heavy Slam",
-"Wide Guard",
-"Protect"
-]
-},
-{
-"n": "Raging Bolt",
-"i": "Life Orb",
-"a": "Protosynthesis",
-"nt": "",
-"m": [
-"Thunderclap",
-"Protect",
-"Thunderbolt",
-"Draco Meteor"
-]
-},
-{
-"n": "Amoonguss",
-"i": "Rocky Helmet",
-"a": "Regenerator",
-"nt": "",
-"m": [
-"Spore",
-"Protect",
-"Rage Powder",
-"Sludge Bomb"
-]
-},
-{
-"n": "Chien (Pao)",
-"i": "Assault Vest",
-"a": "Sword of Ruin",
-"nt": "",
-"m": [
-"Ice Spinner",
-"Ruination",
-"Icy Wind",
-"Sucker Punch"
-]
-}
-]
-},
-{
-"pl": "Hugo Negrete",
-"cc": "MX",
-"team": [
-{
-"n": "Raging Bolt",
-"i": "Booster Energy",
-"a": "Protosynthesis",
-"nt": "",
-"m": [
-"Thunderbolt",
-"Thunderclap",
-"Dragon Pulse",
-"Protect"
-]
-},
-{
-"n": "Zamazenta",
-"i": "Rusted Shield",
-"a": "Dauntless Shield",
-"nt": "",
-"m": [
-"Body Press",
-"Heavy Slam",
-"Wide Guard",
-"Protect"
-]
-},
-{
-"n": "Calyrex (Shadow)",
-"i": "Focus Sash",
-"a": "As One",
-"nt": "",
-"m": [
-"Astral Barrage",
-"Psychic",
-"Encore",
-"Protect"
-]
-},
-{
-"n": "Amoonguss",
-"i": "Rocky Helmet",
-"a": "Regenerator",
-"nt": "",
-"m": [
-"Sludge Bomb",
-"Spore",
-"Rage Powder",
-"Protect"
-]
-},
-{
-"n": "Dragonite",
-"i": "Choice Band",
-"a": "Inner Focus",
-"nt": "",
-"m": [
-"Extreme Speed",
-"Low Kick",
-"Outrage",
-"Aqua Jet"
-]
-},
-{
-"n": "Chien (Pao)",
-"i": "Assault Vest",
-"a": "Sword of Ruin",
-"nt": "",
-"m": [
-"Icy Wind",
-"Sucker Punch",
-"Ruination",
-"Ice Spinner"
-]
-}
-]
-},
-{
-"pl": "Luis Perez Alcocer",
-"cc": "MX",
-"team": [
-{
-"n": "Calyrex (Ice)",
-"i": "Leftovers",
-"a": "As One",
-"nt": "",
-"m": [
-"Glacial Lance",
-"Protect",
-"Leech Seed",
-"Trick Room"
-]
-},
-{
-"n": "Amoonguss",
-"i": "Rocky Helmet",
-"a": "Regenerator",
-"nt": "",
-"m": [
-"Rage Powder",
-"Spore",
-"Pollen Puff",
-"Protect"
-]
-},
-{
-"n": "Landorus",
-"i": "Life Orb",
-"a": "Sheer Force",
-"nt": "",
-"m": [
-"Earth Power",
-"Sludge Bomb",
-"Sandsear Storm",
-"Protect"
-]
-},
-{
-"n": "Incineroar",
-"i": "Assault Vest",
-"a": "Intimidate",
-"nt": "",
-"m": [
-"Fake Out",
-"Knock Off",
-"Flare Blitz",
-"U-turn"
-]
-},
-{
-"n": "Kyogre",
-"i": "Mystic Water",
-"a": "Drizzle",
-"nt": "",
-"m": [
-"Water Spout",
-"Hydro Pump",
-"Protect",
-"Thunder"
-]
-},
-{
-"n": "Smeargle",
-"i": "Focus Sash",
-"a": "Moody",
-"nt": "",
-"m": [
-"Fake Out",
-"Spore",
-"Follow Me",
-"Decorate"
-]
-}
-]
-}
-]
-},
-{
-"t": "Regionale",
 "n": "Regional Orlando, FL",
 "d": "4 aprile 2026 · 676 giocatori",
 "top": 8,
@@ -21540,6 +21582,640 @@
 "Fake Out",
 "U-turn",
 "Grassy Glide"
+]
+}
+]
+}
+]
+},
+{
+"t": "Regionale",
+"n": "Regional Querétaro",
+"d": "4 aprile 2026 · 270 giocatori",
+"top": 8,
+"real": true,
+"src": "https://limitlessvgc.com/tournaments/427",
+"rows": [
+{
+"pl": "Alexander Canseco",
+"cc": "MX",
+"team": [
+{
+"n": "Flutter Mane",
+"i": "Focus Sash",
+"a": "Protosynthesis",
+"nt": "",
+"m": [
+"Moonblast",
+"Shadow Ball",
+"Icy Wind",
+"Protect"
+]
+},
+{
+"n": "Lunala",
+"i": "Power Herb",
+"a": "Shadow Shield",
+"nt": "",
+"m": [
+"Moongeist Beam",
+"Meteor Beam",
+"Trick Room",
+"Wide Guard"
+]
+},
+{
+"n": "Brute (Bonnet)",
+"i": "Covert Cloak",
+"a": "Protosynthesis",
+"nt": "",
+"m": [
+"Seed Bomb",
+"Sucker Punch",
+"Rage Powder",
+"Spore"
+]
+},
+{
+"n": "Chi (Yu)",
+"i": "Choice Scarf",
+"a": "Beads of Ruin",
+"nt": "",
+"m": [
+"Heat Wave",
+"Dark Pulse",
+"Overheat",
+"Snarl"
+]
+},
+{
+"n": "Koraidon",
+"i": "Life Orb",
+"a": "Orichalcum Pulse",
+"nt": "",
+"m": [
+"Close Combat",
+"Flare Blitz",
+"Flame Charge",
+"Protect"
+]
+},
+{
+"n": "Ursaluna",
+"i": "Flame Orb",
+"a": "Guts",
+"nt": "",
+"m": [
+"Headlong Rush",
+"Facade",
+"Earthquake",
+"Protect"
+]
+}
+]
+},
+{
+"pl": "Otoniel Longorio López",
+"cc": "MX",
+"team": [
+{
+"n": "Miraidon",
+"i": "Choice Specs",
+"a": "Hadron Engine",
+"nt": "",
+"m": [
+"Volt Switch",
+"Electro Drift",
+"Dazzling Gleam",
+"Draco Meteor"
+]
+},
+{
+"n": "Whimsicott",
+"i": "Covert Cloak",
+"a": "Prankster",
+"nt": "",
+"m": [
+"Moonblast",
+"Tailwind",
+"Encore",
+"Light Screen"
+]
+},
+{
+"n": "Incineroar",
+"i": "Assault Vest",
+"a": "Intimidate",
+"nt": "",
+"m": [
+"Fake Out",
+"Flare Blitz",
+"Knock Off",
+"U-turn"
+]
+},
+{
+"n": "Urshifu (Rapid Strike)",
+"i": "Choice Band",
+"a": "Unseen Fist",
+"nt": "",
+"m": [
+"Surging Strikes",
+"Close Combat",
+"Aqua Jet",
+"U-turn"
+]
+},
+{
+"n": "Lunala",
+"i": "Electric Seed",
+"a": "Shadow Shield",
+"nt": "",
+"m": [
+"Dazzling Gleam",
+"Moongeist Beam",
+"Trick Room",
+"Wide Guard"
+]
+},
+{
+"n": "Ursaluna",
+"i": "Flame Orb",
+"a": "Guts",
+"nt": "",
+"m": [
+"Earthquake",
+"Headlong Rush",
+"Facade",
+"Protect"
+]
+}
+]
+},
+{
+"pl": "Enrique Grimaldo",
+"cc": "US",
+"team": [
+{
+"n": "Pelipper",
+"i": "Ability Shield",
+"a": "Drizzle",
+"nt": "",
+"m": [
+"Hurricane",
+"Weather Ball",
+"Protect",
+"Wide Guard"
+]
+},
+{
+"n": "Urshifu (Rapid Strike)",
+"i": "Choice Scarf",
+"a": "Unseen Fist",
+"nt": "",
+"m": [
+"Surging Strikes",
+"Close Combat",
+"U-turn",
+"Iron Head"
+]
+},
+{
+"n": "Amoonguss",
+"i": "Rocky Helmet",
+"a": "Regenerator",
+"nt": "",
+"m": [
+"Pollen Puff",
+"Spore",
+"Rage Powder",
+"Clear Smog"
+]
+},
+{
+"n": "Miraidon",
+"i": "Choice Specs",
+"a": "Hadron Engine",
+"nt": "",
+"m": [
+"Electro Drift",
+"Dragon Pulse",
+"Volt Switch",
+"Dazzling Gleam"
+]
+},
+{
+"n": "Incineroar",
+"i": "Safety Goggles",
+"a": "Intimidate",
+"nt": "",
+"m": [
+"Will-O-Wisp",
+"Knock Off",
+"Fake Out",
+"Parting Shot"
+]
+},
+{
+"n": "Calyrex (Ice)",
+"i": "Clear Amulet",
+"a": "As One",
+"nt": "",
+"m": [
+"Glacial Lance",
+"High Horsepower",
+"Trick Room",
+"Protect"
+]
+}
+]
+},
+{
+"pl": "Roi Gómez García",
+"cc": "ES",
+"team": [
+{
+"n": "Calyrex (Ice)",
+"i": "Leftovers",
+"a": "As One",
+"nt": "",
+"m": [
+"Protect",
+"Glacial Lance",
+"Leech Seed",
+"Trick Room"
+]
+},
+{
+"n": "Iron Hands",
+"i": "Assault Vest",
+"a": "Quark Drive",
+"nt": "",
+"m": [
+"Fake Out",
+"Drain Punch",
+"Low Kick",
+"Wild Charge"
+]
+},
+{
+"n": "Incineroar",
+"i": "Covert Cloak",
+"a": "Intimidate",
+"nt": "",
+"m": [
+"Fake Out",
+"Will-O-Wisp",
+"Knock Off",
+"Parting Shot"
+]
+},
+{
+"n": "Grimmsnarl",
+"i": "Light Clay",
+"a": "Prankster",
+"nt": "",
+"m": [
+"Spirit Break",
+"Reflect",
+"Light Screen",
+"Thunder Wave"
+]
+},
+{
+"n": "Araquanid",
+"i": "Electric Seed",
+"a": "Water Bubble",
+"nt": "",
+"m": [
+"Protect",
+"Liquidation",
+"Infestation",
+"Wide Guard"
+]
+},
+{
+"n": "Miraidon",
+"i": "Life Orb",
+"a": "Hadron Engine",
+"nt": "",
+"m": [
+"Protect",
+"Electro Drift",
+"Volt Switch",
+"Draco Meteor"
+]
+}
+]
+},
+{
+"pl": "Jeshua Rivera",
+"cc": "MX",
+"team": [
+{
+"n": "Whimsicott",
+"i": "Covert Cloak",
+"a": "Prankster",
+"nt": "",
+"m": [
+"Moonblast",
+"Tailwind",
+"Light Screen",
+"Encore"
+]
+},
+{
+"n": "Urshifu (Rapid Strike)",
+"i": "Choice Band",
+"a": "Unseen Fist",
+"nt": "",
+"m": [
+"Close Combat",
+"Surging Strikes",
+"U-turn",
+"Aqua Jet"
+]
+},
+{
+"n": "Miraidon",
+"i": "Choice Specs",
+"a": "Hadron Engine",
+"nt": "",
+"m": [
+"Volt Switch",
+"Dazzling Gleam",
+"Electro Drift",
+"Draco Meteor"
+]
+},
+{
+"n": "Ursaluna",
+"i": "Flame Orb",
+"a": "Guts",
+"nt": "",
+"m": [
+"Headlong Rush",
+"Facade",
+"Earthquake",
+"Protect"
+]
+},
+{
+"n": "Incineroar",
+"i": "Assault Vest",
+"a": "Intimidate",
+"nt": "",
+"m": [
+"Knock Off",
+"Flare Blitz",
+"U-turn",
+"Fake Out"
+]
+},
+{
+"n": "Lunala",
+"i": "Electric Seed",
+"a": "Shadow Shield",
+"nt": "",
+"m": [
+"Moongeist Beam",
+"Moonblast",
+"Trick Room",
+"Wide Guard"
+]
+}
+]
+},
+{
+"pl": "Aditya Subramanian",
+"cc": "US",
+"team": [
+{
+"n": "Dragonite",
+"i": "Choice Band",
+"a": "Inner Focus",
+"nt": "",
+"m": [
+"Extreme Speed",
+"Outrage",
+"Low Kick",
+"Aqua Jet"
+]
+},
+{
+"n": "Calyrex (Shadow)",
+"i": "Focus Sash",
+"a": "As One",
+"nt": "",
+"m": [
+"Astral Barrage",
+"Encore",
+"Psychic",
+"Protect"
+]
+},
+{
+"n": "Zamazenta",
+"i": "Rusted Shield",
+"a": "Dauntless Shield",
+"nt": "",
+"m": [
+"Body Press",
+"Heavy Slam",
+"Wide Guard",
+"Protect"
+]
+},
+{
+"n": "Raging Bolt",
+"i": "Life Orb",
+"a": "Protosynthesis",
+"nt": "",
+"m": [
+"Thunderclap",
+"Protect",
+"Thunderbolt",
+"Draco Meteor"
+]
+},
+{
+"n": "Amoonguss",
+"i": "Rocky Helmet",
+"a": "Regenerator",
+"nt": "",
+"m": [
+"Spore",
+"Protect",
+"Rage Powder",
+"Sludge Bomb"
+]
+},
+{
+"n": "Chien (Pao)",
+"i": "Assault Vest",
+"a": "Sword of Ruin",
+"nt": "",
+"m": [
+"Ice Spinner",
+"Ruination",
+"Icy Wind",
+"Sucker Punch"
+]
+}
+]
+},
+{
+"pl": "Hugo Negrete",
+"cc": "MX",
+"team": [
+{
+"n": "Raging Bolt",
+"i": "Booster Energy",
+"a": "Protosynthesis",
+"nt": "",
+"m": [
+"Thunderbolt",
+"Thunderclap",
+"Dragon Pulse",
+"Protect"
+]
+},
+{
+"n": "Zamazenta",
+"i": "Rusted Shield",
+"a": "Dauntless Shield",
+"nt": "",
+"m": [
+"Body Press",
+"Heavy Slam",
+"Wide Guard",
+"Protect"
+]
+},
+{
+"n": "Calyrex (Shadow)",
+"i": "Focus Sash",
+"a": "As One",
+"nt": "",
+"m": [
+"Astral Barrage",
+"Psychic",
+"Encore",
+"Protect"
+]
+},
+{
+"n": "Amoonguss",
+"i": "Rocky Helmet",
+"a": "Regenerator",
+"nt": "",
+"m": [
+"Sludge Bomb",
+"Spore",
+"Rage Powder",
+"Protect"
+]
+},
+{
+"n": "Dragonite",
+"i": "Choice Band",
+"a": "Inner Focus",
+"nt": "",
+"m": [
+"Extreme Speed",
+"Low Kick",
+"Outrage",
+"Aqua Jet"
+]
+},
+{
+"n": "Chien (Pao)",
+"i": "Assault Vest",
+"a": "Sword of Ruin",
+"nt": "",
+"m": [
+"Icy Wind",
+"Sucker Punch",
+"Ruination",
+"Ice Spinner"
+]
+}
+]
+},
+{
+"pl": "Luis Perez Alcocer",
+"cc": "MX",
+"team": [
+{
+"n": "Calyrex (Ice)",
+"i": "Leftovers",
+"a": "As One",
+"nt": "",
+"m": [
+"Glacial Lance",
+"Protect",
+"Leech Seed",
+"Trick Room"
+]
+},
+{
+"n": "Amoonguss",
+"i": "Rocky Helmet",
+"a": "Regenerator",
+"nt": "",
+"m": [
+"Rage Powder",
+"Spore",
+"Pollen Puff",
+"Protect"
+]
+},
+{
+"n": "Landorus",
+"i": "Life Orb",
+"a": "Sheer Force",
+"nt": "",
+"m": [
+"Earth Power",
+"Sludge Bomb",
+"Sandsear Storm",
+"Protect"
+]
+},
+{
+"n": "Incineroar",
+"i": "Assault Vest",
+"a": "Intimidate",
+"nt": "",
+"m": [
+"Fake Out",
+"Knock Off",
+"Flare Blitz",
+"U-turn"
+]
+},
+{
+"n": "Kyogre",
+"i": "Mystic Water",
+"a": "Drizzle",
+"nt": "",
+"m": [
+"Water Spout",
+"Hydro Pump",
+"Protect",
+"Thunder"
+]
+},
+{
+"n": "Smeargle",
+"i": "Focus Sash",
+"a": "Moody",
+"nt": "",
+"m": [
+"Fake Out",
+"Spore",
+"Follow Me",
+"Decorate"
 ]
 }
 ]
@@ -23445,640 +24121,121 @@
 ]
 }
 ]
-},
-{
-"t": "Special Event",
-"n": "Special Event San Juan",
-"d": "7 marzo 2026 · 99 giocatori",
-"top": 8,
-"real": true,
-"src": "https://limitlessvgc.com/tournaments/422",
-"rows": [
-{
-"pl": "Ben Grissmer",
-"cc": "US",
-"team": [
-{
-"n": "Urshifu",
-"i": "Choice Band",
-"a": "Unseen Fist",
-"nt": "",
-"m": [
-"Wicked Blow",
-"Close Combat",
-"Sucker Punch",
-"Iron Head"
-]
-},
-{
-"n": "Iron Hands",
-"i": "Safety Goggles",
-"a": "Quark Drive",
-"nt": "",
-"m": [
-"Close Combat",
-"Wild Charge",
-"Fake Out",
-"Swords Dance"
-]
-},
-{
-"n": "Farigiraf",
-"i": "Psychic Seed",
-"a": "Armor Tail",
-"nt": "",
-"m": [
-"Hyper Voice",
-"Expanding Force",
-"Protect",
-"Trick Room"
-]
-},
-{
-"n": "Torkoal",
-"i": "Choice Specs",
-"a": "Drought",
-"nt": "",
-"m": [
-"Eruption",
-"Earth Power",
-"Heat Wave",
-"Weather Ball"
-]
-},
-{
-"n": "Indeedee-F",
-"i": "Mental Herb",
-"a": "Psychic Surge",
-"nt": "",
-"m": [
-"Follow Me",
-"Healing Wish",
-"Imprison",
-"Trick Room"
-]
-},
-{
-"n": "Hatterene",
-"i": "Life Orb",
-"a": "Magic Bounce",
-"nt": "",
-"m": [
-"Expanding Force",
-"Dazzling Gleam",
-"Protect",
-"Trick Room"
-]
-}
-]
-},
-{
-"pl": "Francisco Alca Chacon",
-"cc": "PE",
-"team": [
-{
-"n": "Incineroar",
-"i": "Assault Vest",
-"a": "Intimidate",
-"nt": "",
-"m": [
-"Fake Out",
-"Flare Blitz",
-"Knock Off",
-"U-turn"
-]
-},
-{
-"n": "Amoonguss",
-"i": "Rocky Helmet",
-"a": "Regenerator",
-"nt": "",
-"m": [
-"Spore",
-"Rage Powder",
-"Sludge Bomb",
-"Protect"
-]
-},
-{
-"n": "Porygon2",
-"i": "Eviolite",
-"a": "Download",
-"nt": "",
-"m": [
-"Ice Beam",
-"Recover",
-"Trick Room"
-]
-},
-{
-"n": "Ursaluna",
-"i": "Flame Orb",
-"a": "Guts",
-"nt": "",
-"m": [
-"Facade",
-"Headlong Rush",
-"Earthquake",
-"Protect"
-]
-},
-{
-"n": "Flutter Mane",
-"i": "Booster Energy",
-"a": "Protosynthesis",
-"nt": "",
-"m": [
-"Moonblast",
-"Shadow Ball",
-"Substitute",
-"Protect"
-]
-},
-{
-"n": "Urshifu (Rapid Strike)",
-"i": "Life Orb",
-"a": "Unseen Fist",
-"nt": "",
-"m": [
-"Protect",
-"Surging Strikes",
-"Close Combat",
-"Aqua Jet"
-]
-}
-]
-},
-{
-"pl": "Rohan Muthukumar",
-"cc": "US",
-"team": [
-{
-"n": "Indeedee-F",
-"i": "Rocky Helmet",
-"a": "Psychic Surge",
-"nt": "",
-"m": [
-"Follow Me",
-"Helping Hand",
-"Trick Room",
-"Imprison"
-]
-},
-{
-"n": "Iron (Crown)",
-"i": "Booster Energy",
-"a": "Quark Drive",
-"nt": "",
-"m": [
-"Expanding Force",
-"Tachyon Cutter",
-"Calm Mind",
-"Protect"
-]
-},
-{
-"n": "Urshifu",
-"i": "Choice Band",
-"a": "Unseen Fist",
-"nt": "",
-"m": [
-"Wicked Blow",
-"Close Combat",
-"U-turn",
-"Sucker Punch"
-]
-},
-{
-"n": "Ogerpon (Wellspring)",
-"i": "Wellspring Mask",
-"a": "Water Absorb",
-"nt": "",
-"m": [
-"Ivy Cudgel",
-"Wood Hammer",
-"Follow Me",
-"Spiky Shield"
-]
-},
-{
-"n": "Incineroar",
-"i": "Assault Vest",
-"a": "Intimidate",
-"nt": "",
-"m": [
-"Fake Out",
-"Knock Off",
-"U-turn",
-"Flare Blitz"
-]
-},
-{
-"n": "Whimsicott",
-"i": "Focus Sash",
-"a": "Prankster",
-"nt": "",
-"m": [
-"Tailwind",
-"Moonblast",
-"Encore",
-"Endeavor"
-]
-}
-]
-},
-{
-"pl": "Juan Moises Perez",
-"cc": "DO",
-"team": [
-{
-"n": "Incineroar",
-"i": "Assault Vest",
-"a": "Intimidate",
-"nt": "",
-"m": [
-"Fake Out",
-"Knock Off",
-"Flare Blitz",
-"U-turn"
-]
-},
-{
-"n": "Porygon2",
-"i": "Eviolite",
-"a": "Download",
-"nt": "",
-"m": [
-"Ice Beam",
-"Recover",
-"Trick Room"
-]
-},
-{
-"n": "Ursaluna",
-"i": "Flame Orb",
-"a": "Guts",
-"nt": "",
-"m": [
-"Facade",
-"Headlong Rush",
-"Earthquake",
-"Protect"
-]
-},
-{
-"n": "Urshifu",
-"i": "Focus Sash",
-"a": "Unseen Fist",
-"nt": "",
-"m": [
-"Sucker Punch",
-"Wicked Blow",
-"Close Combat",
-"Detect"
-]
-},
-{
-"n": "Ogerpon (Wellspring)",
-"i": "Wellspring Mask",
-"a": "Water Absorb",
-"nt": "",
-"m": [
-"Ivy Cudgel",
-"Horn Leech",
-"Follow Me",
-"Spiky Shield"
-]
-},
-{
-"n": "Flutter Mane",
-"i": "Booster Energy",
-"a": "Protosynthesis",
-"nt": "",
-"m": [
-"Moonblast",
-"Shadow Ball",
-"Icy Wind",
-"Protect"
-]
-}
-]
-},
-{
-"pl": "Yuki Zaninovich",
-"cc": "US",
-"team": [
-{
-"n": "Flutter Mane",
-"i": "Booster Energy",
-"a": "Protosynthesis",
-"nt": "",
-"m": [
-"Moonblast",
-"Icy Wind",
-"Taunt",
-"Protect"
-]
-},
-{
-"n": "Chi (Yu)",
-"i": "Focus Sash",
-"a": "Beads of Ruin",
-"nt": "",
-"m": [
-"Heat Wave",
-"Overheat",
-"Dark Pulse",
-"Protect"
-]
-},
-{
-"n": "Dondozo",
-"i": "Rocky Helmet",
-"a": "Oblivious",
-"nt": "",
-"m": [
-"Wave Crash",
-"Order Up",
-"Earthquake",
-"Protect"
-]
-},
-{
-"n": "Tatsugiri",
-"i": "Safety Goggles",
-"a": "Commander",
-"nt": "",
-"m": [
-"Draco Meteor",
-"Muddy Water",
-"Helping Hand",
-"Protect"
-]
-},
-{
-"n": "Dragonite",
-"i": "Choice Band",
-"a": "Inner Focus",
-"nt": "",
-"m": [
-"Extreme Speed",
-"Outrage",
-"Iron Head",
-"Stomping Tantrum"
-]
-},
-{
-"n": "Weezing (Galar)",
-"i": "Sitrus Berry",
-"a": "Neutralizing Gas",
-"nt": "",
-"m": [
-"Sludge Bomb",
-"Poison Gas",
-"Toxic Spikes",
-"Protect"
-]
-}
-]
-},
-{
-"pl": "Sean Binek",
-"cc": "US",
-"team": [
-{
-"n": "Entei",
-"i": "Choice Band",
-"a": "Inner Focus",
-"nt": "",
-"m": [
-"Stone Edge",
-"Stomping Tantrum",
-"Extreme Speed",
-"Sacred Fire"
-]
-},
-{
-"n": "Chien (Pao)",
-"i": "Focus Sash",
-"a": "Sword of Ruin",
-"nt": "",
-"m": [
-"Icicle Crash",
-"Protect",
-"Sucker Punch",
-"Sacred Sword"
-]
-},
-{
-"n": "Raging Bolt",
-"i": "Life Orb",
-"a": "Protosynthesis",
-"nt": "",
-"m": [
-"Thunderclap",
-"Electroweb",
-"Protect",
-"Draco Meteor"
-]
-},
-{
-"n": "Rillaboom",
-"i": "Assault Vest",
-"a": "Grassy Surge",
-"nt": "",
-"m": [
-"High Horsepower",
-"Wood Hammer",
-"Grassy Glide",
-"Fake Out"
-]
-},
-{
-"n": "Flutter Mane",
-"i": "Booster Energy",
-"a": "Protosynthesis",
-"nt": "",
-"m": [
-"Moonblast",
-"Thunder Wave",
-"Icy Wind",
-"Taunt"
-]
-},
-{
-"n": "Urshifu (Rapid Strike)",
-"i": "Safety Goggles",
-"a": "Unseen Fist",
-"nt": "",
-"m": [
-"Surging Strikes",
-"Aqua Jet",
-"Close Combat",
-"Detect"
-]
-}
-]
-},
-{
-"pl": "Esteban Molina  Ávila",
-"cc": "CR",
-"team": [
-{
-"n": "Ogerpon (Hearthflame)",
-"i": "Hearthflame Mask",
-"a": "Mold Breaker",
-"nt": "",
-"m": [
-"Ivy Cudgel",
-"Grassy Glide",
-"Swords Dance",
-"Spiky Shield"
-]
-},
-{
-"n": "Urshifu (Rapid Strike)",
-"i": "Focus Sash",
-"a": "Unseen Fist",
-"nt": "",
-"m": [
-"Surging Strikes",
-"Close Combat",
-"Aqua Jet",
-"Detect"
-]
-},
-{
-"n": "Incineroar",
-"i": "Shuca Berry",
-"a": "Intimidate",
-"nt": "",
-"m": [
-"Knock Off",
-"Helping Hand",
-"Parting Shot",
-"Fake Out"
-]
-},
-{
-"n": "Rillaboom",
-"i": "Assault Vest",
-"a": "Grassy Surge",
-"nt": "",
-"m": [
-"Wood Hammer",
-"Grassy Glide",
-"U-turn",
-"Fake Out"
-]
-},
-{
-"n": "Raging Bolt",
-"i": "Booster Energy",
-"a": "Protosynthesis",
-"nt": "",
-"m": [
-"Thunderclap",
-"Dragon Pulse",
-"Calm Mind",
-"Protect"
-]
-},
-{
-"n": "Landorus",
-"i": "Life Orb",
-"a": "Sheer Force",
-"nt": "",
-"m": [
-"Earth Power",
-"Sludge Bomb",
-"Substitute",
-"Protect"
-]
-}
-]
-},
-{
-"pl": "Chandler Brtek",
-"cc": "US",
-"team": [
-{
-"n": "Iron (Crown)",
-"i": "Booster Energy",
-"a": "Quark Drive",
-"nt": "",
-"m": [
-"Expanding Force",
-"Tachyon Cutter",
-"Protect"
-]
-},
-{
-"n": "Indeedee-F",
-"i": "Rocky Helmet",
-"a": "Psychic Surge",
-"nt": "",
-"m": [
-"Follow Me",
-"Helping Hand",
-"Trick Room",
-"Imprison"
-]
-},
-{
-"n": "Ogerpon (Hearthflame)",
-"i": "Hearthflame Mask",
-"a": "Mold Breaker",
-"nt": "",
-"m": [
-"Ivy Cudgel",
-"Wood Hammer",
-"Follow Me",
-"Spiky Shield"
-]
-},
-{
-"n": "Flutter Mane",
-"i": "Choice Specs",
-"a": "Protosynthesis",
-"nt": "",
-"m": [
-"Moonblast",
-"Shadow Ball",
-"Dazzling Gleam",
-"Icy Wind"
-]
-},
-{
-"n": "Tornadus",
-"i": "Covert Cloak",
-"a": "Prankster",
-"nt": "",
-"m": [
-"Bleakwind Storm",
-"Tailwind",
-"Rain Dance",
-"Icy Wind"
-]
-},
-{
-"n": "Urshifu (Rapid Strike)",
-"i": "Life Orb",
-"a": "Unseen Fist",
-"nt": "",
-"m": [
-"Surging Strikes",
-"Close Combat",
-"Aqua Jet",
-"Detect"
-]
-}
-]
-}
-]
 }
 ],
 "bp": [
+[
+"Koen van Cann",
+"NL",
+"Stuttgart",
+451,
+1
+],
+[
+"Frederik Høj Nielsen",
+"DK",
+"Stuttgart",
+451,
+2
+],
+[
+"Antoine Guyader",
+"FR",
+"Stuttgart",
+451,
+3
+],
+[
+"Federico Camporesi",
+"IT",
+"Stuttgart",
+451,
+4
+],
+[
+"Luca Ceribelli",
+"IT",
+"Stuttgart",
+451,
+5
+],
+[
+"Matteo Ghisini",
+"IT",
+"Stuttgart",
+451,
+6
+],
+[
+"Louis Fontvieille",
+"FR",
+"Stuttgart",
+451,
+7
+],
+[
+"Marcus Koh",
+"UK",
+"Stuttgart",
+451,
+8
+],
+[
+"Anton Glagow",
+"DE",
+"Stuttgart",
+451,
+9
+],
+[
+"Alessio Ferrara",
+"IT",
+"Stuttgart",
+451,
+10
+],
+[
+"Adam Cherfaoui",
+"FR",
+"Stuttgart",
+451,
+11
+],
+[
+"Nikolaj Høj Nielsen",
+"DK",
+"Stuttgart",
+451,
+12
+],
+[
+"Louis Markl",
+"DE",
+"Stuttgart",
+451,
+13
+],
+[
+"Naoya Takasago",
+"UK",
+"Stuttgart",
+451,
+14
+],
+[
+"Antonio Samuele Quaranta",
+"IT",
+"Stuttgart",
+451,
+15
+],
+[
+"Sebastian Ernst",
+"DE",
+"Stuttgart",
+451,
+16
+],
 [
 "Javier Varela",
 "ES",
@@ -25648,118 +25805,6 @@
 16
 ],
 [
-"Alexander Canseco",
-"MX",
-"Querétaro",
-427,
-1
-],
-[
-"Otoniel Longorio López",
-"MX",
-"Querétaro",
-427,
-2
-],
-[
-"Enrique Grimaldo",
-"US",
-"Querétaro",
-427,
-3
-],
-[
-"Roi Gómez García",
-"ES",
-"Querétaro",
-427,
-4
-],
-[
-"Jeshua Rivera",
-"MX",
-"Querétaro",
-427,
-5
-],
-[
-"Aditya Subramanian",
-"US",
-"Querétaro",
-427,
-6
-],
-[
-"Hugo Negrete",
-"MX",
-"Querétaro",
-427,
-7
-],
-[
-"Luis Perez Alcocer",
-"MX",
-"Querétaro",
-427,
-8
-],
-[
-"Victor Manoath",
-"MX",
-"Querétaro",
-427,
-9
-],
-[
-"Jordan Flores",
-"MX",
-"Querétaro",
-427,
-10
-],
-[
-"Hector Miguel Hurtado Romero",
-"MX",
-"Querétaro",
-427,
-11
-],
-[
-"José Roberto Núñez",
-"MX",
-"Querétaro",
-427,
-12
-],
-[
-"Saúl Morones",
-"MX",
-"Querétaro",
-427,
-13
-],
-[
-"Andrew Armstrong",
-"US",
-"Querétaro",
-427,
-14
-],
-[
-"Steven stewart",
-"MX",
-"Querétaro",
-427,
-15
-],
-[
-"Daniela Hernandez",
-"MX",
-"Querétaro",
-427,
-16
-],
-[
 "Bhushan Thumsi",
 "US",
 "Orlando, FL",
@@ -25869,6 +25914,118 @@
 "US",
 "Orlando, FL",
 426,
+16
+],
+[
+"Alexander Canseco",
+"MX",
+"Querétaro",
+427,
+1
+],
+[
+"Otoniel Longorio López",
+"MX",
+"Querétaro",
+427,
+2
+],
+[
+"Enrique Grimaldo",
+"US",
+"Querétaro",
+427,
+3
+],
+[
+"Roi Gómez García",
+"ES",
+"Querétaro",
+427,
+4
+],
+[
+"Jeshua Rivera",
+"MX",
+"Querétaro",
+427,
+5
+],
+[
+"Aditya Subramanian",
+"US",
+"Querétaro",
+427,
+6
+],
+[
+"Hugo Negrete",
+"MX",
+"Querétaro",
+427,
+7
+],
+[
+"Luis Perez Alcocer",
+"MX",
+"Querétaro",
+427,
+8
+],
+[
+"Victor Manoath",
+"MX",
+"Querétaro",
+427,
+9
+],
+[
+"Jordan Flores",
+"MX",
+"Querétaro",
+427,
+10
+],
+[
+"Hector Miguel Hurtado Romero",
+"MX",
+"Querétaro",
+427,
+11
+],
+[
+"José Roberto Núñez",
+"MX",
+"Querétaro",
+427,
+12
+],
+[
+"Saúl Morones",
+"MX",
+"Querétaro",
+427,
+13
+],
+[
+"Andrew Armstrong",
+"US",
+"Querétaro",
+427,
+14
+],
+[
+"Steven stewart",
+"MX",
+"Querétaro",
+427,
+15
+],
+[
+"Daniela Hernandez",
+"MX",
+"Querétaro",
+427,
 16
 ],
 [
@@ -26097,6 +26254,46 @@
 ]
 ],
 "ita": [
+{
+"pl": "Federico Camporesi",
+"t": "Regional Stuttgart",
+"p": 4,
+"d": "28 novembre 2026",
+"n": 982,
+"id": 451
+},
+{
+"pl": "Luca Ceribelli",
+"t": "Regional Stuttgart",
+"p": 5,
+"d": "28 novembre 2026",
+"n": 982,
+"id": 451
+},
+{
+"pl": "Matteo Ghisini",
+"t": "Regional Stuttgart",
+"p": 6,
+"d": "28 novembre 2026",
+"n": 982,
+"id": 451
+},
+{
+"pl": "Alessio Ferrara",
+"t": "Regional Stuttgart",
+"p": 10,
+"d": "28 novembre 2026",
+"n": 982,
+"id": 451
+},
+{
+"pl": "Antonio Samuele Quaranta",
+"t": "Regional Stuttgart",
+"p": 15,
+"d": "28 novembre 2026",
+"n": 982,
+"id": 451
+},
 {
 "pl": "Federico Camporesi",
 "t": "LAIC 2026–27, São Paulo",
@@ -26896,6 +27093,14 @@
 ],
 "Clefable": [
 "Folletto"
+],
+"Rhyperior": [
+"Terra",
+"Roccia"
+],
+"Dragapult": [
+"Drago",
+"Spettro"
 ]
 }
 }
