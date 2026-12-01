@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T17:03:03+00:00",
+ "updated": "2026-12-01T18:02:14+00:00",
  "events": [
   {
    "name": "Extreme Speed Adios MC",
@@ -141,7 +141,7 @@
    "bo": "Bo3",
    "date": "2026-12-02",
    "time": "23:30",
-   "players": 190,
+   "players": 192,
    "url": "https://play.limitlesstcg.com/tournament/6b0dab6ee0b5cca158bc0c77/details",
    "reg_letto": true
   },
@@ -157,7 +157,7 @@
    "bo": null,
    "date": "2026-12-03",
    "time": "00:00",
-   "players": 52,
+   "players": 53,
    "url": "https://play.limitlesstcg.com/tournament/6aff0e979c256f7bbd23ff05/details",
    "reg_letto": true
   },
@@ -349,7 +349,7 @@
    "bo": "Bo3",
    "date": "2026-12-04",
    "time": "16:30",
-   "players": 41,
+   "players": 43,
    "url": "https://play.limitlesstcg.com/tournament/6b0b8345e0b5cca158bbfe37/details",
    "reg_letto": true
   },
@@ -398,7 +398,7 @@
    "bo": "Bo3",
    "date": "2026-12-04",
    "time": "19:00",
-   "players": 10,
+   "players": 11,
    "url": "https://play.limitlesstcg.com/tournament/6b0c07d0e0b5cca158bc0185/details",
    "reg_letto": true
   },
@@ -442,7 +442,7 @@
    "bo": null,
    "date": "2026-12-05",
    "time": "00:00",
-   "players": 35,
+   "players": 37,
    "url": "https://play.limitlesstcg.com/tournament/6b0a89e0e0b5cca158bbf696/details",
    "reg_letto": true
   },
@@ -506,7 +506,7 @@
    "bo": null,
    "date": "2026-12-05",
    "time": "11:00",
-   "players": 14,
+   "players": 15,
    "url": "https://play.limitlesstcg.com/tournament/6b0c21f5e0b5cca158bc0217/details",
    "reg_letto": true
   },
@@ -1372,7 +1372,7 @@
    "bo": "Bo3",
    "date": "2027-01-02",
    "time": "15:00",
-   "players": 14,
+   "players": 15,
    "url": "https://play.limitlesstcg.com/tournament/6b0e2882ada8eea1c94d69db/details",
    "reg_letto": true
   },
