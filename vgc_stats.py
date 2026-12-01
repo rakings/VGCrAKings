@@ -439,8 +439,25 @@ def list_events():
             print("RK9 ha gia' il round 1 di %s (Pokedata dice ancora «non iniziato»): lo considero in corso." % o["name"])
     completa_date(out)
     vecchi_in_corso(out)
+    gia_completi(out)
     out.sort(key=lambda e: e["start"], reverse=True)
     return out
+
+
+def gia_completi(events, t=None):
+    """Pokedata puo' lasciare «running» per giorni un torneo gia' finito (Stoccarda 2027: finale alle 18:33 del 29 novembre,
+    il 1 dicembre era ancora «in corso»). Se nei NOSTRI dati il torneo e' completo e la finale della Top 8 e' finita da piu'
+    di FINALE_ORE, e' finito, qualunque cosa dica Pokedata. I tornei tenuti in corso a mano (forza_live.txt) non si toccano."""
+    t = time.time() if t is None else t
+    forzati = eventi_forzati()
+    for e in events:
+        if e.get("status") != "running" or str(e["id"]) in forzati:
+            continue
+        meta = load(os.path.join(OUT, str(e["id"]), "meta.json"), {})
+        if meta.get("complete") and meta.get("finale_alle") and t - meta["finale_alle"] >= FINALE_ORE * 3600:
+            print("%s: Pokedata lo segna ancora in corso, ma la finale della Top 8 e' finita e i dati sono completi: finito." % e["name"])
+            e["status"] = "finished"
+    return events
 
 
 GIORNI_IN_CORSO = 4    # un regionale finito da piu' di 4 giorni non puo' essere «in corso», anche se Pokedata lo segna cosi'
@@ -1524,7 +1541,7 @@ def main():
     ap.add_argument("--max-events", type=int, default=2, help="con --auto: quanti regionali finiti non raccolti per giro")
     a = ap.parse_args()
     budget = int(os.environ.get("VGC_BUDGET", "6"))
-    print("Versione del collettore: 2026-11-28d (sconfitte a tavolino di RK9 riconosciute e mostrate come tali, non come bye; parte anche solo con RK9 se Pokedata non ha ancora i dati; RK9 fonte principale di abbinamenti, risultati e classifica con Pokedata di riserva automatica, interruttore RK9_ATTIVO; regola fissa: mai chiuso prima della finale della Top 8; se carichi una versione nuova il giro in corso cambia turno entro 10 minuti; non chiude il torneo se l'elenco di Pokedata lo da' ancora in corso, tutte le forme dei Pokemon prese da Showdown, pubblicazione a eventi: pairings, round chiuso e Top 8 subito, 18 minuti di pausa dopo i pairings, parziali a gruppi di tavoli secondo le pubblicazioni di Cloudflare rimaste nel mese, segue i tornei di piu' giorni anche se Pokedata li segna «finito» a fine giornata, elenco dei regionali riletto ogni 10 minuti; segue da solo i tornei che Pokedata lascia «non iniziato» anche se sono partiti, mette da solo la data di partenza se Pokedata non la da' (file date_manuali.json per le eccezioni), rilancio automatico: cambio turno al primo round nuovo dopo 4 ore e 52, segue il regionale anche se Pokedata lo segna «finito» troppo presto o se scrivi il suo id in forza_live.txt, si ferma 1 ora dopo la finale della Top 8, salvataggio su GitHub robusto, pausa 10 minuti (12 dal 4° torneo del mese), Top 8 ogni 5 minuti)")
+    print("Versione del collettore: 2026-12-01a (torneo completo e finale della Top 8 finita da 1 ora = finito subito nell'elenco, anche se Pokedata lo lascia «in corso»; sconfitte a tavolino di RK9 riconosciute e mostrate come tali, non come bye; parte anche solo con RK9 se Pokedata non ha ancora i dati; RK9 fonte principale di abbinamenti, risultati e classifica con Pokedata di riserva automatica, interruttore RK9_ATTIVO; regola fissa: mai chiuso prima della finale della Top 8; se carichi una versione nuova il giro in corso cambia turno entro 10 minuti; non chiude il torneo se l'elenco di Pokedata lo da' ancora in corso, tutte le forme dei Pokemon prese da Showdown, pubblicazione a eventi: pairings, round chiuso e Top 8 subito, 18 minuti di pausa dopo i pairings, parziali a gruppi di tavoli secondo le pubblicazioni di Cloudflare rimaste nel mese, segue i tornei di piu' giorni anche se Pokedata li segna «finito» a fine giornata, elenco dei regionali riletto ogni 10 minuti; segue da solo i tornei che Pokedata lascia «non iniziato» anche se sono partiti, mette da solo la data di partenza se Pokedata non la da' (file date_manuali.json per le eccezioni), rilancio automatico: cambio turno al primo round nuovo dopo 4 ore e 52, segue il regionale anche se Pokedata lo segna «finito» troppo presto o se scrivi il suo id in forza_live.txt, si ferma 1 ora dopo la finale della Top 8, salvataggio su GitHub robusto, pausa 10 minuti (12 dal 4° torneo del mese), Top 8 ogni 5 minuti)")
     print("%s - massimo %d richieste" % ("SALVATAGGIO" if a.write else "PROVA (non salva nulla)", budget))
     try:
         if a.cf_test:
