@@ -5,6 +5,31 @@
  ],
  "richieste": [
   {
+   "id": "reg-224764828",
+   "v": 3,
+   "tipo": "regionale",
+   "rif": 0,
+   "creata": "2026-12-01T23:33:30Z",
+   "data": "2026-12-04",
+   "titolo": "Storia: Las Vegas Regional Championships",
+   "sotto": "Las Vegas, Stati Uniti · ven 4 dic",
+   "img": "social/img/reg-224764828.jpg",
+   "link": "https://rakings.github.io/VGCrAKings/#regionali",
+   "ig": {
+    "stato": "da approvare",
+    "testo": "Tag:"
+   },
+   "x": {
+    "stato": "da approvare",
+    "testo": "🏆 Las Vegas Regional Championships · in 2 days\n📍 Las Vegas, USA\nFollow it live in the app 👇\nhttps://rakings.github.io/VGCrAKings/#regionali\n#PokemonChampions #VGC"
+   },
+   "storia": true,
+   "yt": {
+    "stato": "da approvare",
+    "testo": "Tag #Shorts"
+   }
+  },
+  {
    "id": "mon-202649",
    "v": 3,
    "tipo": "money",
@@ -213,7 +238,7 @@
   "ok": true,
   "msg": "collegato",
   "account": "vgc_rakings",
-  "quando": "2026-12-01T02:34:02Z"
+  "quando": "2026-12-01T23:33:31Z"
  },
  "fatti": [
   "sto-116899157",
@@ -223,7 +248,8 @@
   "mon-202648",
   "reg-33661298",
   "sto-247250579",
-  "mon-202649"
+  "mon-202649",
+  "reg-224764828"
  ],
  "tornei_dal": "2026-11-16T07:51:42Z",
  "storie_dal": "2026-11-16T08:29:54Z",
