@@ -12,7 +12,7 @@ android {
     compileSdk 36
     defaultConfig {
         applicationId 'com.rakings.vgc'
-        minSdk 23
+        minSdk 24
         targetSdk 36
         versionCode versione
         versionName '1.0.' + versione
