@@ -1,38 +1,6 @@
 {
- "updated": "2026-12-01T23:32:54+00:00",
+ "updated": "2026-12-02T02:33:25+00:00",
  "events": [
-  {
-   "name": "VGC UmbreNews 01.12.2026 #42 - Champion",
-   "org": "",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": "Bo3",
-   "date": "2026-12-01",
-   "time": "17:30",
-   "players": 26,
-   "url": "https://play.limitlesstcg.com/tournament/6b06a635e0b5cca158bbd108/details",
-   "bo_letto": true
-  },
-  {
-   "name": "ValkrixVGC Rising Champions League #13",
-   "org": "Valkrix/ Pokemon Champions VGC",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": "Bo3",
-   "date": "2026-12-01",
-   "time": "13:00",
-   "players": 22,
-   "url": "https://play.limitlesstcg.com/tournament/6b0cc242e0b5cca158bc06e5/details",
-   "reg_letto": true
-  },
   {
    "name": "🇧🇷 Hit Nexus #5 | Pokémon Champions",
    "org": "Hit Legends TCG",
@@ -61,7 +29,7 @@
    "bo": null,
    "date": "2026-12-02",
    "time": "17:00",
-   "players": 20,
+   "players": 22,
    "url": "https://play.limitlesstcg.com/tournament/6b0666d0e0b5cca158bbd01d/details",
    "reg_letto": true
   },
@@ -77,7 +45,7 @@
    "bo": "Bo3",
    "date": "2026-12-02",
    "time": "19:00",
-   "players": 52,
+   "players": 56,
    "url": "https://play.limitlesstcg.com/tournament/6ad8f1978a8383117e3f0c28/details",
    "reg_letto": true
   },
@@ -125,7 +93,7 @@
    "bo": "Bo3",
    "date": "2026-12-02",
    "time": "23:30",
-   "players": 202,
+   "players": 209,
    "url": "https://play.limitlesstcg.com/tournament/6b0dab6ee0b5cca158bc0c77/details",
    "reg_letto": true
   },
@@ -141,7 +109,7 @@
    "bo": null,
    "date": "2026-12-03",
    "time": "00:00",
-   "players": 61,
+   "players": 64,
    "url": "https://play.limitlesstcg.com/tournament/6aff0e979c256f7bbd23ff05/details",
    "reg_letto": true
   },
@@ -157,7 +125,7 @@
    "bo": "Bo3",
    "date": "2026-12-03",
    "time": "00:30",
-   "players": 9,
+   "players": 11,
    "url": "https://play.limitlesstcg.com/tournament/6b0dcc4bada8eea1c94d6505/details",
    "reg_letto": true
   },
@@ -221,7 +189,7 @@
    "bo": null,
    "date": "2026-12-03",
    "time": "19:00",
-   "players": 10,
+   "players": 11,
    "url": "https://play.limitlesstcg.com/tournament/6ab2b515e905c1db68747d6a/details",
    "reg_letto": true
   },
@@ -269,7 +237,7 @@
    "bo": "Bo1",
    "date": "2026-12-04",
    "time": "00:15",
-   "players": 4,
+   "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6b0ec65fe0b5cca158bc192c/details",
    "reg_letto": true
   },
@@ -333,7 +301,7 @@
    "bo": "Bo3",
    "date": "2026-12-04",
    "time": "16:30",
-   "players": 59,
+   "players": 61,
    "url": "https://play.limitlesstcg.com/tournament/6b0b8345e0b5cca158bbfe37/details",
    "reg_letto": true
   },
@@ -349,7 +317,7 @@
    "bo": "Bo3",
    "date": "2026-12-04",
    "time": "18:30",
-   "players": 21,
+   "players": 23,
    "url": "https://play.limitlesstcg.com/tournament/6b0e3e53ada8eea1c94d6b0f/details",
    "reg_letto": true
   },
@@ -426,7 +394,7 @@
    "bo": null,
    "date": "2026-12-05",
    "time": "00:00",
-   "players": 42,
+   "players": 49,
    "url": "https://play.limitlesstcg.com/tournament/6b0a89e0e0b5cca158bbf696/details",
    "reg_letto": true
   },
@@ -506,8 +474,24 @@
    "bo": null,
    "date": "2026-12-05",
    "time": "14:00",
-   "players": 19,
+   "players": 21,
    "url": "https://play.limitlesstcg.com/tournament/6b075278ada8eea1c94d2a21/details",
+   "reg_letto": true
+  },
+  {
+   "name": "ValkrixVGC Rising Champions League #14",
+   "org": "Valkrix/ Pokemon Champions VGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": "Bo3",
+   "date": "2026-12-05",
+   "time": "14:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b0f61e3ada8eea1c94d737b/details",
    "reg_letto": true
   },
   {
@@ -575,22 +559,6 @@
    "reg_letto": true
   },
   {
-   "name": "Raichu Rivalry",
-   "org": "Raichu Rivalry VGC",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-06",
-   "time": "01:00",
-   "players": 3,
-   "url": "https://play.limitlesstcg.com/tournament/6b0f44e5ada8eea1c94d71f9/details",
-   "reg_letto": true
-  },
-  {
    "name": "Culture Cup #3 | Practice Tour",
    "org": "iClan",
    "mode": "online",
@@ -607,7 +575,23 @@
    "reg_letto": true
   },
   {
-   "name": "ValkrixVGC Champions League #11 |Shiny Heatran|",
+   "name": "Raichu Rivalry",
+   "org": "Raichu Rivalry VGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-06",
+   "time": "01:00",
+   "players": 3,
+   "url": "https://play.limitlesstcg.com/tournament/6b0f44e5ada8eea1c94d71f9/details",
+   "reg_letto": true
+  },
+  {
+   "name": "ValkrixVGC Champions League #12 |Shiny Heatran|",
    "org": "Valkrix/ Pokemon Champions VGC",
    "mode": "online",
    "type": "Torneo",
@@ -618,7 +602,7 @@
    "bo": "Bo3",
    "date": "2026-12-06",
    "time": "02:00",
-   "players": 1,
+   "players": 3,
    "url": "https://play.limitlesstcg.com/tournament/6b0cc4d0e0b5cca158bc0701/details",
    "reg_letto": true
   },
@@ -890,7 +874,7 @@
    "bo": null,
    "date": "2026-12-11",
    "time": "01:00",
-   "players": 1,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6ad8ed9a8a8383117e3f0bae/details",
    "reg_letto": true
   },
@@ -1008,22 +992,6 @@
    "reg_letto": true
   },
   {
-   "name": "Hatterene Series Weekly #16 2027 - 7PM UTC - M-D",
-   "org": "Hatterene Series",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": null,
-   "date": "2026-12-16",
-   "time": "19:00",
-   "players": 0,
-   "url": "https://play.limitlesstcg.com/tournament/6b087754e0b5cca158bbe0ce/details",
-   "reg_letto": true
-  },
-  {
    "name": "Alpensee Tour (Reg M-D) #88",
    "org": "Alpensee eSports e.V.",
    "mode": "online",
@@ -1037,6 +1005,22 @@
    "time": "19:00",
    "players": 0,
    "url": "https://play.limitlesstcg.com/tournament/6afff3f6e0b5cca158bb96d1/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Hatterene Series Weekly #16 2027 - 7PM UTC - M-D",
+   "org": "Hatterene Series",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": null,
+   "date": "2026-12-16",
+   "time": "19:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b087754e0b5cca158bbe0ce/details",
    "reg_letto": true
   },
   {
@@ -1180,7 +1164,7 @@
    "bo": "Bo3",
    "date": "2026-12-19",
    "time": "21:00",
-   "players": 4,
+   "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6b0f1e53ada8eea1c94d6fbf/details",
    "reg_letto": true
   },
