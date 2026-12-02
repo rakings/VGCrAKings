@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:03:32+00:00",
+ "updated": "2026-12-02T18:32:29+00:00",
  "events": [
   {
    "name": "Chilled Beans - M-D VGC Testfire 4x Heatran Prizes",
@@ -15,6 +15,22 @@
    "time": "19:00",
    "players": 19,
    "url": "https://play.limitlesstcg.com/tournament/6afd9c84ee43ef7891477ea1/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Alpensee Tour (Reg M-D) #86",
+   "org": "Alpensee eSports e.V.",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-02",
+   "time": "19:00",
+   "players": 134,
+   "url": "https://play.limitlesstcg.com/tournament/6ad8f1978a8383117e3f0c28/details",
    "reg_letto": true
   },
   {
@@ -50,22 +66,6 @@
    "reg_letto": true
   },
   {
-   "name": "Alpensee Tour (Reg M-D) #86",
-   "org": "Alpensee eSports e.V.",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-02",
-   "time": "19:00",
-   "players": 134,
-   "url": "https://play.limitlesstcg.com/tournament/6ad8f1978a8383117e3f0c28/details",
-   "reg_letto": true
-  },
-  {
    "name": "Hatterene Series Weekly #14 2027 - 7PM UTC - M-D",
    "org": "Hatterene Series",
    "mode": "online",
@@ -93,24 +93,8 @@
    "bo": "Bo3",
    "date": "2026-12-02",
    "time": "23:30",
-   "players": 264,
+   "players": 265,
    "url": "https://play.limitlesstcg.com/tournament/6b0dab6ee0b5cca158bc0c77/details",
-   "reg_letto": true
-  },
-  {
-   "name": "🍋Sitrus-Series🍋|Champions-MD|#85",
-   "org": "HM4coach & The Boys",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": null,
-   "date": "2026-12-03",
-   "time": "00:00",
-   "players": 90,
-   "url": "https://play.limitlesstcg.com/tournament/6aff0e979c256f7bbd23ff05/details",
    "reg_letto": true
   },
   {
@@ -125,8 +109,24 @@
    "bo": "Bo1",
    "date": "2026-12-03",
    "time": "00:00",
-   "players": 16,
+   "players": 20,
    "url": "https://play.limitlesstcg.com/tournament/6b104e9fe0b5cca158bc231d/details",
+   "reg_letto": true
+  },
+  {
+   "name": "🍋Sitrus-Series🍋|Champions-MD|#85",
+   "org": "HM4coach & The Boys",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": null,
+   "date": "2026-12-03",
+   "time": "00:00",
+   "players": 94,
+   "url": "https://play.limitlesstcg.com/tournament/6aff0e979c256f7bbd23ff05/details",
    "reg_letto": true
   },
   {
@@ -141,7 +141,7 @@
    "bo": "Bo3",
    "date": "2026-12-03",
    "time": "00:30",
-   "players": 14,
+   "players": 15,
    "url": "https://play.limitlesstcg.com/tournament/6b0dcc4bada8eea1c94d6505/details",
    "reg_letto": true
   },
@@ -210,22 +210,6 @@
    "reg_letto": true
   },
   {
-   "name": "VGC Gemeinde Showdown #15",
-   "org": "VGC Gemeinde",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": null,
-   "date": "2026-12-03",
-   "time": "19:00",
-   "players": 15,
-   "url": "https://play.limitlesstcg.com/tournament/6ab2b515e905c1db68747d6a/details",
-   "reg_letto": true
-  },
-  {
    "name": "Mons at Noon - #1 - $10 Prize!",
    "org": "Cards At Night",
    "mode": "online",
@@ -239,6 +223,22 @@
    "time": "19:00",
    "players": 15,
    "url": "https://play.limitlesstcg.com/tournament/6b0ce453ada8eea1c94d5d7f/details",
+   "reg_letto": true
+  },
+  {
+   "name": "VGC Gemeinde Showdown #15",
+   "org": "VGC Gemeinde",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": null,
+   "date": "2026-12-03",
+   "time": "19:00",
+   "players": 15,
+   "url": "https://play.limitlesstcg.com/tournament/6ab2b515e905c1db68747d6a/details",
    "reg_letto": true
   },
   {
@@ -301,24 +301,8 @@
    "bo": null,
    "date": "2026-12-04",
    "time": "01:00",
-   "players": 2,
+   "players": 3,
    "url": "https://play.limitlesstcg.com/tournament/6ad8ecc3115c12b73a5a905e/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Pre-Vegas Reg MC #2",
-   "org": "Hoagiemon Pokemon",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": "Bo3",
-   "date": "2026-12-04",
-   "time": "01:00",
-   "players": 1,
-   "url": "https://play.limitlesstcg.com/tournament/6b102398e0b5cca158bc21ff/details",
    "reg_letto": true
   },
   {
@@ -335,6 +319,22 @@
    "time": "01:00",
    "players": 0,
    "url": "https://play.limitlesstcg.com/tournament/6b0a0021ada8eea1c94d42cc/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Pre-Vegas Reg MC #2",
+   "org": "Hoagiemon Pokemon",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": "Bo3",
+   "date": "2026-12-04",
+   "time": "01:00",
+   "players": 1,
+   "url": "https://play.limitlesstcg.com/tournament/6b102398e0b5cca158bc21ff/details",
    "reg_letto": true
   },
   {
@@ -370,22 +370,6 @@
    "reg_letto": true
   },
   {
-   "name": "⛩️Chadweezy95 VGC | Battle of Mega Heatran TM43!⛩️",
-   "org": "Chadweezy95",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": "Bo3",
-   "date": "2026-12-04",
-   "time": "18:30",
-   "players": 27,
-   "url": "https://play.limitlesstcg.com/tournament/6b0e3e53ada8eea1c94d6b0f/details",
-   "reg_letto": true
-  },
-  {
    "name": "REG. M-D|👑CROWN FIGHT Bo3 TOUR #93👑",
    "org": "Kampfstube",
    "mode": "online",
@@ -401,6 +385,22 @@
    "url": "https://play.limitlesstcg.com/tournament/6ac968ba115c12b73a5a00f5/details",
    "reg_letto": true,
    "bo_letto": true
+  },
+  {
+   "name": "⛩️Chadweezy95 VGC | Battle of Mega Heatran TM43!⛩️",
+   "org": "Chadweezy95",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": "Bo3",
+   "date": "2026-12-04",
+   "time": "18:30",
+   "players": 28,
+   "url": "https://play.limitlesstcg.com/tournament/6b0e3e53ada8eea1c94d6b0f/details",
+   "reg_letto": true
   },
   {
    "name": "Reg M-D Auftaktturnier",
@@ -506,7 +506,7 @@
    "bo": "Bo3",
    "date": "2026-12-05",
    "time": "06:00",
-   "players": 0,
+   "players": 1,
    "url": "https://play.limitlesstcg.com/tournament/6b105451ada8eea1c94d7802/details",
    "reg_letto": true
   },
@@ -554,7 +554,7 @@
    "bo": null,
    "date": "2026-12-05",
    "time": "14:00",
-   "players": 35,
+   "players": 38,
    "url": "https://play.limitlesstcg.com/tournament/6b075278ada8eea1c94d2a21/details",
    "reg_letto": true
   },
@@ -586,7 +586,7 @@
    "bo": "Bo1",
    "date": "2026-12-05",
    "time": "17:00",
-   "players": 5,
+   "players": 6,
    "url": "https://play.limitlesstcg.com/tournament/6b101d30ada8eea1c94d7699/details",
    "reg_letto": true
   },
@@ -778,7 +778,7 @@
    "bo": "Bo1",
    "date": "2026-12-06",
    "time": "14:30",
-   "players": 24,
+   "players": 25,
    "url": "https://play.limitlesstcg.com/tournament/6b0d71a9ada8eea1c94d5fa8/details",
    "reg_letto": true
   },
@@ -943,7 +943,7 @@
    "reg_letto": true
   },
   {
-   "name": "Beaniest battle of the Beans! #7 M-D Shiny Prizes",
+   "name": "Beans VGC! #7 M-D 2x Shiny 2x Legendary Prizes",
    "org": "Bean Battles",
    "mode": "online",
    "type": "Torneo",
@@ -1083,7 +1083,7 @@
    "bo": null,
    "date": "2026-12-12",
    "time": "10:00",
-   "players": 54,
+   "players": 55,
    "url": "https://play.limitlesstcg.com/tournament/6af9f938b2fccaf0272d3610/details",
    "reg_letto": true
   },
