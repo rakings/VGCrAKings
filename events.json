@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:33:07+00:00",
+ "updated": "2026-12-02T08:33:28+00:00",
  "events": [
   {
    "name": "🇧🇷 Hit Nexus #5 | Pokémon Champions",
@@ -29,7 +29,7 @@
    "bo": null,
    "date": "2026-12-02",
    "time": "17:00",
-   "players": 26,
+   "players": 31,
    "url": "https://play.limitlesstcg.com/tournament/6b0666d0e0b5cca158bbd01d/details",
    "reg_letto": true
   },
@@ -45,7 +45,7 @@
    "bo": "Bo3",
    "date": "2026-12-02",
    "time": "19:00",
-   "players": 57,
+   "players": 59,
    "url": "https://play.limitlesstcg.com/tournament/6ad8f1978a8383117e3f0c28/details",
    "reg_letto": true
   },
@@ -61,7 +61,7 @@
    "bo": null,
    "date": "2026-12-02",
    "time": "19:00",
-   "players": 9,
+   "players": 12,
    "url": "https://play.limitlesstcg.com/tournament/6afd9c84ee43ef7891477ea1/details",
    "reg_letto": true
   },
@@ -93,7 +93,7 @@
    "bo": "Bo3",
    "date": "2026-12-02",
    "time": "23:30",
-   "players": 222,
+   "players": 229,
    "url": "https://play.limitlesstcg.com/tournament/6b0dab6ee0b5cca158bc0c77/details",
    "reg_letto": true
   },
@@ -141,7 +141,7 @@
    "bo": "Bo3",
    "date": "2026-12-03",
    "time": "02:00",
-   "players": 17,
+   "players": 19,
    "url": "https://play.limitlesstcg.com/tournament/6b0ccc55ada8eea1c94d5c33/details",
    "reg_letto": true
   },
@@ -162,22 +162,6 @@
    "reg_letto": true
   },
   {
-   "name": "VGC Gemeinde Showdown #15",
-   "org": "VGC Gemeinde",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": null,
-   "date": "2026-12-03",
-   "time": "19:00",
-   "players": 11,
-   "url": "https://play.limitlesstcg.com/tournament/6ab2b515e905c1db68747d6a/details",
-   "reg_letto": true
-  },
-  {
    "name": "Mons at Noon - #1 - $10 Prize!",
    "org": "Cards At Night",
    "mode": "online",
@@ -191,6 +175,22 @@
    "time": "19:00",
    "players": 11,
    "url": "https://play.limitlesstcg.com/tournament/6b0ce453ada8eea1c94d5d7f/details",
+   "reg_letto": true
+  },
+  {
+   "name": "VGC Gemeinde Showdown #15",
+   "org": "VGC Gemeinde",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": null,
+   "date": "2026-12-03",
+   "time": "19:00",
+   "players": 11,
+   "url": "https://play.limitlesstcg.com/tournament/6ab2b515e905c1db68747d6a/details",
    "reg_letto": true
   },
   {
@@ -301,7 +301,7 @@
    "bo": "Bo3",
    "date": "2026-12-04",
    "time": "16:30",
-   "players": 61,
+   "players": 64,
    "url": "https://play.limitlesstcg.com/tournament/6b0b8345e0b5cca158bbfe37/details",
    "reg_letto": true
   },
@@ -463,22 +463,6 @@
    "reg_letto": true
   },
   {
-   "name": "ValkrixVGC Rising Champions League #14",
-   "org": "Valkrix/ Pokemon Champions VGC",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": "Bo3",
-   "date": "2026-12-05",
-   "time": "14:00",
-   "players": 0,
-   "url": "https://play.limitlesstcg.com/tournament/6b0f61e3ada8eea1c94d737b/details",
-   "reg_letto": true
-  },
-  {
    "name": "⚔️Torre Lotta Cup #5⚔️ 🏆50€ Amazon Gift Cards🏆",
    "org": "LaggerVGC",
    "mode": "online",
@@ -492,6 +476,22 @@
    "time": "14:00",
    "players": 22,
    "url": "https://play.limitlesstcg.com/tournament/6b075278ada8eea1c94d2a21/details",
+   "reg_letto": true
+  },
+  {
+   "name": "ValkrixVGC Rising Champions League #14",
+   "org": "Valkrix/ Pokemon Champions VGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": "Bo3",
+   "date": "2026-12-05",
+   "time": "14:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b0f61e3ada8eea1c94d737b/details",
    "reg_letto": true
   },
   {
@@ -815,6 +815,22 @@
    "reg_letto": true
   },
   {
+   "name": "VGC UmbreNews 08.12.2026 #43 - Champion",
+   "org": "UmbreNews",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-08",
+   "time": "17:30",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b0fd34ae0b5cca158bc208b/details",
+   "reg_letto": true
+  },
+  {
    "name": "Alpensee Tour (Reg M-D) #87",
    "org": "Alpensee eSports e.V.",
    "mode": "online",
@@ -1008,22 +1024,6 @@
    "reg_letto": true
   },
   {
-   "name": "Alpensee Tour (Reg M-D) #88",
-   "org": "Alpensee eSports e.V.",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-16",
-   "time": "19:00",
-   "players": 0,
-   "url": "https://play.limitlesstcg.com/tournament/6afff3f6e0b5cca158bb96d1/details",
-   "reg_letto": true
-  },
-  {
    "name": "Hatterene Series Weekly #16 2027 - 7PM UTC - M-D",
    "org": "Hatterene Series",
    "mode": "online",
@@ -1037,6 +1037,22 @@
    "time": "19:00",
    "players": 0,
    "url": "https://play.limitlesstcg.com/tournament/6b087754e0b5cca158bbe0ce/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Alpensee Tour (Reg M-D) #88",
+   "org": "Alpensee eSports e.V.",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6afff3f6e0b5cca158bb96d1/details",
    "reg_letto": true
   },
   {
@@ -1406,6 +1422,22 @@
    "time": "01:00",
    "players": 0,
    "url": "https://play.limitlesstcg.com/tournament/6ad8eea18a8383117e3f0bb6/details",
+   "reg_letto": true
+  },
+  {
+   "name": "⛩️Chadweezy95 VGC Reg M-D|$500 Cash💰Tournament!⛩️",
+   "org": "Chadweezy95",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "$500",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2027-01-01",
+   "time": "16:30",
+   "players": 1,
+   "url": "https://play.limitlesstcg.com/tournament/6b0ce0d0ada8eea1c94d5d7d/details",
    "reg_letto": true
   },
   {
