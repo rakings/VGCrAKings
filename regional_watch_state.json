@@ -229,6 +229,11 @@
    "name": "Birmingham Regional Championships",
    "link": "https://rk9.gg/event/pokemon-birmingham-2027",
    "opens": "2026-12-02T19:00:00+00:00"
+  },
+  "2027-seattle-pokemon-regional-championships": {
+   "name": "Seattle Regional Championships",
+   "link": "https://rk9.gg/event/pokemon-seattle-2027",
+   "opens": "2026-12-10T03:00:00+00:00"
   }
  },
  "vr": {
@@ -497,10 +502,10 @@
  },
  "vr_controllo": {
   "ok": true,
-  "quando": "2026-12-02T15:48+00:00",
-  "pagine": 24,
+  "quando": "2026-12-02T17:49+00:00",
+  "pagine": 23,
   "senza_pagina": 1,
-  "errori": 0,
+  "errori": 1,
   "problemi": []
  }
 }
