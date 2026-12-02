@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-02T15:32:59+00:00",
+ "updated": "2026-12-02T17:03:21+00:00",
  "events": [
-  {
-   "name": "🇧🇷 Hit Nexus #5 | Pokémon Champions",
-   "org": "Hit Legends TCG",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": null,
-   "date": "2026-12-02",
-   "time": "00:00",
-   "players": 9,
-   "url": "https://play.limitlesstcg.com/tournament/6b09fd1cada8eea1c94d42a0/details",
-   "reg_letto": true
-  },
   {
    "name": "ApexVGC REG MD TOUR-1 (Prize-Shiny Tastugiri)",
    "org": "ApexVGC",
@@ -34,19 +18,19 @@
    "reg_letto": true
   },
   {
-   "name": "Alpensee Tour (Reg M-D) #86",
-   "org": "Alpensee eSports e.V.",
+   "name": "🇧🇷 Hit Nexus #5 | Pokémon Champions",
+   "org": "Hit Legends TCG",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
    "cash": null,
    "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
+   "reg": "M-C",
+   "bo": null,
    "date": "2026-12-02",
-   "time": "19:00",
-   "players": 89,
-   "url": "https://play.limitlesstcg.com/tournament/6ad8f1978a8383117e3f0c28/details",
+   "time": "00:00",
+   "players": 9,
+   "url": "https://play.limitlesstcg.com/tournament/6b09fd1cada8eea1c94d42a0/details",
    "reg_letto": true
   },
   {
@@ -61,8 +45,24 @@
    "bo": null,
    "date": "2026-12-02",
    "time": "19:00",
-   "players": 15,
+   "players": 19,
    "url": "https://play.limitlesstcg.com/tournament/6afd9c84ee43ef7891477ea1/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Alpensee Tour (Reg M-D) #86",
+   "org": "Alpensee eSports e.V.",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-02",
+   "time": "19:00",
+   "players": 113,
+   "url": "https://play.limitlesstcg.com/tournament/6ad8f1978a8383117e3f0c28/details",
    "reg_letto": true
   },
   {
@@ -77,7 +77,7 @@
    "bo": null,
    "date": "2026-12-02",
    "time": "20:20",
-   "players": 2,
+   "players": 3,
    "url": "https://play.limitlesstcg.com/tournament/6b08764ee0b5cca158bbe0ca/details",
    "reg_letto": true
   },
@@ -93,7 +93,7 @@
    "bo": "Bo3",
    "date": "2026-12-02",
    "time": "23:30",
-   "players": 246,
+   "players": 256,
    "url": "https://play.limitlesstcg.com/tournament/6b0dab6ee0b5cca158bc0c77/details",
    "reg_letto": true
   },
@@ -109,7 +109,7 @@
    "bo": null,
    "date": "2026-12-03",
    "time": "00:00",
-   "players": 84,
+   "players": 85,
    "url": "https://play.limitlesstcg.com/tournament/6aff0e979c256f7bbd23ff05/details",
    "reg_letto": true
   },
@@ -125,7 +125,7 @@
    "bo": "Bo3",
    "date": "2026-12-03",
    "time": "00:30",
-   "players": 12,
+   "players": 14,
    "url": "https://play.limitlesstcg.com/tournament/6b0dcc4bada8eea1c94d6505/details",
    "reg_letto": true
   },
@@ -140,7 +140,7 @@
    "reg": "M-C",
    "bo": "Bo3",
    "date": "2026-12-03",
-   "time": "00:30",
+   "time": "01:00",
    "players": 1,
    "url": "https://play.limitlesstcg.com/tournament/6b1021ebe0b5cca158bc21fa/details",
    "reg_letto": true
@@ -157,7 +157,7 @@
    "bo": "Bo3",
    "date": "2026-12-03",
    "time": "02:00",
-   "players": 27,
+   "players": 28,
    "url": "https://play.limitlesstcg.com/tournament/6b0ccc55ada8eea1c94d5c33/details",
    "reg_letto": true
   },
@@ -189,7 +189,7 @@
    "bo": "Bo3",
    "date": "2026-12-03",
    "time": "19:00",
-   "players": 12,
+   "players": 14,
    "url": "https://play.limitlesstcg.com/tournament/6b0ce453ada8eea1c94d5d7f/details",
    "reg_letto": true
   },
@@ -258,22 +258,6 @@
    "reg_letto": true
   },
   {
-   "name": "Pre-Vegas Reg MC #2",
-   "org": "Hoagiemon Pokemon",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": "Bo3",
-   "date": "2026-12-04",
-   "time": "00:30",
-   "players": 1,
-   "url": "https://play.limitlesstcg.com/tournament/6b102398e0b5cca158bc21ff/details",
-   "reg_letto": true
-  },
-  {
    "name": "Talon's FIGHT CLUB #112 POKEMON CHAMPIONS REG M-D",
    "org": "TalonMasterJ",
    "mode": "online",
@@ -306,6 +290,22 @@
    "reg_letto": true
   },
   {
+   "name": "Pre-Vegas Reg MC #2",
+   "org": "Hoagiemon Pokemon",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": "Bo3",
+   "date": "2026-12-04",
+   "time": "01:00",
+   "players": 1,
+   "url": "https://play.limitlesstcg.com/tournament/6b102398e0b5cca158bc21ff/details",
+   "reg_letto": true
+  },
+  {
    "name": "VGC Indigo League #9 (Prize: Shiny Heatran)",
    "org": "Champions International",
    "mode": "online",
@@ -317,7 +317,7 @@
    "bo": null,
    "date": "2026-12-04",
    "time": "14:00",
-   "players": 23,
+   "players": 24,
    "url": "https://play.limitlesstcg.com/tournament/6b0ae445ada8eea1c94d4ca6/details",
    "reg_letto": true
   },
@@ -349,7 +349,7 @@
    "bo": "Bo3",
    "date": "2026-12-04",
    "time": "18:30",
-   "players": 18,
+   "players": 20,
    "url": "https://play.limitlesstcg.com/tournament/6ac968ba115c12b73a5a00f5/details",
    "reg_letto": true,
    "bo_letto": true
@@ -366,7 +366,7 @@
    "bo": "Bo3",
    "date": "2026-12-04",
    "time": "18:30",
-   "players": 26,
+   "players": 27,
    "url": "https://play.limitlesstcg.com/tournament/6b0e3e53ada8eea1c94d6b0f/details",
    "reg_letto": true
   },
@@ -426,7 +426,7 @@
    "bo": null,
    "date": "2026-12-05",
    "time": "00:00",
-   "players": 57,
+   "players": 58,
    "url": "https://play.limitlesstcg.com/tournament/6b0a89e0e0b5cca158bbf696/details",
    "reg_letto": true
   },
@@ -474,7 +474,7 @@
    "bo": "Bo3",
    "date": "2026-12-05",
    "time": "10:00",
-   "players": 13,
+   "players": 14,
    "url": "https://play.limitlesstcg.com/tournament/6b0ed74bada8eea1c94d6d9d/details",
    "reg_letto": true
   },
@@ -522,7 +522,7 @@
    "bo": null,
    "date": "2026-12-05",
    "time": "14:00",
-   "players": 33,
+   "players": 34,
    "url": "https://play.limitlesstcg.com/tournament/6b075278ada8eea1c94d2a21/details",
    "reg_letto": true
   },
@@ -538,7 +538,7 @@
    "bo": "Bo1",
    "date": "2026-12-05",
    "time": "17:00",
-   "players": 3,
+   "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6b101d30ada8eea1c94d7699/details",
    "reg_letto": true
   },
@@ -602,7 +602,7 @@
    "bo": "Bo3",
    "date": "2026-12-06",
    "time": "00:00",
-   "players": 7,
+   "players": 8,
    "url": "https://play.limitlesstcg.com/tournament/6b020ccde0b5cca158bbacdc/details",
    "reg_letto": true
   },
@@ -618,7 +618,7 @@
    "bo": "Bo3",
    "date": "2026-12-06",
    "time": "01:00",
-   "players": 3,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b0f44e5ada8eea1c94d71f9/details",
    "reg_letto": true
   },
@@ -639,22 +639,6 @@
    "reg_letto": true
   },
   {
-   "name": "ValkrixVGC Champions League #12 |Shiny Heatran|",
-   "org": "Valkrix/ Pokemon Champions VGC",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": "Bo3",
-   "date": "2026-12-06",
-   "time": "02:00",
-   "players": 3,
-   "url": "https://play.limitlesstcg.com/tournament/6b0cc4d0e0b5cca158bc0701/details",
-   "reg_letto": true
-  },
-  {
    "name": "Cusca Champions Weekly ⚡ M-D #21 (PCVGC)",
    "org": "Cusca eSports",
    "mode": "online",
@@ -668,6 +652,22 @@
    "time": "02:00",
    "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b03b1a3e0b5cca158bbb8d3/details",
+   "reg_letto": true
+  },
+  {
+   "name": "ValkrixVGC Champions League #12 |Shiny Heatran|",
+   "org": "Valkrix/ Pokemon Champions VGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": "Bo3",
+   "date": "2026-12-06",
+   "time": "02:00",
+   "players": 3,
+   "url": "https://play.limitlesstcg.com/tournament/6b0cc4d0e0b5cca158bc0701/details",
    "reg_letto": true
   },
   {
@@ -730,7 +730,7 @@
    "bo": "Bo1",
    "date": "2026-12-06",
    "time": "14:30",
-   "players": 23,
+   "players": 24,
    "url": "https://play.limitlesstcg.com/tournament/6b0d71a9ada8eea1c94d5fa8/details",
    "reg_letto": true
   },
@@ -746,7 +746,7 @@
    "bo": "Bo3",
    "date": "2026-12-06",
    "time": "17:00",
-   "players": 2,
+   "players": 3,
    "url": "https://play.limitlesstcg.com/tournament/6b0cca30ada8eea1c94d5c1d/details",
    "reg_letto": true
   },
@@ -767,22 +767,6 @@
    "reg_letto": true
   },
   {
-   "name": "biffpipp’s Battle Frontier - CHAMPS M-D TOUR #1",
-   "org": "biffpipp's Battle Frontier",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-06",
-   "time": "22:00",
-   "players": 0,
-   "url": "https://play.limitlesstcg.com/tournament/6b0c905dada8eea1c94d5a58/details",
-   "reg_letto": true
-  },
-  {
    "name": "BPL M-D Week 1 Tourney",
    "org": "Goblin Lair Events",
    "mode": "online",
@@ -796,6 +780,22 @@
    "time": "22:00",
    "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b0fa9bfe0b5cca158bc2065/details",
+   "reg_letto": true
+  },
+  {
+   "name": "biffpipp’s Battle Frontier - CHAMPS M-D TOUR #1",
+   "org": "biffpipp's Battle Frontier",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-06",
+   "time": "22:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b0c905dada8eea1c94d5a58/details",
    "reg_letto": true
   },
   {
@@ -1037,6 +1037,22 @@
    "time": "19:00",
    "players": 0,
    "url": "https://play.limitlesstcg.com/tournament/6b039319ada8eea1c94d0853/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Regulation U December Challenge",
+   "org": "Regulation U Official",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-12",
+   "time": "22:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b103e39e0b5cca158bc22b0/details",
    "reg_letto": true
   },
   {
