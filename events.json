@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T10:32:56+00:00",
+ "updated": "2026-12-02T12:02:59+00:00",
  "events": [
   {
    "name": "🇧🇷 Hit Nexus #5 | Pokémon Champions",
@@ -29,7 +29,7 @@
    "bo": null,
    "date": "2026-12-02",
    "time": "17:00",
-   "players": 37,
+   "players": 39,
    "url": "https://play.limitlesstcg.com/tournament/6b0666d0e0b5cca158bbd01d/details",
    "reg_letto": true
   },
@@ -45,7 +45,7 @@
    "bo": "Bo3",
    "date": "2026-12-02",
    "time": "19:00",
-   "players": 62,
+   "players": 65,
    "url": "https://play.limitlesstcg.com/tournament/6ad8f1978a8383117e3f0c28/details",
    "reg_letto": true
   },
@@ -93,7 +93,7 @@
    "bo": "Bo3",
    "date": "2026-12-02",
    "time": "23:30",
-   "players": 233,
+   "players": 234,
    "url": "https://play.limitlesstcg.com/tournament/6b0dab6ee0b5cca158bc0c77/details",
    "reg_letto": true
   },
@@ -109,7 +109,7 @@
    "bo": null,
    "date": "2026-12-03",
    "time": "00:00",
-   "players": 77,
+   "players": 80,
    "url": "https://play.limitlesstcg.com/tournament/6aff0e979c256f7bbd23ff05/details",
    "reg_letto": true
   },
@@ -141,7 +141,7 @@
    "bo": "Bo3",
    "date": "2026-12-03",
    "time": "02:00",
-   "players": 21,
+   "players": 23,
    "url": "https://play.limitlesstcg.com/tournament/6b0ccc55ada8eea1c94d5c33/details",
    "reg_letto": true
   },
@@ -173,7 +173,7 @@
    "bo": "Bo3",
    "date": "2026-12-03",
    "time": "19:00",
-   "players": 11,
+   "players": 12,
    "url": "https://play.limitlesstcg.com/tournament/6b0ce453ada8eea1c94d5d7f/details",
    "reg_letto": true
   },
@@ -301,24 +301,8 @@
    "bo": "Bo3",
    "date": "2026-12-04",
    "time": "16:30",
-   "players": 64,
+   "players": 65,
    "url": "https://play.limitlesstcg.com/tournament/6b0b8345e0b5cca158bbfe37/details",
-   "reg_letto": true
-  },
-  {
-   "name": "⛩️Chadweezy95 VGC | Battle of Mega Heatran TM43!⛩️",
-   "org": "Chadweezy95",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": "Bo3",
-   "date": "2026-12-04",
-   "time": "18:30",
-   "players": 23,
-   "url": "https://play.limitlesstcg.com/tournament/6b0e3e53ada8eea1c94d6b0f/details",
    "reg_letto": true
   },
   {
@@ -332,11 +316,27 @@
    "reg": "M-D",
    "bo": "Bo3",
    "date": "2026-12-04",
-   "time": "18:50",
+   "time": "18:30",
    "players": 18,
    "url": "https://play.limitlesstcg.com/tournament/6ac968ba115c12b73a5a00f5/details",
    "reg_letto": true,
    "bo_letto": true
+  },
+  {
+   "name": "⛩️Chadweezy95 VGC | Battle of Mega Heatran TM43!⛩️",
+   "org": "Chadweezy95",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": "Bo3",
+   "date": "2026-12-04",
+   "time": "18:30",
+   "players": 24,
+   "url": "https://play.limitlesstcg.com/tournament/6b0e3e53ada8eea1c94d6b0f/details",
+   "reg_letto": true
   },
   {
    "name": "Reg M-D Auftaktturnier",
@@ -426,7 +426,7 @@
    "bo": "Bo3",
    "date": "2026-12-05",
    "time": "01:00",
-   "players": 2,
+   "players": 3,
    "url": "https://play.limitlesstcg.com/tournament/6b0ee268e0b5cca158bc19b8/details",
    "reg_letto": true
   },
@@ -474,7 +474,7 @@
    "bo": null,
    "date": "2026-12-05",
    "time": "14:00",
-   "players": 25,
+   "players": 27,
    "url": "https://play.limitlesstcg.com/tournament/6b075278ada8eea1c94d2a21/details",
    "reg_letto": true
   },
@@ -495,22 +495,6 @@
    "reg_letto": true
   },
   {
-   "name": "Circuito Z2R - DESAFIO MICHAEL DOUGLAS (PRIZES)",
-   "org": "Zero 2 Rio",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-05",
-   "time": "18:00",
-   "players": 0,
-   "url": "https://play.limitlesstcg.com/tournament/6b0e1a95ada8eea1c94d6900/details",
-   "reg_letto": true
-  },
-  {
    "name": "RookideeVGC Qualifier| Prize Shiny Tyranitar",
    "org": "RookideeVGC",
    "mode": "online",
@@ -524,6 +508,22 @@
    "time": "18:00",
    "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6b00b52ee0b5cca158bb9f46/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Circuito Z2R - DESAFIO MICHAEL DOUGLAS (PRIZES)",
+   "org": "Zero 2 Rio",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b0e1a95ada8eea1c94d6900/details",
    "reg_letto": true
   },
   {
@@ -1436,7 +1436,7 @@
    "bo": "Bo3",
    "date": "2027-01-01",
    "time": "16:30",
-   "players": 7,
+   "players": 9,
    "url": "https://play.limitlesstcg.com/tournament/6b0ce0d0ada8eea1c94d5d7d/details",
    "reg_letto": true
   },
