@@ -498,14 +498,23 @@
    ],
    "sorpresa": 0,
    "stato": "open"
+  },
+  "2027-birmingham-pokemon-regional-championships": {
+   "name": "Birmingham Regional Championships",
+   "link": "https://rk9.gg/event/pokemon-birmingham-2027",
+   "waves": [
+    "2026-12-02T19:00:00+00:00"
+   ],
+   "sorpresa": 0,
+   "stato": "open"
   }
  },
  "vr_controllo": {
   "ok": true,
-  "quando": "2026-12-02T17:49+00:00",
-  "pagine": 23,
+  "quando": "2026-12-02T23:13+00:00",
+  "pagine": 22,
   "senza_pagina": 1,
-  "errori": 1,
+  "errori": 2,
   "problemi": []
  }
 }
