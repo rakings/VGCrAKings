@@ -80,12 +80,14 @@
     "url": "https://www.instagram.com/stories/"
    },
    "x": {
-    "stato": "da approvare",
-    "testo": "🏆 Koen van Cann (NL) wins 2027 Stuttgart Pokémon VGC Regional Championships!\nTop 8: 2nd Frederik Nielsen, 3rd Antoine Guyader, 4th Federico Camporesi, 5th Luca Ceribelli, 6th Matteo Ghisini\nTeams and results in the app 👇\nhttps://rakings.github.io/VGCrAKings/#stats-reg-1000090\n#PokemonChampions #VGC"
+    "stato": "annullato",
+    "testo": "🏆 Koen van Cann (NL) wins 2027 Stuttgart Pokémon VGC Regional Championships!\nTop 8: 2nd Frederik Nielsen, 3rd Antoine Guyader, 4th Federico Camporesi, 5th Luca Ceribelli, 6th Matteo Ghisini\nTeams and results in the app 👇\nhttps://rakings.github.io/VGCrAKings/#stats-reg-1000090\n#PokemonChampions #VGC",
+    "msg": "notizia ormai vecchia"
    },
    "yt": {
-    "stato": "da approvare",
-    "testo": "Tag #Shorts"
+    "stato": "annullato",
+    "testo": "Tag #Shorts",
+    "msg": "notizia ormai vecchia"
    }
   },
   {
