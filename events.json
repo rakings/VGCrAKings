@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:33:10+00:00",
+ "updated": "2026-12-03T15:33:37+00:00",
  "events": [
   {
    "name": "r/VGC Regulation M-D Kickoff Cup",
@@ -15,22 +15,6 @@
    "time": "23:30",
    "players": 275,
    "url": "https://play.limitlesstcg.com/tournament/6b0dab6ee0b5cca158bc0c77/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Meta Test Unlocked 🔓 ครั้งที่ 1 M-D",
-   "org": "VGC Lab",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-03",
-   "time": "14:00",
-   "players": 21,
-   "url": "https://play.limitlesstcg.com/tournament/6b10ca55ada8eea1c94d7e86/details",
    "reg_letto": true
   },
   {
@@ -50,6 +34,22 @@
    "reg_letto": true
   },
   {
+   "name": "Meta Test Unlocked 🔓 ครั้งที่ 1 M-D",
+   "org": "VGC Lab",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-03",
+   "time": "14:00",
+   "players": 21,
+   "url": "https://play.limitlesstcg.com/tournament/6b10ca55ada8eea1c94d7e86/details",
+   "reg_letto": true
+  },
+  {
    "name": "Tenki's Cart Weekly #129 - Reg M-D",
    "org": "TenkiPK",
    "mode": "online",
@@ -61,40 +61,8 @@
    "bo": null,
    "date": "2026-12-03",
    "time": "17:00",
-   "players": 39,
+   "players": 54,
    "url": "https://play.limitlesstcg.com/tournament/6b08bec1e0b5cca158bbe43f/details",
-   "reg_letto": true
-  },
-  {
-   "name": "VGC Gemeinde Showdown #15",
-   "org": "VGC Gemeinde",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": null,
-   "date": "2026-12-03",
-   "time": "19:00",
-   "players": 26,
-   "url": "https://play.limitlesstcg.com/tournament/6ab2b515e905c1db68747d6a/details",
-   "reg_letto": true
-  },
-  {
-   "name": "ApexVGC REG MD TOUR 1 DAY 2 (PRIZE SHINY TATSUGIRI",
-   "org": "ApexVGC",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-03",
-   "time": "19:00",
-   "players": 4,
-   "url": "https://play.limitlesstcg.com/tournament/6b115035e0b5cca158bc2b6e/details",
    "reg_letto": true
   },
   {
@@ -109,8 +77,40 @@
    "bo": "Bo3",
    "date": "2026-12-03",
    "time": "19:00",
-   "players": 26,
+   "players": 34,
    "url": "https://play.limitlesstcg.com/tournament/6b0ce453ada8eea1c94d5d7f/details",
+   "reg_letto": true
+  },
+  {
+   "name": "ApexVGC REG MD TOUR 1 DAY 2 (PRIZE SHINY TATSUGIRI",
+   "org": "ApexVGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "players": 5,
+   "url": "https://play.limitlesstcg.com/tournament/6b115035e0b5cca158bc2b6e/details",
+   "reg_letto": true
+  },
+  {
+   "name": "VGC Gemeinde Showdown #15",
+   "org": "VGC Gemeinde",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": null,
+   "date": "2026-12-03",
+   "time": "19:00",
+   "players": 30,
+   "url": "https://play.limitlesstcg.com/tournament/6ab2b515e905c1db68747d6a/details",
    "reg_letto": true
   },
   {
@@ -125,7 +125,7 @@
    "bo": null,
    "date": "2026-12-03",
    "time": "19:30",
-   "players": 32,
+   "players": 34,
    "url": "https://play.limitlesstcg.com/tournament/6ad7442e8a8383117e3efee1/details",
    "reg_letto": true
   },
@@ -141,7 +141,7 @@
    "bo": null,
    "date": "2026-12-03",
    "time": "20:00",
-   "players": 12,
+   "players": 14,
    "url": "https://play.limitlesstcg.com/tournament/6b05e996ada8eea1c94d1e1e/details",
    "reg_letto": true
   },
@@ -157,7 +157,7 @@
    "bo": "Bo1",
    "date": "2026-12-04",
    "time": "00:15",
-   "players": 9,
+   "players": 11,
    "url": "https://play.limitlesstcg.com/tournament/6b0ec65fe0b5cca158bc192c/details",
    "reg_letto": true
   },
@@ -173,7 +173,7 @@
    "bo": null,
    "date": "2026-12-04",
    "time": "01:00",
-   "players": 14,
+   "players": 17,
    "url": "https://play.limitlesstcg.com/tournament/6ad8ecc3115c12b73a5a905e/details",
    "reg_letto": true
   },
@@ -221,7 +221,7 @@
    "bo": null,
    "date": "2026-12-04",
    "time": "14:00",
-   "players": 33,
+   "players": 34,
    "url": "https://play.limitlesstcg.com/tournament/6b0ae445ada8eea1c94d4ca6/details",
    "reg_letto": true
   },
@@ -237,7 +237,7 @@
    "bo": "Bo3",
    "date": "2026-12-04",
    "time": "16:30",
-   "players": 79,
+   "players": 81,
    "url": "https://play.limitlesstcg.com/tournament/6b0b8345e0b5cca158bbfe37/details",
    "reg_letto": true
   },
@@ -362,7 +362,7 @@
    "bo": null,
    "date": "2026-12-05",
    "time": "00:00",
-   "players": 82,
+   "players": 85,
    "url": "https://play.limitlesstcg.com/tournament/6b0a89e0e0b5cca158bbf696/details",
    "reg_letto": true
   },
@@ -442,7 +442,7 @@
    "bo": null,
    "date": "2026-12-05",
    "time": "11:00",
-   "players": 28,
+   "players": 29,
    "url": "https://play.limitlesstcg.com/tournament/6b0c21f5e0b5cca158bc0217/details",
    "reg_letto": true
   },
@@ -458,7 +458,7 @@
    "bo": null,
    "date": "2026-12-05",
    "time": "14:00",
-   "players": 58,
+   "players": 61,
    "url": "https://play.limitlesstcg.com/tournament/6b075278ada8eea1c94d2a21/details",
    "reg_letto": true
   },
@@ -490,7 +490,7 @@
    "bo": "Bo1",
    "date": "2026-12-05",
    "time": "17:00",
-   "players": 16,
+   "players": 17,
    "url": "https://play.limitlesstcg.com/tournament/6b101d30ada8eea1c94d7699/details",
    "reg_letto": true
   },
@@ -543,6 +543,22 @@
    "reg_letto": true
   },
   {
+   "name": "Thavorian Trials 15 (M-D)",
+   "org": "Thavorian Skies",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-05",
+   "time": "22:00",
+   "players": 2,
+   "url": "https://play.limitlesstcg.com/tournament/6b1183c0ada8eea1c94d81da/details",
+   "reg_letto": true
+  },
+  {
    "name": "Donuts Grand Championships Qualifiers #1 [$50]",
    "org": "Donut's Bakery",
    "mode": "online",
@@ -554,7 +570,7 @@
    "bo": "Bo3",
    "date": "2026-12-06",
    "time": "00:00",
-   "players": 22,
+   "players": 24,
    "url": "https://play.limitlesstcg.com/tournament/6b020ccde0b5cca158bbacdc/details",
    "reg_letto": true
   },
@@ -570,7 +586,7 @@
    "bo": "Bo3",
    "date": "2026-12-06",
    "time": "01:00",
-   "players": 3,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b0f44e5ada8eea1c94d71f9/details",
    "reg_letto": true
   },
@@ -586,7 +602,7 @@
    "bo": null,
    "date": "2026-12-06",
    "time": "01:00",
-   "players": 0,
+   "players": 1,
    "url": "https://play.limitlesstcg.com/tournament/6b035312ada8eea1c94d0710/details",
    "reg_letto": true
   },
@@ -682,7 +698,7 @@
    "bo": "Bo1",
    "date": "2026-12-06",
    "time": "14:30",
-   "players": 28,
+   "players": 27,
    "url": "https://play.limitlesstcg.com/tournament/6b0d71a9ada8eea1c94d5fa8/details",
    "reg_letto": true
   },
@@ -719,22 +735,6 @@
    "reg_letto": true
   },
   {
-   "name": "biffpipp’s Battle Frontier - CHAMPS M-D TOUR #1",
-   "org": "biffpipp's Battle Frontier",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-06",
-   "time": "22:00",
-   "players": 0,
-   "url": "https://play.limitlesstcg.com/tournament/6b0c905dada8eea1c94d5a58/details",
-   "reg_letto": true
-  },
-  {
    "name": "BPL M-D Week 1 Tourney",
    "org": "Goblin Lair Events",
    "mode": "online",
@@ -748,6 +748,22 @@
    "time": "22:00",
    "players": 3,
    "url": "https://play.limitlesstcg.com/tournament/6b0fa9bfe0b5cca158bc2065/details",
+   "reg_letto": true
+  },
+  {
+   "name": "biffpipp’s Battle Frontier - CHAMPS M-D TOUR #1",
+   "org": "biffpipp's Battle Frontier",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-06",
+   "time": "22:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b0c905dada8eea1c94d5a58/details",
    "reg_letto": true
   },
   {
@@ -826,7 +842,7 @@
    "bo": null,
    "date": "2026-12-07",
    "time": "23:00",
-   "players": 7,
+   "players": 8,
    "url": "https://play.limitlesstcg.com/tournament/6ac16df185920e4d25363417/details",
    "reg_letto": true
   },
@@ -1117,6 +1133,22 @@
    "time": "20:00",
    "players": 0,
    "url": "https://play.limitlesstcg.com/tournament/6b087754e0b5cca158bbe0ce/details",
+   "reg_letto": true
+  },
+  {
+   "name": "🍋Sitrus-Series🍋|Champions-MD|#86",
+   "org": "HM4coach & The Boys",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-17",
+   "time": "00:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b1182f2e0b5cca158bc2cee/details",
    "reg_letto": true
   },
   {
