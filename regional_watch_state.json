@@ -511,10 +511,10 @@
  },
  "vr_controllo": {
   "ok": true,
-  "quando": "2026-12-03T17:23+00:00",
-  "pagine": 21,
+  "quando": "2026-12-03T20:19+00:00",
+  "pagine": 24,
   "senza_pagina": 1,
-  "errori": 3,
+  "errori": 0,
   "problemi": []
  }
 }
