@@ -22,13 +22,15 @@
     "url": "https://www.instagram.com/stories/"
    },
    "x": {
-    "stato": "da approvare",
-    "testo": "🏆 Las Vegas Regional Championships · in 2 days\n📍 Las Vegas, USA\nFollow it live in the app 👇\nhttps://rakings.github.io/VGCrAKings/#regionali\n#PokemonChampions #VGC"
+    "stato": "annullato",
+    "testo": "🏆 Las Vegas Regional Championships · in 2 days\n📍 Las Vegas, USA\nFollow it live in the app 👇\nhttps://rakings.github.io/VGCrAKings/#regionali\n#PokemonChampions #VGC",
+    "msg": "il torneo e' gia' passato"
    },
    "storia": true,
    "yt": {
-    "stato": "da approvare",
-    "testo": "Tag #Shorts"
+    "stato": "annullato",
+    "testo": "Tag #Shorts",
+    "msg": "il torneo e' gia' passato"
    }
   },
   {
