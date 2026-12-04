@@ -256,7 +256,7 @@
     "2026-11-13T03:00:00+00:00"
    ],
    "sorpresa": 0,
-   "stato": "open"
+   "stato": "closed"
   },
   "2027-sydney-pokemon-regional-championships": {
    "name": "Sydney Regional Championships",
@@ -271,7 +271,8 @@
    "name": "Atlanta Regional Championships",
    "link": "https://rk9.gg/event/pokemon-atlanta-2027",
    "waves": [
-    "2026-11-12T00:00:00+00:00"
+    "2026-11-12T00:00:00+00:00",
+    "2026-12-04T00:00:00+00:00"
    ],
    "sorpresa": 0,
    "stato": "open"
@@ -511,10 +512,10 @@
  },
  "vr_controllo": {
   "ok": true,
-  "quando": "2026-12-03T21:46+00:00",
-  "pagine": 24,
-  "senza_pagina": 1,
-  "errori": 0,
+  "quando": "2026-12-04T02:26+00:00",
+  "pagine": 17,
+  "senza_pagina": 0,
+  "errori": 8,
   "problemi": []
  }
 }
