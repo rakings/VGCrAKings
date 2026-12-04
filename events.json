@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:02:14+00:00",
+ "updated": "2026-12-04T18:33:07+00:00",
  "events": [
   {
    "name": "r/VGC Regulation M-D Kickoff Cup",
@@ -15,6 +15,22 @@
    "time": "23:30",
    "players": 275,
    "url": "https://play.limitlesstcg.com/tournament/6b0dab6ee0b5cca158bc0c77/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Reg M-D CTS Tournament",
+   "org": "RobinVGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "players": 25,
+   "url": "https://play.limitlesstcg.com/tournament/6b0c07d0e0b5cca158bc0185/details",
    "reg_letto": true
   },
   {
@@ -99,22 +115,6 @@
    "reg_letto": true
   },
   {
-   "name": "Talon's FIGHT CLUB #112 POKEMON CHAMPIONS REG M-D",
-   "org": "TalonMasterJ",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": null,
-   "date": "2026-12-04",
-   "time": "01:00",
-   "players": 54,
-   "url": "https://play.limitlesstcg.com/tournament/6ad8ecc3115c12b73a5a905e/details",
-   "reg_letto": true
-  },
-  {
    "name": "🇧🇷 Hit Break #11 | Pokémon Champions",
    "org": "Hit Legends TCG",
    "mode": "online",
@@ -131,19 +131,19 @@
    "reg_letto": true
   },
   {
-   "name": "Reg M-D CTS Tournament",
-   "org": "RobinVGC",
+   "name": "Talon's FIGHT CLUB #112 POKEMON CHAMPIONS REG M-D",
+   "org": "TalonMasterJ",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
    "cash": null,
    "prize": "",
    "reg": "M-D",
-   "bo": "Bo3",
+   "bo": null,
    "date": "2026-12-04",
-   "time": "19:00",
-   "players": 25,
-   "url": "https://play.limitlesstcg.com/tournament/6b0c07d0e0b5cca158bc0185/details",
+   "time": "01:00",
+   "players": 54,
+   "url": "https://play.limitlesstcg.com/tournament/6ad8ecc3115c12b73a5a905e/details",
    "reg_letto": true
   },
   {
@@ -158,7 +158,7 @@
    "bo": "Bo3",
    "date": "2026-12-04",
    "time": "21:00",
-   "players": 16,
+   "players": 18,
    "url": "https://play.limitlesstcg.com/tournament/6b1075e2ada8eea1c94d799a/details",
    "reg_letto": true
   },
@@ -191,6 +191,22 @@
    "regCloseAt": "2026-12-03T07:59:00Z"
   },
   {
+   "name": "Friday Fight Night 84! $50 Prize & Team Report M-D",
+   "org": "Team Rainbow Gaming",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "$50",
+   "reg": "M-D",
+   "bo": null,
+   "date": "2026-12-05",
+   "time": "00:00",
+   "players": 171,
+   "url": "https://play.limitlesstcg.com/tournament/6b0a89e0e0b5cca158bbf696/details",
+   "reg_letto": true
+  },
+  {
    "name": "Floette Champions Cheese #03 - Regulation M-D",
    "org": "Floette Supremacy",
    "mode": "online",
@@ -204,22 +220,6 @@
    "time": "00:00",
    "players": 12,
    "url": "https://play.limitlesstcg.com/tournament/6b0d85f4ada8eea1c94d5ff7/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Friday Fight Night 84! $50 Prize & Team Report M-D",
-   "org": "Team Rainbow Gaming",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": true,
-   "prize": "$50",
-   "reg": "M-D",
-   "bo": null,
-   "date": "2026-12-05",
-   "time": "00:00",
-   "players": 164,
-   "url": "https://play.limitlesstcg.com/tournament/6b0a89e0e0b5cca158bbf696/details",
    "reg_letto": true
   },
   {
@@ -298,7 +298,7 @@
    "bo": "Bo3",
    "date": "2026-12-05",
    "time": "10:00",
-   "players": 23,
+   "players": 24,
    "url": "https://play.limitlesstcg.com/tournament/6b0ed74bada8eea1c94d6d9d/details",
    "reg_letto": true
   },
@@ -346,7 +346,7 @@
    "bo": null,
    "date": "2026-12-05",
    "time": "14:00",
-   "players": 96,
+   "players": 100,
    "url": "https://play.limitlesstcg.com/tournament/6b075278ada8eea1c94d2a21/details",
    "reg_letto": true
   },
@@ -383,22 +383,6 @@
    "reg_letto": true
   },
   {
-   "name": "RookideeVGC Qualifier| Prize Shiny Tyranitar",
-   "org": "RookideeVGC",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": null,
-   "date": "2026-12-05",
-   "time": "18:00",
-   "players": 9,
-   "url": "https://play.limitlesstcg.com/tournament/6b00b52ee0b5cca158bb9f46/details",
-   "reg_letto": true
-  },
-  {
    "name": "Circuito Z2R - DESAFIO MICHAEL DOUGLAS (PRIZE 💰)",
    "org": "Zero 2 Rio",
    "mode": "online",
@@ -415,19 +399,19 @@
    "reg_letto": true
   },
   {
-   "name": "Thavorian Trials 15 (M-D)",
-   "org": "Thavorian Skies",
+   "name": "RookideeVGC Qualifier| Prize Shiny Tyranitar",
+   "org": "RookideeVGC",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
    "cash": null,
    "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
+   "reg": "M-C",
+   "bo": null,
    "date": "2026-12-05",
-   "time": "22:00",
-   "players": 4,
-   "url": "https://play.limitlesstcg.com/tournament/6b1183c0ada8eea1c94d81da/details",
+   "time": "18:00",
+   "players": 9,
+   "url": "https://play.limitlesstcg.com/tournament/6b00b52ee0b5cca158bb9f46/details",
    "reg_letto": true
   },
   {
@@ -444,6 +428,22 @@
    "time": "22:00",
    "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b0cafb7ada8eea1c94d5b3a/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Thavorian Trials 15 (M-D)",
+   "org": "Thavorian Skies",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-05",
+   "time": "22:00",
+   "players": 4,
+   "url": "https://play.limitlesstcg.com/tournament/6b1183c0ada8eea1c94d81da/details",
    "reg_letto": true
   },
   {
@@ -570,7 +570,7 @@
    "bo": "Bo1",
    "date": "2026-12-06",
    "time": "14:30",
-   "players": 27,
+   "players": 29,
    "url": "https://play.limitlesstcg.com/tournament/6b0d71a9ada8eea1c94d5fa8/details",
    "reg_letto": true
   },
@@ -607,22 +607,6 @@
    "reg_letto": true
   },
   {
-   "name": "BPL M-D Week 1 Tourney",
-   "org": "Goblin Lair Events",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-06",
-   "time": "22:00",
-   "players": 3,
-   "url": "https://play.limitlesstcg.com/tournament/6b0fa9bfe0b5cca158bc2065/details",
-   "reg_letto": true
-  },
-  {
    "name": "biffpipp’s Battle Frontier - CHAMPS M-D TOUR #1",
    "org": "biffpipp's Battle Frontier",
    "mode": "online",
@@ -636,6 +620,22 @@
    "time": "22:00",
    "players": 1,
    "url": "https://play.limitlesstcg.com/tournament/6b0c905dada8eea1c94d5a58/details",
+   "reg_letto": true
+  },
+  {
+   "name": "BPL M-D Week 1 Tourney",
+   "org": "Goblin Lair Events",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-06",
+   "time": "22:00",
+   "players": 3,
+   "url": "https://play.limitlesstcg.com/tournament/6b0fa9bfe0b5cca158bc2065/details",
    "reg_letto": true
   },
   {
@@ -794,7 +794,7 @@
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "17:30",
-   "players": 1,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b0fd34ae0b5cca158bc208b/details",
    "reg_letto": true
   },
@@ -1067,7 +1067,7 @@
    "bo": "Bo3",
    "date": "2026-12-14",
    "time": "07:30",
-   "players": 2,
+   "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6b12ebf6ada8eea1c94d8f5e/details",
    "reg_letto": true
   },
