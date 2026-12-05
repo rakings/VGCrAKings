@@ -157,7 +157,8 @@ struct MedioTornei: View {
     var body: some View {
         GeometryReader { g in
             let h = g.size.height
-            HStack(spacing: h * 0.08) {
+            let pad = h * 0.08, lato = h - 2 * pad          // il quadrato sta dentro i margini
+            HStack(spacing: pad) {
                 ZStack {
                     QuadratoTornei(t: t)
                     // meta' in alto = primo torneo, meta' in basso = secondo (come su Android)
@@ -170,22 +171,23 @@ struct MedioTornei: View {
                         }
                     }
                 }
-                .frame(width: h, height: h)
-                .clipShape(RoundedRectangle(cornerRadius: h * 0.12, style: .continuous))
+                .frame(width: lato, height: lato)
+                .clipShape(RoundedRectangle(cornerRadius: lato * 0.12, style: .continuous))
+                .overlay(RoundedRectangle(cornerRadius: lato * 0.12, style: .continuous).stroke(Color.black, lineWidth: max(2, lato * 0.014)))
 
-                VStack(alignment: .leading, spacing: h * 0.045) {
+                VStack(alignment: .leading, spacing: h * 0.035) {
                     Text(Testi.premi).font(.bric(h * 0.075)).foregroundColor(Colori.giallo)
                     if t.premi.isEmpty {
                         Text(Testi.nessuno).font(.system(size: h * 0.08)).foregroundColor(.white.opacity(0.7))
                     }
                     ForEach(Array(t.premi.enumerated()), id: \.offset) { _, x in
+                        // nome su tutta la larghezza, sotto premio (giallo) e data: i nomi non vengono piu' tagliati subito
                         Link(destination: Collegamento.daSito(x.u)) {
-                            HStack(alignment: .top, spacing: h * 0.04) {
-                                Text(x.p).font(.bric(h * 0.085)).foregroundColor(Colori.giallo)
-                                    .frame(minWidth: h * 0.3, alignment: .leading)
-                                VStack(alignment: .leading, spacing: 0) {
-                                    Text(x.n).font(.system(size: h * 0.078, weight: .semibold)).foregroundColor(.white).lineLimit(1)
-                                    Text(Testi.intervallo(x.d, nil)).font(.system(size: h * 0.065)).foregroundColor(.white.opacity(0.65))
+                            VStack(alignment: .leading, spacing: h * 0.005) {
+                                Text(x.n).font(.system(size: h * 0.078, weight: .semibold)).foregroundColor(.white).lineLimit(1)
+                                HStack(spacing: h * 0.03) {
+                                    Text(x.p).font(.bric(h * 0.075)).foregroundColor(Colori.giallo)
+                                    Text(Testi.intervallo(x.d, nil)).font(.system(size: h * 0.068)).foregroundColor(.white.opacity(0.65))
                                 }
                             }
                         }
@@ -194,7 +196,7 @@ struct MedioTornei: View {
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
             }
-            .padding(h * 0.08)
+            .padding(pad)
         }
     }
 }
