@@ -30,10 +30,16 @@ jobs:
         working-directory: ios
         run: |
           set -o pipefail
-          xcodebuild -project RakingsVGC.xcodeproj -scheme RakingsVGC -configuration Release \
+          # tutto il registro va in build.log; se la compilazione fallisce si stampano TUTTI gli errori insieme
+          if ! xcodebuild -project RakingsVGC.xcodeproj -scheme RakingsVGC -configuration Release \
             -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath build \
             CODE_SIGNING_ALLOWED=NO CURRENT_PROJECT_VERSION=${{ github.run_number }} MARKETING_VERSION=1.0.${{ github.run_number }} \
-            build | tail -n 60
+            build > build.log 2>&1; then
+            echo "===== ERRORI ====="
+            grep -E "error:" build.log | sort -u
+            exit 1
+          fi
+          tail -n 15 build.log
       - name: Apre l'app nel simulatore e fa gli screenshot
         run: |
           set -e
@@ -56,6 +62,14 @@ jobs:
           xcrun simctl launch "$UDID" com.rakings.vgc -anteprimaWidget
           sleep 15
           xcrun simctl io "$UDID" screenshot screenshot/2_widget.png
+          xcrun simctl terminate "$UDID" com.rakings.vgc || true
+          xcrun simctl launch "$UDID" com.rakings.vgc -anteprimaWidget2
+          sleep 15
+          xcrun simctl io "$UDID" screenshot screenshot/2b_widget.png
+          xcrun simctl terminate "$UDID" com.rakings.vgc || true
+          xcrun simctl launch "$UDID" com.rakings.vgc -anteprimaWidget3
+          sleep 15
+          xcrun simctl io "$UDID" screenshot screenshot/2c_widget.png
           xcrun simctl terminate "$UDID" com.rakings.vgc || true
           xcrun simctl ui "$UDID" appearance light
           xcrun simctl launch "$UDID" com.rakings.vgc
