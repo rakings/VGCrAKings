@@ -49,12 +49,16 @@ jobs:
           xcrun simctl launch "$UDID" com.rakings.vgc
           sleep 30
           xcrun simctl io "$UDID" screenshot screenshot/1_avvio.png
-          xcrun simctl openurl "$UDID" "rakingsvgc://apri?h=cal"
-          sleep 8
-          xcrun simctl io "$UDID" screenshot screenshot/2_link_calendario.png
-          xcrun simctl ui "$UDID" appearance dark
-          sleep 5
-          xcrun simctl io "$UDID" screenshot screenshot/3_tema_scuro.png
+          # widget: l'app con -anteprimaWidget li mostra con i dati veri (sulla Home non si fotografano da soli)
+          xcrun simctl terminate "$UDID" com.rakings.vgc || true
+          xcrun simctl launch "$UDID" com.rakings.vgc -anteprimaWidget
+          sleep 15
+          xcrun simctl io "$UDID" screenshot screenshot/2_widget.png
+          xcrun simctl terminate "$UDID" com.rakings.vgc || true
+          xcrun simctl ui "$UDID" appearance light
+          xcrun simctl launch "$UDID" com.rakings.vgc
+          sleep 20
+          xcrun simctl io "$UDID" screenshot screenshot/3_tema_chiaro.png
           ls -la screenshot
       - uses: actions/upload-artifact@v4
         with:
