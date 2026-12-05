@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-05T08:33:00+00:00",
+ "updated": "2026-12-05T10:33:09+00:00",
  "events": [
-  {
-   "name": "🇧🇷 Hit Break #11 | Pokémon Champions",
-   "org": "Hit Legends TCG",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": null,
-   "date": "2026-12-04",
-   "time": "01:00",
-   "players": 9,
-   "url": "https://play.limitlesstcg.com/tournament/6b0a0021ada8eea1c94d42cc/details",
-   "reg_letto": true
-  },
   {
    "name": "Talon's FIGHT CLUB #112 POKEMON CHAMPIONS REG M-D",
    "org": "TalonMasterJ",
@@ -31,6 +15,22 @@
    "time": "01:00",
    "players": 54,
    "url": "https://play.limitlesstcg.com/tournament/6ad8ecc3115c12b73a5a905e/details",
+   "reg_letto": true
+  },
+  {
+   "name": "🇧🇷 Hit Break #11 | Pokémon Champions",
+   "org": "Hit Legends TCG",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": null,
+   "date": "2026-12-04",
+   "time": "01:00",
+   "players": 9,
+   "url": "https://play.limitlesstcg.com/tournament/6b0a0021ada8eea1c94d42cc/details",
    "reg_letto": true
   },
   {
@@ -62,7 +62,7 @@
    "regCloseAt": "2026-12-03T07:59:00Z"
   },
   {
-   "name": "Texas Throwdown #3 - Texas USPA Tryout",
+   "name": "제5회 너클시티 챌린저스 [Hammerlocke Challengers]",
    "org": "",
    "mode": "online",
    "type": "Torneo",
@@ -72,25 +72,41 @@
    "reg": null,
    "bo": "Bo3",
    "date": "2026-12-05",
-   "time": "02:00",
-   "players": 20,
-   "url": "https://play.limitlesstcg.com/tournament/6b0d9493e0b5cca158bc0bad/details",
+   "time": "06:00",
+   "players": 21,
+   "url": "https://play.limitlesstcg.com/tournament/6b12b18bada8eea1c94d8d43/details",
    "bo_letto": true
   },
   {
-   "name": "제5회 너클시티 챌린저스 [Hammerlocke Challengers]",
-   "org": "너클시티 배틀연구소",
+   "name": "🏰Fort Tournaments🏰REGULATION M-D $20+ SHINY",
+   "org": "Fort Tournaments",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "$20",
+   "reg": "M-D",
+   "bo": null,
+   "date": "2026-12-05",
+   "time": "11:00",
+   "players": 69,
+   "url": "https://play.limitlesstcg.com/tournament/6b0c21f5e0b5cca158bc0217/details",
+   "reg_letto": true
+  },
+  {
+   "name": "[MD Shiny Tatsu to 1st] The Grim Challenge #14",
+   "org": "The Grim Team",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
    "cash": null,
    "prize": "",
-   "reg": null,
+   "reg": "M-C",
    "bo": "Bo3",
    "date": "2026-12-05",
-   "time": "05:00",
-   "players": 8,
-   "url": "https://play.limitlesstcg.com/tournament/6b12b18bada8eea1c94d8d43/details",
+   "time": "10:00",
+   "players": 50,
+   "url": "https://play.limitlesstcg.com/tournament/6b0ed74bada8eea1c94d6d9d/details",
    "reg_letto": true
   },
   {
@@ -126,35 +142,19 @@
    "reg_letto": true
   },
   {
-   "name": "[MD Shiny Tatsu to 1st] The Grim Challenge #14",
-   "org": "The Grim Team",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": "Bo3",
-   "date": "2026-12-05",
-   "time": "10:00",
-   "players": 50,
-   "url": "https://play.limitlesstcg.com/tournament/6b0ed74bada8eea1c94d6d9d/details",
-   "reg_letto": true
-  },
-  {
-   "name": "🏰Fort Tournaments🏰REGULATION M-D $20+ SHINY",
-   "org": "Fort Tournaments",
+   "name": "⚔️Torre Lotta Cup #5⚔️ 🏆50€ Amazon Gift Cards🏆",
+   "org": "LaggerVGC",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
    "cash": true,
-   "prize": "$20",
-   "reg": "M-D",
+   "prize": "50€",
+   "reg": "M-C",
    "bo": null,
    "date": "2026-12-05",
-   "time": "11:00",
-   "players": 69,
-   "url": "https://play.limitlesstcg.com/tournament/6b0c21f5e0b5cca158bc0217/details",
+   "time": "14:00",
+   "players": 162,
+   "url": "https://play.limitlesstcg.com/tournament/6b075278ada8eea1c94d2a21/details",
    "reg_letto": true
   },
   {
@@ -171,22 +171,6 @@
    "time": "14:00",
    "players": 16,
    "url": "https://play.limitlesstcg.com/tournament/6b0f61e3ada8eea1c94d737b/details",
-   "reg_letto": true
-  },
-  {
-   "name": "⚔️Torre Lotta Cup #5⚔️ 🏆50€ Amazon Gift Cards🏆",
-   "org": "LaggerVGC",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": true,
-   "prize": "50€",
-   "reg": "M-C",
-   "bo": null,
-   "date": "2026-12-05",
-   "time": "14:00",
-   "players": 149,
-   "url": "https://play.limitlesstcg.com/tournament/6b075278ada8eea1c94d2a21/details",
    "reg_letto": true
   },
   {
@@ -217,7 +201,7 @@
    "bo": "Bo1",
    "date": "2026-12-05",
    "time": "17:00",
-   "players": 59,
+   "players": 64,
    "url": "https://play.limitlesstcg.com/tournament/6b101d30ada8eea1c94d7699/details",
    "reg_letto": true
   },
@@ -249,7 +233,7 @@
    "bo": null,
    "date": "2026-12-05",
    "time": "18:00",
-   "players": 13,
+   "players": 17,
    "url": "https://play.limitlesstcg.com/tournament/6b00b52ee0b5cca158bb9f46/details",
    "reg_letto": true
   },
@@ -265,7 +249,7 @@
    "bo": "Bo3",
    "date": "2026-12-05",
    "time": "22:00",
-   "players": 7,
+   "players": 8,
    "url": "https://play.limitlesstcg.com/tournament/6b1183c0ada8eea1c94d81da/details",
    "reg_letto": true
   },
@@ -297,7 +281,7 @@
    "bo": "Bo3",
    "date": "2026-12-06",
    "time": "00:00",
-   "players": 70,
+   "players": 78,
    "url": "https://play.limitlesstcg.com/tournament/6b020ccde0b5cca158bbacdc/details",
    "reg_letto": true
   },
@@ -334,6 +318,22 @@
    "reg_letto": true
   },
   {
+   "name": "ValkrixVGC Champions League #12 |Shiny Heatran|",
+   "org": "Valkrix/ Pokemon Champions VGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": "Bo3",
+   "date": "2026-12-06",
+   "time": "02:00",
+   "players": 12,
+   "url": "https://play.limitlesstcg.com/tournament/6b0cc4d0e0b5cca158bc0701/details",
+   "reg_letto": true
+  },
+  {
    "name": "Cusca Champions Weekly ⚡ M-D #21 (PCVGC)",
    "org": "Cusca eSports",
    "mode": "online",
@@ -350,22 +350,6 @@
    "reg_letto": true
   },
   {
-   "name": "ValkrixVGC Champions League #12 |Shiny Heatran|",
-   "org": "Valkrix/ Pokemon Champions VGC",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": "Bo3",
-   "date": "2026-12-06",
-   "time": "02:00",
-   "players": 11,
-   "url": "https://play.limitlesstcg.com/tournament/6b0cc4d0e0b5cca158bc0701/details",
-   "reg_letto": true
-  },
-  {
    "name": "Outlanders: Encampment #2 M-D",
    "org": "Outlanders Trainers' Camp",
    "mode": "online",
@@ -377,7 +361,7 @@
    "bo": "Bo3",
    "date": "2026-12-06",
    "time": "12:00",
-   "players": 9,
+   "players": 10,
    "url": "https://play.limitlesstcg.com/tournament/6b0e33fbe0b5cca158bc166e/details",
    "reg_letto": true
   },
@@ -409,7 +393,7 @@
    "bo": "Bo1",
    "date": "2026-12-06",
    "time": "14:30",
-   "players": 34,
+   "players": 35,
    "url": "https://play.limitlesstcg.com/tournament/6b0d71a9ada8eea1c94d5fa8/details",
    "reg_letto": true
   },
@@ -553,7 +537,7 @@
    "bo": "Bo3",
    "date": "2026-12-07",
    "time": "03:00",
-   "players": 9,
+   "players": 10,
    "url": "https://play.limitlesstcg.com/tournament/6b0d27f1e0b5cca158bc099a/details",
    "reg_letto": true
   },
@@ -633,7 +617,7 @@
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "17:30",
-   "players": 2,
+   "players": 3,
    "url": "https://play.limitlesstcg.com/tournament/6b0fd34ae0b5cca158bc208b/details",
    "reg_letto": true
   },
@@ -922,7 +906,7 @@
    "bo": "Bo3",
    "date": "2026-12-13",
    "time": "06:00",
-   "players": 8,
+   "players": 9,
    "url": "https://play.limitlesstcg.com/tournament/6b0698daada8eea1c94d233d/details",
    "reg_letto": true
   },
@@ -1229,6 +1213,22 @@
    "time": "02:00",
    "players": 0,
    "url": "https://play.limitlesstcg.com/tournament/6b045c13e0b5cca158bbbb73/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Shaymin Sanctuary’s Santa Season",
+   "org": "Mahir PokéVgc",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-20",
+   "time": "13:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b13cf0075e96b8a5f61fad0/details",
    "reg_letto": true
   },
   {
