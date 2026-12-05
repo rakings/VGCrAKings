@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T05:33:01+00:00",
+ "updated": "2026-12-05T08:33:00+00:00",
  "events": [
   {
    "name": "🇧🇷 Hit Break #11 | Pokémon Champions",
@@ -78,22 +78,6 @@
    "bo_letto": true
   },
   {
-   "name": "Metal's Meteor Mash-Up #10 (REG M-D)",
-   "org": "",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-05",
-   "time": "01:00",
-   "players": 34,
-   "url": "https://play.limitlesstcg.com/tournament/6b0ee268e0b5cca158bc19b8/details",
-   "bo_letto": true
-  },
-  {
    "name": "제5회 너클시티 챌린저스 [Hammerlocke Challengers]",
    "org": "너클시티 배틀연구소",
    "mode": "online",
@@ -142,22 +126,6 @@
    "reg_letto": true
   },
   {
-   "name": "Friday Fight Night 84! $50 Prize & Team Report M-D",
-   "org": "Team Rainbow Gaming",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": true,
-   "prize": "$50",
-   "reg": "M-D",
-   "bo": null,
-   "date": "2026-12-05",
-   "time": "00:00",
-   "players": 196,
-   "url": "https://play.limitlesstcg.com/tournament/6b0a89e0e0b5cca158bbf696/details",
-   "reg_letto": true
-  },
-  {
    "name": "[MD Shiny Tatsu to 1st] The Grim Challenge #14",
    "org": "The Grim Team",
    "mode": "online",
@@ -169,7 +137,7 @@
    "bo": "Bo3",
    "date": "2026-12-05",
    "time": "10:00",
-   "players": 34,
+   "players": 50,
    "url": "https://play.limitlesstcg.com/tournament/6b0ed74bada8eea1c94d6d9d/details",
    "reg_letto": true
   },
@@ -185,7 +153,7 @@
    "bo": null,
    "date": "2026-12-05",
    "time": "11:00",
-   "players": 58,
+   "players": 69,
    "url": "https://play.limitlesstcg.com/tournament/6b0c21f5e0b5cca158bc0217/details",
    "reg_letto": true
   },
@@ -201,7 +169,7 @@
    "bo": "Bo3",
    "date": "2026-12-05",
    "time": "14:00",
-   "players": 13,
+   "players": 16,
    "url": "https://play.limitlesstcg.com/tournament/6b0f61e3ada8eea1c94d737b/details",
    "reg_letto": true
   },
@@ -217,7 +185,7 @@
    "bo": null,
    "date": "2026-12-05",
    "time": "14:00",
-   "players": 143,
+   "players": 149,
    "url": "https://play.limitlesstcg.com/tournament/6b075278ada8eea1c94d2a21/details",
    "reg_letto": true
   },
@@ -233,7 +201,7 @@
    "bo": null,
    "date": "2026-12-05",
    "time": "16:00",
-   "players": 3,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b128f4fada8eea1c94d8c55/details",
    "reg_letto": true
   },
@@ -249,7 +217,7 @@
    "bo": "Bo1",
    "date": "2026-12-05",
    "time": "17:00",
-   "players": 51,
+   "players": 59,
    "url": "https://play.limitlesstcg.com/tournament/6b101d30ada8eea1c94d7699/details",
    "reg_letto": true
   },
@@ -329,7 +297,7 @@
    "bo": "Bo3",
    "date": "2026-12-06",
    "time": "00:00",
-   "players": 61,
+   "players": 70,
    "url": "https://play.limitlesstcg.com/tournament/6b020ccde0b5cca158bbacdc/details",
    "reg_letto": true
   },
@@ -377,7 +345,7 @@
    "bo": null,
    "date": "2026-12-06",
    "time": "02:00",
-   "players": 3,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b03b1a3e0b5cca158bbb8d3/details",
    "reg_letto": true
   },
@@ -393,7 +361,7 @@
    "bo": "Bo3",
    "date": "2026-12-06",
    "time": "02:00",
-   "players": 9,
+   "players": 11,
    "url": "https://play.limitlesstcg.com/tournament/6b0cc4d0e0b5cca158bc0701/details",
    "reg_letto": true
   },
@@ -425,7 +393,7 @@
    "bo": "Bo3",
    "date": "2026-12-06",
    "time": "13:00",
-   "players": 1,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b007528e0b5cca158bb9bb5/details",
    "reg_letto": true
   },
@@ -441,7 +409,7 @@
    "bo": "Bo1",
    "date": "2026-12-06",
    "time": "14:30",
-   "players": 31,
+   "players": 34,
    "url": "https://play.limitlesstcg.com/tournament/6b0d71a9ada8eea1c94d5fa8/details",
    "reg_letto": true
   },
@@ -601,7 +569,7 @@
    "bo": "Bo3",
    "date": "2026-12-07",
    "time": "20:00",
-   "players": 4,
+   "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6b0e28fee0b5cca158bc15e7/details",
    "reg_letto": true
   },
@@ -681,7 +649,7 @@
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "19:00",
-   "players": 2,
+   "players": 3,
    "url": "https://play.limitlesstcg.com/tournament/6b060f48ada8eea1c94d1fd8/details",
    "reg_letto": true
   },
@@ -729,7 +697,7 @@
    "bo": "Bo3",
    "date": "2026-12-10",
    "time": "00:00",
-   "players": 9,
+   "players": 10,
    "url": "https://play.limitlesstcg.com/tournament/6b0cd4e8e0b5cca158bc07f1/details",
    "reg_letto": true
   },
@@ -831,6 +799,22 @@
    "bo_letto": true
   },
   {
+   "name": "Friday Fight Night 85! $50 Prize & Team Report M-D",
+   "org": "Team Rainbow Gaming",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "$50",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-12",
+   "time": "00:00",
+   "players": 1,
+   "url": "https://play.limitlesstcg.com/tournament/6b13bbc875e96b8a5f61fa96/details",
+   "reg_letto": true
+  },
+  {
    "name": "Maddo's Cup #14 | 100€ for the Winner | Reg M-D",
    "org": "Maddo's Cup",
    "mode": "online",
@@ -842,7 +826,7 @@
    "bo": null,
    "date": "2026-12-12",
    "time": "10:00",
-   "players": 66,
+   "players": 67,
    "url": "https://play.limitlesstcg.com/tournament/6af9f938b2fccaf0272d3610/details",
    "reg_letto": true
   },
@@ -954,7 +938,7 @@
    "bo": "Bo3",
    "date": "2026-12-14",
    "time": "07:30",
-   "players": 14,
+   "players": 16,
    "url": "https://play.limitlesstcg.com/tournament/6b12ebf6ada8eea1c94d8f5e/details",
    "reg_letto": true
   },
@@ -1323,7 +1307,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "16:30",
-   "players": 19,
+   "players": 21,
    "url": "https://play.limitlesstcg.com/tournament/6b0ce0d0ada8eea1c94d5d7d/details",
    "reg_letto": true
   },
@@ -1483,7 +1467,7 @@
    "bo": "Bo3",
    "date": "2027-01-02",
    "time": "15:00",
-   "players": 33,
+   "players": 34,
    "url": "https://play.limitlesstcg.com/tournament/6b0e2882ada8eea1c94d69db/details",
    "reg_letto": true
   },
