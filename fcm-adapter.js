@@ -24,7 +24,12 @@
   function perm() { return typeof Notification !== "undefined" && Notification.permission === "granted"; }
   function fire() { listeners.slice().forEach(function (f) { try { f(); } catch (e) {} }); }
 
+  /* App iPhone (App Store): il token arriva dall'app (Firebase nativo), non dal browser. L'app mette a disposizione
+     window.__rkNativo.chiedi("token" | "cancellaToken" | "permesso" | "stato") e window.Notification. */
+  var NAT = window.__rkNativo || null;
+
   function loadMods() {
+    if (NAT) { window.OSFAIL = 0; return Promise.resolve({ a: null, m: null }); }
     if (!mods) {
       mods = Promise.all([import(G + "firebase-app.js"), import(G + "firebase-messaging.js")]).then(function (m) {
         window.OSFAIL = 0;
@@ -48,6 +53,7 @@
   }
 
   function fetchToken() {
+    if (NAT) return NAT.chiedi("token").then(function (t) { token = t || ""; fire(); return token; });
     return loadMods().then(function (x) {
       app = app || x.a.initializeApp(CFG);
       msg = msg || x.m.getMessaging(app);
@@ -70,6 +76,7 @@
     optIn: function () { setOpt(false); return fetchToken(); },
     optOut: function () {
       setOpt(true);
+      if (NAT) return NAT.chiedi("cancellaToken").then(function () { token = ""; fire(); });
       return loadMods().then(function (x) { return msg ? x.m.deleteToken(msg) : null; })
         .catch(function () {})
         .then(function () { token = ""; fire(); });
