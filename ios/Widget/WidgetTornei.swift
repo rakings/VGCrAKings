@@ -57,5 +57,6 @@ struct WidgetTornei: Widget {
 struct PacchettoWidget: WidgetBundle {
     var body: some Widget {
         WidgetTornei()
+        WidgetCalendario()
     }
 }

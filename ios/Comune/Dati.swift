@@ -29,6 +29,7 @@ private struct FileWidget: Decodable {
     let rg: Evento?
     let money: [Premio]?
     let live: [String: String]?
+    let cal: [String: String]?      // giorno -> lettere dei tipi di torneo (o m v g r s i w)
 }
 
 private struct IndiceLive: Decodable { let events: [EventoLive]? }
@@ -39,6 +40,7 @@ struct Tornei {
     var premi: [Premio] = []
     var liveVr = ""          // id del VR in diretta su VGC Stats
     var liveRg = ""          // id del Regionale in diretta
+    var cal: [String: String] = [:]
     var vuoto: Bool { vr == nil && rg == nil && premi.isEmpty }
 
     static let esempio = Tornei(
@@ -53,6 +55,7 @@ struct Tornei {
 enum Carica {
     static let sito = "https://rakings.github.io/VGCrAKings/"
     private static let memoria = "widget_json"
+    private static let memoriaQuando = "widget_json_quando"
 
     static func scarica(_ indirizzo: String) async -> Data? {
         guard let url = URL(string: indirizzo) else { return nil }
@@ -63,15 +66,24 @@ enum Carica {
     }
 
     /// Scarica widget.json (se non c'e' rete usa l'ultima copia buona) e cerca i tornei in diretta.
-    static func tornei() async -> Tornei {
-        var dati = await scarica(sito + "widget.json")
-        if let d = dati, (try? JSONDecoder().decode(FileWidget.self, from: d)) != nil {
-            UserDefaults.standard.set(d, forKey: memoria)
-        } else {
-            dati = UserDefaults.standard.data(forKey: memoria)
+    /// fresco: se l'ultima copia ha meno di questi secondi non si riscarica (es. frecce del calendario)
+    static func tornei(fresco: TimeInterval = 0) async -> Tornei {
+        let ud = UserDefaults.standard
+        var dati: Data?
+        if fresco > 0, Date().timeIntervalSince1970 - ud.double(forKey: memoriaQuando) < fresco {
+            dati = ud.data(forKey: memoria)
+        }
+        if dati == nil {
+            dati = await scarica(sito + "widget.json")
+            if let d = dati, (try? JSONDecoder().decode(FileWidget.self, from: d)) != nil {
+                ud.set(d, forKey: memoria)
+                ud.set(Date().timeIntervalSince1970, forKey: memoriaQuando)
+            } else {
+                dati = ud.data(forKey: memoria)
+            }
         }
         guard let d = dati, let f = try? JSONDecoder().decode(FileWidget.self, from: d) else { return Tornei() }
-        var t = Tornei(vr: f.vr, rg: f.rg, premi: Array((f.money ?? []).prefix(3)))
+        var t = Tornei(vr: f.vr, rg: f.rg, premi: Array((f.money ?? []).prefix(3)), cal: f.cal ?? [:])
         if let rg = f.rg, inCorso(rg), let u = f.live?["reg"] { t.liveRg = await cercaLive(u, rg, vr: false) }
         if let vr = f.vr, inCorso(vr), let u = f.live?["vr"] { t.liveVr = await cercaLive(u, vr, vr: true) }
         return t
