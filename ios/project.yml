@@ -1,0 +1,38 @@
+# Progetto dell'app iPhone. Non serve un Mac: il flusso .github/workflows/ios.yml crea il progetto
+# Xcode da questo file (XcodeGen) e compila l'app sulle macchine Apple di GitHub.
+name: RakingsVGC
+options:
+  bundleIdPrefix: com.rakings
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.0"
+targets:
+  RakingsVGC:
+    type: application
+    platform: iOS
+    sources: [App]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.rakings.vgc
+        PRODUCT_NAME: RakingsVGC
+        TARGETED_DEVICE_FAMILY: "1"            # solo iPhone (niente screenshot iPad da preparare)
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: NO
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: rAKings VGC
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen:
+          UIColorName: Sfondo
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UIRequiresFullScreen: true
+        ITSAppUsesNonExemptEncryption: false
+        CFBundleURLTypes:
+          - CFBundleURLName: com.rakings.vgc
+            CFBundleURLSchemes: [rakingsvgc]

@@ -1148,9 +1148,9 @@ var CONTACT_EMAIL="rakingsvgc@gmail.com";
 var DEFER=null;window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();DEFER=e;pwaRefresh();if(!$("sbar").hidden)goHash()});
 /* ---- Installazione dell'app (PWA) ---- */
 var PWA={k:"vgc-pwa-x",ik:"vgc-ios-x",giorni:14};
-/* App Android (APK): apre il sito con ?app=android. Lo ricordiamo, cosi' dentro l'app non compare nessun invito a installare. */
+/* App Android (APK) e app iPhone: aprono il sito con ?app=android / ?app=ios (iPhone = stesse regole del Play Store). Lo ricordiamo, cosi' dentro l'app non compare nessun invito a installare. */
 var APK_URL="https://github.com/rakings/VGCrAKings/releases/download/app-prova/rAKings-VGC.apk";
-(function(){try{var q=new URLSearchParams(location.search);if(q.get("app")||/^android-app:\/\/com\.rakings\.vgc/.test(document.referrer||""))sessionStorage.setItem("vgc-inapp","1");if(q.get("app")==="android"){localStorage.setItem("vgc-appnativa","android");if(q.get("v"))localStorage.setItem("vgc-appv",q.get("v"));localStorage.setItem("vgc-appsrc",q.get("src")==="play"?"play":"apk");q.delete("app");q.delete("v");q.delete("src");var r=q.toString();history.replaceState(history.state,"",location.pathname+(r?"?"+r:"")+location.hash)}}catch(e){}})();
+(function(){try{var q=new URLSearchParams(location.search);if(q.get("app")||/^android-app:\/\/com\.rakings\.vgc/.test(document.referrer||""))sessionStorage.setItem("vgc-inapp","1");var an=q.get("app");if(an==="android"||an==="ios"){localStorage.setItem("vgc-appnativa",an);if(q.get("v"))localStorage.setItem("vgc-appv",q.get("v"));localStorage.setItem("vgc-appsrc",(an==="ios"||q.get("src")==="play")?"play":"apk");q.delete("app");q.delete("v");q.delete("src");var r=q.toString();history.replaceState(history.state,"",location.pathname+(r?"?"+r:"")+location.hash)}}catch(e){}})();
 
 function appNativa(){try{return localStorage.getItem("vgc-appnativa")==="android"&&/android/i.test(navigator.userAgent)}catch(e){return false}}
 function pwaAndroid(){return /android/i.test(navigator.userAgent)}

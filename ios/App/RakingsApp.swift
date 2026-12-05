@@ -1,0 +1,40 @@
+import SwiftUI
+
+/// App rAKings VGC per iPhone: apre il sito a tutto schermo (come l'app Android) con ?app=ios.
+/// Il sito riconosce l'app e usa le stesse regole della versione Play Store: pallini al posto
+/// delle immagini, «Pagina del torneo» al posto di «Iscriviti» per i tornei con premi.
+@main
+struct RakingsApp: App {
+    @StateObject private var sito = Sito()
+
+    var body: some Scene {
+        WindowGroup {
+            ZStack {
+                Color("Sfondo").ignoresSafeArea()
+                VistaSito(sito: sito).ignoresSafeArea()
+                if sito.offline {
+                    Offline { sito.ricarica() }
+                }
+            }
+            // link dai widget (prossimo step): rakingsvgc://apri?h=cal-2026-12-02 apre il sito su #cal-2026-12-02
+            .onOpenURL { sito.apri(link: $0) }
+        }
+    }
+}
+
+/// Schermata mostrata quando manca la connessione al primo avvio.
+struct Offline: View {
+    let riprova: () -> Void
+    var body: some View {
+        VStack(spacing: 14) {
+            Text("Nessuna connessione").font(.headline)
+            Text("rAKings VGC ha bisogno di internet per mostrare tornei e risultati.")
+                .font(.subheadline).multilineTextAlignment(.center).opacity(0.8)
+            Button("Riprova", action: riprova)
+                .buttonStyle(.borderedProminent).tint(Color(red: 0.88, green: 0.11, blue: 0.18))
+        }
+        .padding(28)
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .background(Color("Sfondo"))
+    }
+}
