@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:02:26+00:00",
+ "updated": "2026-12-05T18:32:50+00:00",
  "events": [
   {
    "name": "🇧🇷 Hit Break #11 | Pokémon Champions",
@@ -153,7 +153,7 @@
    "bo": "Bo3",
    "date": "2026-12-05",
    "time": "22:00",
-   "players": 22,
+   "players": 24,
    "url": "https://play.limitlesstcg.com/tournament/6b1183c0ada8eea1c94d81da/details",
    "reg_letto": true
   },
@@ -169,7 +169,7 @@
    "bo": "Bo3",
    "date": "2026-12-05",
    "time": "22:00",
-   "players": 7,
+   "players": 8,
    "url": "https://play.limitlesstcg.com/tournament/6b0cafb7ada8eea1c94d5b3a/details",
    "reg_letto": true
   },
@@ -185,7 +185,7 @@
    "bo": "Bo3",
    "date": "2026-12-06",
    "time": "00:00",
-   "players": 110,
+   "players": 113,
    "url": "https://play.limitlesstcg.com/tournament/6b020ccde0b5cca158bbacdc/details",
    "reg_letto": true
   },
@@ -714,7 +714,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "00:00",
-   "players": 1,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b13bbc875e96b8a5f61fa96/details",
    "reg_letto": true
   },
@@ -730,7 +730,7 @@
    "bo": null,
    "date": "2026-12-12",
    "time": "10:00",
-   "players": 76,
+   "players": 78,
    "url": "https://play.limitlesstcg.com/tournament/6af9f938b2fccaf0272d3610/details",
    "reg_letto": true
   },
