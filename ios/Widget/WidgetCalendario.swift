@@ -65,8 +65,8 @@ struct VistaWidgetCal: View {
     let voce: VoceCal
     var body: some View {
         Calendario(t: voce.t, anno: voce.anno, mese: voce.mese,
-                   prec: Button(intent: CambiaMese(passo: -1)) { Text("‹") }.buttonStyle(.plain),
-                   succ: Button(intent: CambiaMese(passo: 1)) { Text("›") }.buttonStyle(.plain))
+                   prec: Button(intent: CambiaMese(passo: -1)) { Image(systemName: "chevron.left") }.buttonStyle(.plain),
+                   succ: Button(intent: CambiaMese(passo: 1)) { Image(systemName: "chevron.right") }.buttonStyle(.plain))
             .containerBackground(for: .widget) { Colori.sfondo }
     }
 }

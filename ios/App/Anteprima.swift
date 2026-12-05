@@ -19,7 +19,7 @@ struct AnteprimaWidget: View {
                         .clipShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
                     Text("Widget Calendario").font(.title2.bold()).foregroundColor(.white)
                     let oggi = Calendar.current.dateComponents([.year, .month], from: Date())
-                    Calendario(t: t, anno: oggi.year ?? 2026, mese: oggi.month ?? 1, prec: Text("‹"), succ: Text("›"))
+                    Calendario(t: t, anno: oggi.year ?? 2026, mese: oggi.month ?? 1, prec: Image(systemName: "chevron.left"), succ: Image(systemName: "chevron.right"))
                         .frame(width: 364, height: 382)
                         .background(Colori.sfondo)
                         .clipShape(RoundedRectangle(cornerRadius: 22, style: .continuous))

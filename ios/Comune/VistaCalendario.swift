@@ -95,12 +95,12 @@ struct Calendario<Prec: View, Succ: View>: View {
             let live = !t.liveRg.isEmpty || !t.liveVr.isEmpty
             VStack(spacing: 0) {
                 HStack {
-                    prec.font(.bric(min(hTesta * 0.78, W * 0.09))).foregroundColor(TemaCal.box).frame(width: W * 0.14)
+                    prec.font(.system(size: min(hTesta * 0.5, W * 0.06), weight: .heavy)).foregroundColor(TemaCal.box).frame(width: W * 0.14)
                     Spacer(minLength: 0)
                     Text(titolo).font(.bric(min(hTesta * 0.5, W * 0.062))).foregroundColor(TemaCal.testo)
                         .lineLimit(1).minimumScaleFactor(0.6)
                     Spacer(minLength: 0)
-                    succ.font(.bric(min(hTesta * 0.78, W * 0.09))).foregroundColor(TemaCal.box).frame(width: W * 0.14)
+                    succ.font(.system(size: min(hTesta * 0.5, W * 0.06), weight: .heavy)).foregroundColor(TemaCal.box).frame(width: W * 0.14)
                 }
                 .frame(height: hTesta)
 
@@ -192,8 +192,9 @@ struct Legenda: View {
                         HStack(spacing: fs * 0.4) {
                             Pallino(x: x, r: r)
                             Text(TipiCal.nome(x)).font(.bric(fs)).foregroundColor(TemaCal.tenue)
-                                .lineLimit(1).minimumScaleFactor(0.6)
+                                .lineLimit(1).minimumScaleFactor(0.5)
                         }
+                        .padding(.trailing, fs * 0.6)                      // spazio prima del pallino della colonna dopo
                         .frame(width: colw, alignment: .leading)
                     }
                 }
