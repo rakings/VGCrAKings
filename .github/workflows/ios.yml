@@ -18,7 +18,9 @@ jobs:
     runs-on: macos-15
     timeout-minutes: 40
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, bloccata allo SHA (un'etichetta si puo' spostare, lo SHA no)
+        with:
+          persist-credentials: false        # il flusso non fa push: nessuna chiave lasciata sul disco
       - name: Crea il progetto Xcode
         working-directory: ios
         run: |
@@ -60,7 +62,7 @@ jobs:
           sleep 20
           xcrun simctl io "$UDID" screenshot screenshot/3_tema_chiaro.png
           ls -la screenshot
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4, bloccata allo SHA
         with:
           name: screenshot-iphone-v${{ github.run_number }}
           path: screenshot/
