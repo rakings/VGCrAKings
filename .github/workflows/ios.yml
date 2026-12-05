@@ -71,6 +71,11 @@ jobs:
           sleep 15
           xcrun simctl io "$UDID" screenshot screenshot/2c_widget.png
           xcrun simctl terminate "$UDID" com.rakings.vgc || true
+          # prova del tocco su una notifica: deve aprire la sezione CP bar del sito dentro l'app
+          xcrun simctl launch "$UDID" com.rakings.vgc -provaNotifica "https://rakings.github.io/VGCrAKings/#cpbar"
+          sleep 25
+          xcrun simctl io "$UDID" screenshot screenshot/4_tocco_notifica_cpbar.png
+          xcrun simctl terminate "$UDID" com.rakings.vgc || true
           xcrun simctl ui "$UDID" appearance light
           xcrun simctl launch "$UDID" com.rakings.vgc
           sleep 20
