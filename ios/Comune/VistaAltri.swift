@@ -58,7 +58,7 @@ struct VistaCP: View {
         let g = d.giocatore
         return VStack(alignment: .leading, spacing: 2) {
             if let g {
-                Text("★ " + g.nome).font(.system(size: 14, weight: .bold)).foregroundColor(TemaCal.testo).lineLimit(1)
+                Text("★ " + g.nome).font(.system(size: 14, weight: .bold)).foregroundColor(TemaCal.testo).lineLimit(1).minimumScaleFactor(0.7)
                 HStack(alignment: .firstTextBaseline, spacing: 4) {
                     Text("\(g.cp)").font(.bric(26)).foregroundColor(Colori.giallo)
                     Text("CP").font(.bric(12)).foregroundColor(Colori.giallo)
@@ -70,7 +70,7 @@ struct VistaCP: View {
                         .foregroundColor(x >= 0 ? Color(red: 0.29, green: 0.87, blue: 0.5) : Color(red: 1, green: 0.42, blue: 0.47))
                 }
             } else {
-                Text(TestiAltri.soglia.capitalized).font(.system(size: 13, weight: .bold)).foregroundColor(TemaCal.testo)
+                Text(TestiAltri.soglia.prefix(1).uppercased() + TestiAltri.soglia.dropFirst()).font(.system(size: 13, weight: .bold)).foregroundColor(TemaCal.testo)
                 HStack(alignment: .firstTextBaseline, spacing: 4) {
                     Text(d.soglia > 0 ? "\(d.soglia)" : "—").font(.bric(26)).foregroundColor(Colori.giallo)
                     Text("CP").font(.bric(12)).foregroundColor(Colori.giallo)
@@ -92,7 +92,7 @@ struct VistaCP: View {
         return HStack(spacing: 6) {
             Text("\(r.pos)").font(.bric(11)).foregroundColor(TemaCal.tenue).frame(width: 22, alignment: .trailing)
             Text(r.nome).font(.system(size: 12, weight: tu ? .heavy : .semibold))
-                .foregroundColor(tu ? Colori.giallo : TemaCal.testo).lineLimit(1)
+                .foregroundColor(tu ? Colori.giallo : TemaCal.testo).lineLimit(1).minimumScaleFactor(0.8)
             Spacer(minLength: 2)
             Text(r.paese).font(.system(size: 10, weight: .semibold)).foregroundColor(TemaCal.tenue)
             Text("\(r.cp)").font(.bric(12)).foregroundColor(Colori.giallo).frame(width: 36, alignment: .trailing)
@@ -160,8 +160,8 @@ struct VistaBacheca: View {
                             .padding(.horizontal, 6).padding(.vertical, 2)
                             .background(Capsule().fill(a.fissato ? Colori.giallo : Colori.rosso))
                     }
-                    Text(a.titolo).font(.system(size: 13, weight: .bold)).foregroundColor(TemaCal.testo).lineLimit(2)
-                    Text(a.testo.replacingOccurrences(of: "\n", with: " ")).font(.system(size: 11))
+                    Text(a.titolo).font(.system(size: 13, weight: .bold)).foregroundColor(TemaCal.testo).lineLimit(righe == 2 ? 1 : 2)
+                    Text(a.testo.replacingOccurrences(of: "\n", with: " ").trimmingCharacters(in: .whitespaces)).font(.system(size: 11))
                         .foregroundColor(TemaCal.tenue).lineLimit(righe)
                 }
                 Spacer(minLength: 0)
@@ -170,13 +170,13 @@ struct VistaBacheca: View {
     }
 
     var body: some View {
-        VStack(alignment: .leading, spacing: famiglia == 2 ? 10 : 6) {
+        VStack(alignment: .leading, spacing: famiglia == 2 ? 8 : 6) {
             Testata(titolo: TestiAltri.bacheca, h: 13)
             if annunci.isEmpty {
                 Text(TestiAltri.nessunAnnuncio).font(.system(size: 12)).foregroundColor(TemaCal.tenue)
             }
             ForEach(Array(annunci.prefix(famiglia == 2 ? 3 : 1).enumerated()), id: \.offset) { _, a in
-                voce(a, foto: famiglia == 2 ? 70 : 92, righe: famiglia == 2 ? 2 : 3)
+                voce(a, foto: famiglia == 2 ? 62 : 92, righe: famiglia == 2 ? 2 : 3)
             }
             Spacer(minLength: 0)
         }
@@ -192,36 +192,52 @@ struct VistaLocali: View {
     let famiglia: Int
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 6) {
+        // nel grande tutto piu' grande e la squadra del vincitore in «pillole», cosi' il riquadro e' pieno
+        let k: CGFloat = famiglia == 2 ? 1.22 : 1
+        VStack(alignment: .leading, spacing: 6 * k) {
             if let x = lista.first {
                 Link(destination: x.link) {
-                    VStack(alignment: .leading, spacing: 5) {
-                        Testata(titolo: TestiAltri.locali, destra: x.data, h: 13)
-                        Text(x.titolo).font(.system(size: 14, weight: .bold)).foregroundColor(TemaCal.testo).lineLimit(1)
+                    VStack(alignment: .leading, spacing: 5 * k) {
+                        Testata(titolo: TestiAltri.locali, destra: x.data, h: 13 * k)
+                        Text(x.titolo).font(.system(size: 14 * k, weight: .bold)).foregroundColor(TemaCal.testo).lineLimit(1)
                         Text([x.negozio, x.citta, x.giocatori > 0 ? TestiAltri.giocatori(x.giocatori) : ""].filter { !$0.isEmpty }.joined(separator: " · "))
-                            .font(.system(size: 10.5, weight: .semibold)).foregroundColor(TemaCal.tenue).lineLimit(1)
+                            .font(.system(size: 10.5 * k, weight: .semibold)).foregroundColor(TemaCal.tenue).lineLimit(1)
                         let n = famiglia == 2 ? 8 : 4
                         let col = Array(x.top.prefix(n).enumerated())
                         let meta = (col.count + 1) / 2
                         HStack(alignment: .top, spacing: 10) {
                             ForEach(0..<2, id: \.self) { c in
-                                VStack(alignment: .leading, spacing: 3) {
+                                VStack(alignment: .leading, spacing: 3 * k * k) {
                                     ForEach(col.filter { c == 0 ? $0.offset < meta : $0.offset >= meta }, id: \.offset) { i, nome in
                                         HStack(spacing: 5) {
-                                            Text("\(i + 1)").font(.bric(11)).foregroundColor(i == 0 ? Colori.giallo : TemaCal.tenue)
-                                                .frame(width: 14, alignment: .trailing)
-                                            Text(nome).font(.system(size: 12, weight: i == 0 ? .heavy : .semibold))
-                                                .foregroundColor(i == 0 ? Colori.giallo : TemaCal.testo).lineLimit(1)
+                                            Text("\(i + 1)").font(.bric(11 * k)).foregroundColor(i == 0 ? Colori.giallo : TemaCal.tenue)
+                                                .frame(width: 14 * k, alignment: .trailing)
+                                            Text(nome).font(.system(size: 12 * k, weight: i == 0 ? .heavy : .semibold))
+                                                .foregroundColor(i == 0 ? Colori.giallo : TemaCal.testo).lineLimit(1).minimumScaleFactor(0.8)
                                         }
                                     }
                                 }
                                 .frame(maxWidth: .infinity, alignment: .leading)
                             }
                         }
+                        .padding(.top, 2 * k)
                         if famiglia == 2, !x.squadra.isEmpty {
-                            Text((Testi.it ? "Squadra del vincitore: " : "Winning team: ") + x.squadra.joined(separator: " · "))
-                                .font(.system(size: 10.5, weight: .semibold)).foregroundColor(TemaCal.tenue).lineLimit(3)
-                                .padding(.top, 4)
+                            Text(Testi.it ? "SQUADRA DEL VINCITORE" : "WINNING TEAM")
+                                .font(.bric(10.5)).foregroundColor(Colori.giallo).padding(.top, 8)
+                            let righe = stride(from: 0, to: x.squadra.count, by: 2).map { Array(x.squadra[$0..<min($0 + 2, x.squadra.count)]) }
+                            VStack(alignment: .leading, spacing: 5) {
+                                ForEach(Array(righe.enumerated()), id: \.offset) { _, r in
+                                    HStack(spacing: 6) {
+                                        ForEach(r, id: \.self) { p in
+                                            Text(p).font(.system(size: 12, weight: .semibold)).foregroundColor(TemaCal.testo)
+                                                .lineLimit(1).minimumScaleFactor(0.7)
+                                                .padding(.horizontal, 8).padding(.vertical, 4)
+                                                .frame(maxWidth: .infinity)
+                                                .background(Capsule().fill(Color.white.opacity(0.09)))
+                                        }
+                                    }
+                                }
+                            }
                         }
                     }
                 }
