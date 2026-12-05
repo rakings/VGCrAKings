@@ -1154,7 +1154,9 @@ var APK_URL="https://github.com/rakings/VGCrAKings/releases/download/app-prova/r
 
 function appNativa(){try{return localStorage.getItem("vgc-appnativa")==="android"&&/android/i.test(navigator.userAgent)}catch(e){return false}}
 function pwaAndroid(){return /android/i.test(navigator.userAgent)}
-function pwaStandalone(){return (window.matchMedia&&window.matchMedia("(display-mode: standalone)").matches)||window.navigator.standalone===true||appNativa()}
+function appIOS(){try{return localStorage.getItem("vgc-appnativa")==="ios"&&sessionStorage.getItem("vgc-inapp")==="1"&&pwaIOS()}catch(e){return false}}
+/* app iPhone (App Store): conta come app gia' installata, cosi' non compaiono gli inviti «Aggiungi alla schermata Home» */
+function pwaStandalone(){return (window.matchMedia&&window.matchMedia("(display-mode: standalone)").matches)||window.navigator.standalone===true||appNativa()||appIOS()}
 function pwaIOS(){return /iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1)}
 function pwaChiuso(k){try{var t=+localStorage.getItem(k);return !!t&&Date.now()-t<PWA.giorni*864e5}catch(e){return false}}
 function pwaChiudi(k){try{localStorage.setItem(k,String(Date.now()))}catch(e){}pwaRefresh()}
