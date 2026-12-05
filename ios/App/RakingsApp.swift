@@ -9,8 +9,13 @@ struct RakingsApp: App {
 
     var body: some Scene {
         WindowGroup {
-            if ProcessInfo.processInfo.arguments.contains("-anteprimaWidget") {
-                AnteprimaWidget()
+            let a = ProcessInfo.processInfo.arguments
+            if a.contains("-anteprimaWidget") {
+                AnteprimaWidget(pagina: 1)
+            } else if a.contains("-anteprimaWidget2") {
+                AnteprimaWidget(pagina: 2)
+            } else if a.contains("-anteprimaWidget3") {
+                AnteprimaWidget(pagina: 3)
             } else {
                 principale
             }

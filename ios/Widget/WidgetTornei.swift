@@ -58,5 +58,9 @@ struct PacchettoWidget: WidgetBundle {
     var body: some Widget {
         WidgetTornei()
         WidgetCalendario()
+        WidgetCP()
+        WidgetBacheca()
+        WidgetLocali()
+        WidgetUsage()
     }
 }

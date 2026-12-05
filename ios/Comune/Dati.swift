@@ -65,23 +65,23 @@ enum Carica {
         return r.0
     }
 
-    /// Scarica widget.json (se non c'e' rete usa l'ultima copia buona) e cerca i tornei in diretta.
+    /// Tornei, calendario e tornei in diretta.
+    /// widget.json (se non c'e' rete usa l'ultima copia buona).
     /// fresco: se l'ultima copia ha meno di questi secondi non si riscarica (es. frecce del calendario)
-    static func tornei(fresco: TimeInterval = 0) async -> Tornei {
+    static func datiWidget(fresco: TimeInterval = 0) async -> Data? {
         let ud = UserDefaults.standard
-        var dati: Data?
-        if fresco > 0, Date().timeIntervalSince1970 - ud.double(forKey: memoriaQuando) < fresco {
-            dati = ud.data(forKey: memoria)
+        if fresco > 0, Date().timeIntervalSince1970 - ud.double(forKey: memoriaQuando) < fresco,
+           let d = ud.data(forKey: memoria) { return d }
+        if let d = await scarica(sito + "widget.json"), (try? JSONDecoder().decode(FileWidget.self, from: d)) != nil {
+            ud.set(d, forKey: memoria)
+            ud.set(Date().timeIntervalSince1970, forKey: memoriaQuando)
+            return d
         }
-        if dati == nil {
-            dati = await scarica(sito + "widget.json")
-            if let d = dati, (try? JSONDecoder().decode(FileWidget.self, from: d)) != nil {
-                ud.set(d, forKey: memoria)
-                ud.set(Date().timeIntervalSince1970, forKey: memoriaQuando)
-            } else {
-                dati = ud.data(forKey: memoria)
-            }
-        }
+        return ud.data(forKey: memoria)
+    }
+
+    static func tornei(fresco: TimeInterval = 0) async -> Tornei {
+        let dati = await datiWidget(fresco: fresco)
         guard let d = dati, let f = try? JSONDecoder().decode(FileWidget.self, from: d) else { return Tornei() }
         var t = Tornei(vr: f.vr, rg: f.rg, premi: Array((f.money ?? []).prefix(3)), cal: f.cal ?? [:])
         if let rg = f.rg, inCorso(rg), let u = f.live?["reg"] { t.liveRg = await cercaLive(u, rg, vr: false) }
