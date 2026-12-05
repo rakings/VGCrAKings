@@ -1,25 +1,28 @@
 # Progetto dell'app iPhone. Non serve un Mac: il flusso .github/workflows/ios.yml crea il progetto
 # Xcode da questo file (XcodeGen) e compila l'app sulle macchine Apple di GitHub.
+# App = cartella App; widget = cartella Widget; Comune = codice e carattere usati da entrambi.
 name: RakingsVGC
 options:
   bundleIdPrefix: com.rakings
   deploymentTarget:
-    iOS: "16.0"
+    iOS: "17.0"
 settings:
   base:
     MARKETING_VERSION: "1.0.0"
     CURRENT_PROJECT_VERSION: "1"
     SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1"            # solo iPhone (niente screenshot iPad da preparare)
 targets:
   RakingsVGC:
     type: application
     platform: iOS
-    sources: [App]
+    sources: [App, Comune]
+    dependencies:
+      - target: RakingsWidget              # il widget viene messo dentro l'app
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.rakings.vgc
         PRODUCT_NAME: RakingsVGC
-        TARGETED_DEVICE_FAMILY: "1"            # solo iPhone (niente screenshot iPad da preparare)
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         GENERATE_INFOPLIST_FILE: NO
     info:
@@ -32,7 +35,26 @@ targets:
           UIColorName: Sfondo
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
         UIRequiresFullScreen: true
+        UIAppFonts: [bric.ttf]
         ITSAppUsesNonExemptEncryption: false
         CFBundleURLTypes:
           - CFBundleURLName: com.rakings.vgc
             CFBundleURLSchemes: [rakingsvgc]
+  RakingsWidget:
+    type: app-extension
+    platform: iOS
+    sources: [Widget, Comune]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.rakings.vgc.widget
+        PRODUCT_NAME: RakingsWidget
+        GENERATE_INFOPLIST_FILE: NO
+    info:
+      path: Widget/Info.plist
+      properties:
+        CFBundleDisplayName: rAKings VGC
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UIAppFonts: [bric.ttf]
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension

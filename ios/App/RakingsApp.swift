@@ -9,6 +9,15 @@ struct RakingsApp: App {
 
     var body: some Scene {
         WindowGroup {
+            if ProcessInfo.processInfo.arguments.contains("-anteprimaWidget") {
+                AnteprimaWidget()
+            } else {
+                principale
+            }
+        }
+    }
+
+    private var principale: some View {
             ZStack {
                 Color("Sfondo").ignoresSafeArea()
                 VistaSito(sito: sito).ignoresSafeArea()
@@ -18,7 +27,6 @@ struct RakingsApp: App {
             }
             // link dai widget (prossimo step): rakingsvgc://apri?h=cal-2026-12-02 apre il sito su #cal-2026-12-02
             .onOpenURL { sito.apri(link: $0) }
-        }
     }
 }
 
