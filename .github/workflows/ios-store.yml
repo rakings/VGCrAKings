@@ -1,0 +1,110 @@
+name: App iPhone - firma e TestFlight
+# Parte DA SOLO quando carichi o cambi qualcosa nella cartella «ios» (e si puo' avviare anche a mano).
+# Finche' su GitHub non ci sono le chiavi Apple (segreti APPLE_TEAM_ID, ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8)
+# il primo passo se ne accorge e si ferma subito, VERDE, senza usare il Mac di GitHub.
+# Quando le chiavi ci sono: firma l'app con la firma automatica di Apple e la carica su TestFlight
+# (da li' si manda in revisione dall'App Store Connect).
+on:
+  push:
+    branches: [main]
+    paths: ["ios/**", ".github/workflows/ios-store.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ios-store
+  cancel-in-progress: false               # un caricamento su Apple non si interrompe a meta'
+jobs:
+  controllo:
+    runs-on: ubuntu-latest
+    outputs:
+      pronto: ${{ steps.c.outputs.pronto }}
+    steps:
+      - id: c
+        env:
+          T: ${{ secrets.APPLE_TEAM_ID }}
+          K: ${{ secrets.ASC_KEY_ID }}
+          I: ${{ secrets.ASC_ISSUER_ID }}
+          P: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          if [ -n "$T" ] && [ -n "$K" ] && [ -n "$I" ] && [ -n "$P" ]; then
+            echo "pronto=si" >> "$GITHUB_OUTPUT"
+            echo "Chiavi Apple presenti: si firma e si carica su TestFlight."
+          else
+            echo "pronto=no" >> "$GITHUB_OUTPUT"
+            echo "Chiavi Apple non ancora inserite: per ora non c'e' niente da fare."
+          fi
+  testflight:
+    needs: controllo
+    if: needs.controllo.outputs.pronto == 'si'
+    runs-on: macos-15
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, bloccata allo SHA
+        with:
+          persist-credentials: false
+      - name: Crea il progetto Xcode
+        working-directory: ios
+        run: |
+          brew install xcodegen
+          xcodegen generate
+      - name: Firma e archivia l'app
+        working-directory: ios
+        env:
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          NUMERO: ${{ github.run_number }}
+        run: |
+          set -o pipefail
+          # la chiave .p8 va in un file temporaneo fuori dal repo, mai stampata nei log
+          KEYFILE="$RUNNER_TEMP/AuthKey.p8"
+          printf '%s\n' "$ASC_KEY_P8" > "$KEYFILE"
+          chmod 600 "$KEYFILE"
+          echo "KEYFILE=$KEYFILE" >> "$GITHUB_ENV"
+          if ! xcodebuild -project RakingsVGC.xcodeproj -scheme RakingsVGC -configuration Release \
+            -destination 'generic/platform=iOS' -archivePath build/RakingsVGC.xcarchive \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$KEYFILE" -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID" \
+            DEVELOPMENT_TEAM="$APPLE_TEAM_ID" CODE_SIGN_STYLE=Automatic CURRENT_PROJECT_VERSION="$NUMERO" \
+            archive > archivio.log 2>&1; then
+            echo "===== ERRORI ====="
+            grep -E "error:" archivio.log | sort -u
+            exit 1
+          fi
+          tail -n 10 archivio.log
+      - name: Carica su TestFlight
+        working-directory: ios
+        env:
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+        run: |
+          set -o pipefail
+          cat > export.plist <<EOF
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict>
+            <key>method</key><string>app-store-connect</string>
+            <key>destination</key><string>upload</string>
+            <key>teamID</key><string>${APPLE_TEAM_ID}</string>
+            <key>signingStyle</key><string>automatic</string>
+            <key>uploadSymbols</key><true/>
+            <key>manageAppVersionAndBuildNumber</key><false/>
+          </dict></plist>
+          EOF
+          if ! xcodebuild -exportArchive -archivePath build/RakingsVGC.xcarchive \
+            -exportOptionsPlist export.plist -exportPath build/export \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$KEYFILE" -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID" \
+            > invio.log 2>&1; then
+            echo "===== ERRORI ====="
+            grep -iE "error" invio.log | sort -u
+            exit 1
+          fi
+          tail -n 10 invio.log
+          echo "Caricata su TestFlight la build ${{ github.run_number }}: tra 10-30 minuti compare in App Store Connect."
+      - name: Cancella la chiave dal Mac
+        if: always()
+        run: rm -f "$RUNNER_TEMP/AuthKey.p8"

@@ -64,7 +64,7 @@ jobs:
           xcrun simctl io "$UDID" screenshot screenshot/2_widget.png
           xcrun simctl terminate "$UDID" com.rakings.vgc || true
           xcrun simctl launch "$UDID" com.rakings.vgc -anteprimaWidget2
-          sleep 15
+          sleep 40                          # la bacheca scarica le foto: serve piu' tempo prima della foto
           xcrun simctl io "$UDID" screenshot screenshot/2b_widget.png
           xcrun simctl terminate "$UDID" com.rakings.vgc || true
           xcrun simctl launch "$UDID" com.rakings.vgc -anteprimaWidget3
