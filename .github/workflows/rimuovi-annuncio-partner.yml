@@ -1,36 +1,41 @@
 name: Rimuovi annuncio partner
 # Lo lancia SOLO il Worker quando Andrea preme «Cancella» nella sua pagina admin privata. NON serve lanciarlo a mano.
 # Toglie dalla bacheca un annuncio di Francesco Pardini (con l'immagine). I tuoi annunci non si toccano.
+# Si possono cancellare tanti annunci di fila: ogni giro lavora per conto suo (niente coda che annulla gli altri)
+# e, se nel frattempo un altro giro ha gia' salvato, riparte dalla versione nuova e riprova (fino a 10 volte).
 on:
   workflow_dispatch:
     inputs:
       id: { description: "Id dell'annuncio del partner", required: true, type: string }
 permissions:
   contents: write
-concurrency:
-  group: avviso-partner
-  cancel-in-progress: false
 jobs:
   rimuovi:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
-      - uses: actions/checkout@v4
-      - run: python3 -u rimuovi_annuncio.py
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, bloccata allo SHA
+      - name: Toglie l'annuncio e salva su GitHub
         env:
           AR_ID: ${{ inputs.id }}
-      - name: Salva su GitHub
         run: |
           git config user.name "bot"
           git config user.email "bot@users.noreply.github.com"
-          git add -A annunci.json img/annunci
-          if ! git diff --staged --quiet; then
-            git commit -m "Bacheca: tolto annuncio partner ${{ inputs.id }}"
-            ok=0
-            for i in 1 2 3 4; do
-              if git pull --rebase --autostash && git push; then ok=1; break; fi
-              git rebase --abort 2>/dev/null || true
-              sleep 6
-            done
-            [ "$ok" = 1 ] || { echo "Salvataggio non riuscito."; exit 1; }
-          fi
+          for i in 1 2 3 4 5 6 7 8 9 10; do
+            git fetch -q origin main
+            git reset -q --hard origin/main          # sempre dalla versione piu' recente della bacheca
+            python3 -u rimuovi_annuncio.py
+            git add -A annunci.json img/annunci
+            if git diff --staged --quiet; then
+              echo "Niente da salvare (annuncio gia' tolto)."
+              exit 0
+            fi
+            git commit -q -m "Bacheca: tolto annuncio partner $AR_ID"
+            if git push -q origin HEAD:main; then
+              echo "Salvato al tentativo $i."
+              exit 0
+            fi
+            sleep $(( (RANDOM % 8) + 3 ))           # attesa a caso, cosi' i giri insieme non si pestano i piedi
+          done
+          echo "Salvataggio non riuscito dopo 10 tentativi."
+          exit 1
