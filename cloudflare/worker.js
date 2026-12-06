@@ -139,7 +139,7 @@ function contaChiavi(g) {
 
 
 // ======================= ARGOMENTI FIREBASE =======================
-const VERSIONE = "2026-12-06a";
+const VERSIONE = "2026-12-06b";
 const MAX_CHIAMATE = 40;     // chiamate a Google per messaggio della coda (il limite del piano gratuito e' 50 per esecuzione, con GET e firma ne servono altre 2)
 const PARALLELE = 6;
 const MAX_CONTINUAZIONI = 10;
@@ -683,6 +683,9 @@ function autoLog(s, t) { (s.log = s.log || []).push({ t: Math.floor(Date.now() /
 const SOCIAL_ORARI = ["08:30", "09:30", "10:30", "11:30", "12:00", "12:30", "13:00", "13:30", "14:30", "15:30", "16:30", "17:30",
                       "18:00", "18:30", "19:00", "19:30", "20:30", "21:30"];
 const TORNEI_ORARI = ["00:30", "03:30", "06:30", "09:30", "11:30", "13:00", "14:30", "16:30", "18:00", "19:00", "19:30", "21:30"];
+// Controllo iscrizioni di Regionali e Internazionali (RK9 + Victory Road, regional-watch.yml), 6 volte al giorno (2026-12-06b):
+// prima lo faceva partire l'orario di GitHub, che a volte salta i giri. Di notte per gli annunci americani.
+const REGIONALI_ORARI = ["02:30", "08:15", "11:50", "16:20", "20:45", "23:35"];
 const ORA_ROMA = new Intl.DateTimeFormat("it-IT", { timeZone: "Europe/Rome", hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
 // Diretta di VGC Stats: risveglio ogni 15 minuti (minuti 05, 20, 35, 50 UTC) da giovedi' alle 20 UTC a lunedi' sera,
 // come faceva il programma di GitHub (che pero' li faceva partire ogni 30-35 minuti). Se non c'e' un torneo in corso
@@ -713,7 +716,31 @@ async function socialGiro(env, quando) {
   const hhmm = ORA_ROMA.format(new Date(t));
   const file = TORNEI_ORARI.includes(hhmm) ? "update.yml" : SOCIAL_ORARI.includes(hhmm) ? "social.yml" : "";
   if (file) await lanciaFlusso(env, file);
+  if (REGIONALI_ORARI.includes(hhmm)) await lanciaFlusso(env, "regional-watch.yml");
   if (oraDiretta(t)) await lanciaFlusso(env, "vgc-stats.yml", { modo: "live", salva: "si" });
+}
+
+// ---- avviso «iscrizioni tra 8 minuti» di Regionali e Internazionali (2026-12-06b): lo fa partire il Worker, non l'orario di GitHub
+// (che a volte salta i giri). Ogni 5 minuti legge dal sito gli orari d'apertura gia' trovati dal bot (RK9 + Victory Road) e,
+// quando un'apertura e' a circa 15 minuti, avvia «Regionali - avviso 8 minuti prima» (che aspetta il momento giusto e manda l'avviso).
+// Seconda chiamata di sicurezza circa 10 minuti prima: il flusso ricorda gli avvisi gia' mandati, quindi l'avviso parte UNA volta sola.
+// Il giro programmato di GitHub resta come riserva.
+const REG_STATO = "https://rakings.github.io/VGCrAKings/regional_watch_state.json";
+async function regionaliGiro(env, quando) {
+  if (!env.GH_AVVISI) return;
+  const t = Math.floor((quando || Date.now()) / 300000) * 300000;
+  const r = await fetch(REG_STATO + "?t=" + t, { cf: { cacheTtl: 0 }, headers: { "User-Agent": "vgc-subs-regionali" } });
+  if (!r.ok) return;
+  const st = await r.json();
+  const aperture = [];
+  for (const v of Object.values((st && st.ev) || {})) if (v && v.opens) aperture.push(v.opens);
+  for (const v of Object.values((st && st.vr) || {})) for (const w of ((v && v.waves) || [])) aperture.push(w);
+  let lancia = false;
+  for (const a of new Set(aperture)) {
+    const min = (Date.parse(a) - t) / 60000;
+    if (min >= 7.5 && min < 17.5) lancia = true;   // due giri: circa 15 e circa 10 minuti prima (il flusso parte in 1-2 minuti)
+  }
+  if (lancia) await lanciaFlusso(env, "regional-timer.yml");
 }
 
 // manda l'avviso con lo STESSO flusso del pulsante di Francesco (avviso-partner.yml, invio diretto)
@@ -1107,6 +1134,7 @@ export default {
   // e, agli orari di GIRI_ORARI, «Aggiorna tornei» + «Social» di GitHub (che da solo GitHub fa partire solo poche volte al giorno)
   async scheduled(event, env, ctx) {
     ctx.waitUntil(socialGiro(env, event.scheduledTime).catch(e => console.log("social:", String((e && e.message) || e).slice(0, 160))));
+    ctx.waitUntil(regionaliGiro(env, event.scheduledTime).catch(e => console.log("regionali:", String((e && e.message) || e).slice(0, 160))));
     ctx.waitUntil(autoGiro(env).catch(e => console.log("auto:", String((e && e.message) || e).slice(0, 160))));
     ctx.waitUntil(giroConferme(env).catch(e => console.log("argomenti: giro conferme", String((e && e.message) || e).slice(0, 160))));
   },
