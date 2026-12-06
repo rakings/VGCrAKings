@@ -172,7 +172,12 @@ li.nw.rp-box{border-left-color:var(--accent)!important;box-shadow:0 0 0 2.5px #f
 #rp-sug{display:flex;flex-direction:column;gap:6px;margin-top:8px}
 .rp-s{display:flex;justify-content:space-between;align-items:center;gap:8px;text-align:left;font:inherit;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);padding:8px 10px;cursor:pointer}.rp-s span{font-size:.74rem;color:var(--mute)}
 .rp-pl{display:flex;align-items:center;gap:8px;margin-bottom:8px}.rp-fonte{text-align:center;font-weight:700;color:var(--mute);font-size:.74rem;margin:-4px 0 8px}.rp-box>.rp-nomi+.rp-fonte{margin:6px 0 0}
-.rp-selr{display:flex;align-items:center;gap:8px;margin-bottom:10px}.rp-selr .rp-sel{flex:1;min-width:0;margin:0}.rp-selr .rp-vr{margin-left:0}
+.rp-selr{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.rp-core{display:flex;flex-wrap:wrap;gap:6px;margin:-2px 0 10px}
+.rp-chip{display:inline-flex;align-items:center;gap:6px;border:1.5px solid #ffd21f;border-radius:999px;padding:3px 10px 3px 4px;background:var(--card);color:inherit;font:inherit;font-size:.86em;cursor:pointer}
+.rp-chip b{font-weight:700}.rp-chip span{opacity:.7;font-size:.9em}
+.rp-core .rp-add{flex:1 1 180px;margin:0;border-style:dashed;padding:4px 10px}
+.rp-core .rp-add select{flex:1;min-width:0}.rp-selr .rp-sel{flex:1;min-width:0;margin:0}.rp-selr .rp-vr{margin-left:0}
 .rp-t{width:100%;justify-content:flex-start;margin-bottom:6px;gap:6px}.rp-t>span:not(.rp-pos){font-size:.7rem;flex:none}.rp-t b{font-size:.9rem;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .rp-pos{font-weight:900;color:#ffd21f;width:26px;flex:none}.rp-t em{font-style:normal;font-weight:800;color:#86d8f0;font-size:.8rem;flex:none}
 .rp-t:disabled{opacity:.6;cursor:default}
@@ -706,11 +711,11 @@ LOC[0].tm={0:TEAMS[0].map(slot),1:TEAMS[1].map(slot)};LOC[0].rt={0:"A1B2C3"};LOC
    Locali e Bacheca brillano UNA volta quando c'e' una novita': smettono appena li apri o quando esci da Altopiano Blu. */
 document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden"&&st.mode==="news")amVisto()});
 /* ---------- Report (Altopiano Blu): matchup, giocatore, la mia squadra. Dati: report.json (partite vere dei tornei ufficiali). ---------- */
-var REP=null,REPP=null,REPKO=false,RP={tab:"mu",mon:0,pl:-1,q:"",vr:true},RPS="vgc-rep-squadra";
+var REP=null,REPP=null,REPKO=false,RP={tab:"mu",mon:0,core:[],pl:-1,q:"",vr:true},RPS="vgc-rep-squadra";
 function repLoad(){if(REP||REPP)return;REPKO=false;REPP=fetch("report.json?h="+Math.floor(Date.now()/36e5),{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
 var mu={},muu={};(d.mu||[]).forEach(function(x){(mu[x[0]]=mu[x[0]]||[]).push([x[1],x[2],x[3]])});(d.muu||[]).forEach(function(x){(muu[x[0]]=muu[x[0]]||[]).push([x[1],x[2],x[3]])});
 var nk={};d.mon.forEach(function(m,i){nk[repK(m[0])]=i;nk[repK(m[1])]=i});
-REP={ev:d.ev,mon:d.mon,it:d.it||[],mu:mu,muu:muu,pl:d.pl,nk:nk,reg:d.reg,top:[]};REPP=null;render();
+REP={ev:d.ev,mon:d.mon,it:d.it||[],mu:mu,muu:muu,pl:d.pl,nk:nk,reg:d.reg,top:[],sq:d.sq||[],pa:d.pa||[],pav:d.pav||[]};REPP=null;render();
 /* Top 8 della CP bar: file piccolo a parte; il giocatore si ritrova per nome e paese */
 fetch("report_top.json?h="+Math.floor(Date.now()/36e5),{cache:"no-cache"}).then(function(r){return r.ok?r.json():null}).then(function(t){if(!t||!REP)return;
 REP.top=(t.top||[]).map(function(x){var k=repK(x[1]),i=-1;for(var j=0;j<REP.pl.length;j++){if(repK(REP.pl[j][0])===k&&REP.pl[j][1]===x[2]){i=j;break}}return [x[0],x[1],x[2],x[3],i]});render()}).catch(function(){})}).catch(function(){REPP=null;REPKO=true;render()})}
@@ -736,14 +741,30 @@ function repTot(i){var m=REP.mon[i];return RP.vr?[m[2],m[3]]:[m[4]||0,m[5]||0]}
 function repNEv(){return RP.vr?REP.ev.length:REP.ev.filter(function(e){return e[2]!=="v"}).length}
 function repHaVr(){return REP.ev.some(function(e){return e[2]==="v"})}
 function repTop(rows,min){var r=rows.filter(function(x){return x[1]+x[2]>=min});if(r.length<6&&min>100)return repTop(rows,Math.round(min/2));return r}
+/* core (2-6 Pokémon insieme): partite vere in cui la squadra li aveva TUTTI; report.json ha squadre (sq) e partite vincitrice/sconfitta (pa, pav = VR) */
+var COREC={};
+function repCore(c){var k=c.slice().sort(function(a,b){return a-b}).join(",")+(RP.vr?"v":""),z=COREC[k];if(z)return z;
+var ha=REP.sq.map(function(t){return c.every(function(x){return t.indexOf(x)>-1})}),w=0,l=0,op={};
+function giro(P){for(var i=0;i+1<P.length;i+=2){var a=P[i],b=P[i+1],A=ha[a],B=ha[b];if(A){w++;REP.sq[b].forEach(function(m){if(c.indexOf(m)<0)(op[m]=op[m]||[0,0])[0]++})}
+if(B){l++;REP.sq[a].forEach(function(m){if(c.indexOf(m)<0)(op[m]=op[m]||[0,0])[1]++})}}}
+giro(REP.pa);if(RP.vr)giro(REP.pav);
+z={w:w,l:l,rows:Object.keys(op).map(function(m){return [+m,op[m][0],op[m][1]]})};COREC[k]=z;return z}
 function repMu(){var opz=REP.mon.map(function(m,i){var t=repTot(i);return [i,t[0]+t[1]]}).filter(function(x){return x[1]>=300});if(!opz.length)return '<li class="nw rp-box">Ancora pochi dati per il regolamento in corso.</li>';
-if(!opz.some(function(x){return x[0]===RP.mon}))RP.mon=opz[0][0];var tt=repTot(RP.mon),g=tt[0]+tt[1];
-var rows=repTop(repMuDi(RP.mon),400),best=rows.slice().sort(function(a,b){return repPc(b[1],b[2])-repPc(a[1],a[2])}).slice(0,5),worst=rows.slice().sort(function(a,b){return repPc(a[1],a[2])-repPc(b[1],b[2])}).slice(0,5);
-return '<li class="nw rp-box"><div class="rp-selr"><label class="rp-sel">'+repDot(RP.mon)+'<select id="rp-mon" aria-label="Scegli un Pokémon">'+opz.map(function(x){return '<option value="'+x[0]+'"'+(x[0]===RP.mon?' selected':'')+'>'+esc(repN(x[0]))+'</option>'}).join("")+'</select></label>'+(repHaVr()?repVrBtn():'')+'</div>'+repFonte()
-+'<div class="rp-kpi"><div><b>'+repNum(g)+'</b><span>partite</span></div><div><b>'+repPc(tt[0],tt[1])+'%</b><span>vittorie</span></div><div><b>'+repNEv()+'</b><span>tornei</span></div></div>'
+if(!opz.some(function(x){return x[0]===RP.mon}))RP.mon=opz[0][0];RP.core=RP.core.filter(function(x){return x!==RP.mon});
+var core=[RP.mon].concat(RP.core),isC=core.length>1&&REP.sq.length,tt,rows,minR;
+if(isC){var z=repCore(core);tt=[z.w,z.l];minR=Math.max(8,Math.round((z.w+z.l)/20));rows=z.rows.filter(function(x){return x[1]+x[2]>=minR})}
+else{tt=repTot(RP.mon);rows=repTop(repMuDi(RP.mon),400)}
+var g=tt[0]+tt[1],best=rows.slice().sort(function(a,b){return repPc(b[1],b[2])-repPc(a[1],a[2])}).slice(0,5),worst=rows.slice().sort(function(a,b){return repPc(a[1],a[2])-repPc(b[1],b[2])}).slice(0,5);
+var nomi=core.map(function(i){return repN(i)}).join(" + ");
+var agg=(REP.sq.length&&core.length<6)?'<label class="rp-sel rp-add"><span class="rp-piu">+</span><select id="rp-add" aria-label="Aggiungi un Pokémon alla core"><option value="">Aggiungi Pokémon (core)</option>'+opz.filter(function(x){return core.indexOf(x[0])<0}).map(function(x){return '<option value="'+x[0]+'">'+esc(repN(x[0]))+'</option>'}).join("")+'</select></label>':'';
+var chip=RP.core.map(function(i){return '<button type="button" class="rp-chip" data-rpx="'+i+'" aria-label="Togli '+esc(repN(i))+' dalla core">'+repDot(i)+'<b>'+esc(repN(i))+'</b><span aria-hidden="true">✕</span></button>'}).join("");
+var h='<li class="nw rp-box"><div class="rp-selr"><label class="rp-sel">'+repDot(RP.mon)+'<select id="rp-mon" aria-label="Scegli un Pokémon">'+opz.map(function(x){return '<option value="'+x[0]+'"'+(x[0]===RP.mon?' selected':'')+'>'+esc(repN(x[0]))+'</option>'}).join("")+'</select></label>'+(repHaVr()?repVrBtn():'')+'</div>'
++(chip||agg?'<div class="rp-core">'+chip+agg+'</div>':'')+repFonte();
+if(isC&&g<30)return h+'<p class="rp-nota">Con la core '+esc(nomi)+' ci sono solo '+g+' partite'+(RP.vr?'':' (senza VR)')+': troppo poche per dire qualcosa. Togli un Pokémon o prova un\'altra combinazione.</p></li>';
+return h+'<div class="rp-kpi"><div><b>'+repNum(g)+'</b><span>partite</span></div><div><b>'+repPc(tt[0],tt[1])+'%</b><span>vittorie</span></div><div><b>'+repNEv()+'</b><span>tornei</span></div></div>'
 +'<div class="rp-h">Contro chi vince di più</div>'+best.map(function(x){return repRiga(x[0],x[1],x[2])}).join("")
 +'<div class="rp-h">Contro chi soffre</div>'+worst.map(function(x){return repRiga(x[0],x[1],x[2])}).join("")
-+'<p class="rp-nota">Partite vere dei tornei ufficiali'+(RP.vr?' e dei Victory Road':'')+' del regolamento '+esc(REP.reg||"")+'. «'+esc(repN(RP.mon))+' contro X» = partite in cui una squadra aveva '+esc(repN(RP.mon))+' e l\'avversaria X. È una tendenza, non la causa del risultato.</p></li>'}
++'<p class="rp-nota">Partite vere dei tornei ufficiali'+(RP.vr?' e dei Victory Road':'')+' del regolamento '+esc(REP.reg||"")+'. '+(isC?'Core = partite in cui la squadra aveva tutti insieme '+esc(nomi)+'; contro ogni avversario conta solo con almeno '+minR+' partite.':'«'+esc(repN(RP.mon))+' contro X» = partite in cui una squadra aveva '+esc(repN(RP.mon))+' e l\'avversaria X.')+' È una tendenza, non la causa del risultato.</p></li>'}
 function repSug(q){var k=repK(q);if(k.length<2)return "";var o=[];for(var i=0;i<REP.pl.length&&o.length<8;i++){if(repK(REP.pl[i][0]).indexOf(k)>-1)o.push(i)}
 return o.length?o.map(function(i){var p=REP.pl[i];return '<button type="button" class="rp-s" data-rpp="'+i+'"><b>'+esc(p[0])+'</b><span>'+esc(p[1])+' · '+p[2].length+(p[2].length===1?' torneo':' tornei')+'</span></button>'}).join(""):'<p class="rp-nota">Nessun giocatore trovato.</p>'}
 /* lista pronta: Top 8 della CP bar (Europa), una riga a giocatore; toccando il nome si apre il report con tutte le squadre */
@@ -773,10 +794,12 @@ return h+'<li class="nw rp-box"><div class="rp-pl"><div class="rp-h" style="marg
 +'<p class="rp-nota">Somma delle partite vere dei tornei tra i Pokémon della tua squadra e quelli avversari: minacce = contro chi le squadre con i tuoi Pokémon hanno vinto di meno.</p></li>'}
 $("list").addEventListener("click",function(ev){var t=ev.target,b=t.closest("[data-rpt]");if(b){RP.tab=b.dataset.rpt;render();return}
 if(t.closest("[data-rpvr]")){RP.vr=!RP.vr;render();return}
+b=t.closest("[data-rpx]");if(b){var x=+b.dataset.rpx;RP.core=RP.core.filter(function(y){return y!==x});render();return}
 b=t.closest("[data-rpp]");if(b){RP.pl=+b.dataset.rpp;RP.q=REP.pl[RP.pl][0];render();return}
 if(t.id==="rp-go"){var r=repLeggi($("rp-team").value);if(r.t.length<2){$("rp-msg").textContent="Non ho riconosciuto abbastanza Pokémon: scrivi almeno 2 nomi.";return}
 try{localStorage.setItem(RPS,JSON.stringify(r.t))}catch(e){}render();if(r.no.length){var m=$("rp-msg");if(m)m.textContent="Non riconosciuti: "+r.no.join(", ")}}});
-$("list").addEventListener("change",function(ev){if(ev.target.id==="rp-mon"){RP.mon=+ev.target.value;render()}});
+$("list").addEventListener("change",function(ev){if(ev.target.id==="rp-mon"){RP.mon=+ev.target.value;render()}
+if(ev.target.id==="rp-add"&&ev.target.value!==""){var v=+ev.target.value;if(RP.core.indexOf(v)<0&&RP.core.length<5)RP.core.push(v);render()}});
 $("list").addEventListener("input",function(ev){if(ev.target.id==="rp-q"&&REP){var prima=repK(RP.q).length<2,ora=repK(ev.target.value).length<2,tutto=RP.pl>-1||prima!==ora;RP.q=ev.target.value;RP.pl=-1;
 if(tutto){render();var i=$("rp-q");if(i){i.focus();try{i.setSelectionRange(i.value.length,i.value.length)}catch(e){}}}else{var s=$("rp-sug");if(s)s.innerHTML=repSug(RP.q)}}});
 

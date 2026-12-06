@@ -3,6 +3,7 @@
 del regolamento in corso (abbinamenti, risultati e squadre a lista aperta che VGC Stats raccoglie gia' in vgcstats/).
 - matchup: per ogni coppia di Pokemon, partite vinte e perse da chi aveva il primo contro chi aveva il secondo
 - giocatori: tornei, piazzamenti, record, squadra, Pokemon battuti piu' spesso e da cui e' stato fermato
+- core: squadre e partite vere (vincitrice contro sconfitta), per calcolare sul sito i risultati di 2-6 Pokemon insieme
 Solo tornei finiti, niente coppe online. In piu' i Victory Road del regolamento in corso (repo VGCdatiAK, stesso formato):
 se un file dei VR non si legge, report.json resta com'e' (si riprova al giro dopo, ogni ora). Si scrive solo se il contenuto cambia. Nessuna richiesta in rete."""
 import json, os, re, sys, collections, urllib.request
@@ -90,6 +91,7 @@ def main():
     nomi, tot, mu = {}, collections.defaultdict(lambda: [0, 0]), collections.defaultdict(lambda: [0, 0])
     totu, muu = collections.defaultdict(lambda: [0, 0]), collections.defaultdict(lambda: [0, 0])   # stessi conteggi senza i VR (pulsante «+VR»)
     gioc = {}
+    giochi = []   # core (2-6 Pokemon insieme): ogni partita UNA volta, dal lato di chi ha vinto: (squadra vincitrice, squadra sconfitta, VR?)
     for ei, e in enumerate(evs):
         vr = e.get("kind") == "VR"
         P = {}
@@ -131,6 +133,8 @@ def main():
                         (g["bu"] if r == "W" else g["fu"])[y] += 1
                 if not A or not Bt:
                     continue
+                if r == "W":
+                    giochi.append((A, Bt, vr))
                 for a in A:
                     tot[a][0 if r == "W" else 1] += 1
                     if not vr:
@@ -147,8 +151,20 @@ def main():
     pos = {s: i for i, s in enumerate(ordine)}
     strum = sorted({x for g in gioc.values() for t in g["t"] for x in t[5] if x})
     spos = {x: i for i, x in enumerate(strum)}
+    # core: squadre uniche (indici dei Pokemon in ordine) e partite come coppie [vincitrice, sconfitta] in una lista piatta;
+    # «pa» = tornei ufficiali, «pav» = Victory Road. Il sito ci calcola qualsiasi core da 2 a 6 Pokemon, con le partite vere.
+    sqi, sq, pa, pav = {}, [], [], []
+    def isq(t):
+        k = tuple(sorted({pos[x] for x in t if x in pos}))
+        if k not in sqi:
+            sqi[k] = len(sq)
+            sq.append(list(k))
+        return sqi[k]
+    for A, Bt, vr in giochi:
+        (pav if vr else pa).extend((isq(A), isq(Bt)))
     out = {
         "v": 1, "reg": reg,
+        "sq": sq, "pa": pa, "pav": pav,
         "ev": [[e["id"], citta(e), ("v" if e.get("kind") == "VR" else KIND.get(e.get("kind"), "s")), e.get("start"), int(e.get("players") or 0)] for e in evs],
         "mon": [[s, nomi[s]] + list(tot.get(s, [0, 0])) + list(totu.get(s, [0, 0])) for s in ordine],
         "it": strum,
@@ -167,7 +183,7 @@ def main():
         prima = len(out["pl"])
         out["pl"] = [g for g in out["pl"] if len(g[2]) >= 2 or chiave(g[0]) in SEMPRE]
         print("report.json oltre %d KB compressi (%d KB): tenuti %d giocatori su %d (almeno 2 tornei)." % (MAX_GZ // 1024, peso // 1024, len(out["pl"]), prima))
-    scrivi(OUT, out, "report.json scritto: %d tornei, %d Pokemon, %d coppie, %d giocatori" % (len(evs), len(ordine), len(out["mu"]), len(out["pl"])))
+    scrivi(OUT, out, "report.json scritto: %d tornei, %d Pokemon, %d coppie, %d giocatori, %d partite per le core" % (len(evs), len(ordine), len(out["mu"]), len(out["pl"]), (len(pa) + len(pav)) // 2))
 
     # Top 8 della CP bar (Europa): nome (Pokedata lo accorcia, es. «Francesco Pio P»), paese e CP, col nome completo del report se c'e'
     try:
