@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:33:01+00:00",
+ "updated": "2026-12-06T15:32:47+00:00",
  "events": [
   {
    "name": "🇧🇷 Hit Break #11 | Pokémon Champions",
@@ -185,7 +185,7 @@
    "bo": "Bo3",
    "date": "2026-12-06",
    "time": "17:00",
-   "players": 20,
+   "players": 50,
    "url": "https://play.limitlesstcg.com/tournament/6b0cca30ada8eea1c94d5c1d/details",
    "reg_letto": true
   },
@@ -217,7 +217,7 @@
    "bo": "Bo3",
    "date": "2026-12-06",
    "time": "22:00",
-   "players": 3,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b0fa9bfe0b5cca158bc2065/details",
    "reg_letto": true
   },
@@ -249,7 +249,7 @@
    "bo": "Bo3",
    "date": "2026-12-06",
    "time": "23:00",
-   "players": 9,
+   "players": 12,
    "url": "https://play.limitlesstcg.com/tournament/6b0c5e27e0b5cca158bc03d4/details",
    "reg_letto": true
   },
@@ -265,7 +265,7 @@
    "bo": "Bo3",
    "date": "2026-12-07",
    "time": "00:00",
-   "players": 6,
+   "players": 8,
    "url": "https://play.limitlesstcg.com/tournament/6b11b142e0b5cca158bc2e93/details",
    "reg_letto": true
   },
@@ -297,7 +297,7 @@
    "bo": "Bo3",
    "date": "2026-12-07",
    "time": "02:00",
-   "players": 12,
+   "players": 15,
    "url": "https://play.limitlesstcg.com/tournament/6b119779ada8eea1c94d8287/details",
    "reg_letto": true
   },
@@ -329,7 +329,7 @@
    "bo": "Bo3",
    "date": "2026-12-07",
    "time": "20:00",
-   "players": 8,
+   "players": 9,
    "url": "https://play.limitlesstcg.com/tournament/6b0e28fee0b5cca158bc15e7/details",
    "reg_letto": true
   },
@@ -361,7 +361,7 @@
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "10:00",
-   "players": 14,
+   "players": 16,
    "url": "https://play.limitlesstcg.com/tournament/6af7a126ee43ef7891473d15/details",
    "reg_letto": true
   },
@@ -377,7 +377,7 @@
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "13:00",
-   "players": 5,
+   "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6b1210a3e0b5cca158bc3312/details",
    "reg_letto": true
   },
@@ -505,7 +505,7 @@
    "bo": "Bo3",
    "date": "2026-12-10",
    "time": "17:00",
-   "players": 4,
+   "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6b12bf94e0b5cca158bc3873/details",
    "reg_letto": true
   },
@@ -569,8 +569,24 @@
    "bo": "Bo3",
    "date": "2026-12-11",
    "time": "13:00",
-   "players": 3,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b14cfb775e96b8a5f6205b9/details",
+   "reg_letto": true
+  },
+  {
+   "name": "VGC Indigo League #10 (Prize: Shiny Dondozo)",
+   "org": "Champions International",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": "Bo3",
+   "date": "2026-12-11",
+   "time": "14:00",
+   "players": 1,
+   "url": "https://play.limitlesstcg.com/tournament/6b15642b75e96b8a5f62092a/details",
    "reg_letto": true
   },
   {
@@ -618,7 +634,7 @@
    "bo": null,
    "date": "2026-12-12",
    "time": "10:00",
-   "players": 95,
+   "players": 100,
    "url": "https://play.limitlesstcg.com/tournament/6af9f938b2fccaf0272d3610/details",
    "reg_letto": true
   },
@@ -714,7 +730,7 @@
    "bo": "Bo3",
    "date": "2026-12-13",
    "time": "06:00",
-   "players": 10,
+   "players": 14,
    "url": "https://play.limitlesstcg.com/tournament/6b0698daada8eea1c94d233d/details",
    "reg_letto": true
   },
@@ -922,7 +938,7 @@
    "bo": "Bo3",
    "date": "2026-12-18",
    "time": "18:45",
-   "players": 5,
+   "players": 6,
    "url": "https://play.limitlesstcg.com/tournament/6ac969448a8383117e3e816c/details",
    "reg_letto": true,
    "bo_letto": true
@@ -992,22 +1008,6 @@
    "reg_letto": true
   },
   {
-   "name": "RookideeVGC Qualifier| Prize Shiny TBD",
-   "org": "RookideeVGC",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": null,
-   "date": "2026-12-19",
-   "time": "18:00",
-   "players": 0,
-   "url": "https://play.limitlesstcg.com/tournament/6b05129cada8eea1c94d1966/details",
-   "reg_letto": true
-  },
-  {
    "name": "Risen Open League #4 Reg M-D",
    "org": "Risen Esports VGC",
    "mode": "online",
@@ -1021,6 +1021,22 @@
    "time": "18:00",
    "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b01d2d5ada8eea1c94cfb1b/details",
+   "reg_letto": true
+  },
+  {
+   "name": "RookideeVGC Qualifier| Prize Shiny TBD",
+   "org": "RookideeVGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": null,
+   "date": "2026-12-19",
+   "time": "18:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b05129cada8eea1c94d1966/details",
    "reg_letto": true
   },
   {
@@ -1051,7 +1067,7 @@
    "bo": "Bo3",
    "date": "2026-12-20",
    "time": "01:00",
-   "players": 5,
+   "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6b14d31775e96b8a5f6205fe/details",
    "reg_letto": true
   },
@@ -1099,7 +1115,7 @@
    "bo": "Bo1",
    "date": "2026-12-20",
    "time": "17:00",
-   "players": 2,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b0d4aeee0b5cca158bc09dd/details",
    "reg_letto": true
   },
@@ -1168,22 +1184,6 @@
    "reg_letto": true
   },
   {
-   "name": "Make-A-Wish Team Tour",
-   "org": "WonderWorld",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-B",
-   "bo": null,
-   "date": "2026-12-26",
-   "time": "18:00",
-   "players": 155,
-   "url": "https://play.limitlesstcg.com/tournament/6a7d22852b308b6067b52844/details",
-   "reg_letto": true
-  },
-  {
    "name": "RookideeVGC Qualifier| Prize Shiny TBD",
    "org": "RookideeVGC",
    "mode": "online",
@@ -1197,6 +1197,22 @@
    "time": "18:00",
    "players": 1,
    "url": "https://play.limitlesstcg.com/tournament/6b051320ada8eea1c94d1967/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Make-A-Wish Team Tour",
+   "org": "WonderWorld",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-B",
+   "bo": null,
+   "date": "2026-12-26",
+   "time": "18:00",
+   "players": 155,
+   "url": "https://play.limitlesstcg.com/tournament/6a7d22852b308b6067b52844/details",
    "reg_letto": true
   },
   {
