@@ -13,7 +13,9 @@
 //     Il Worker controlla codice, testi, link e limiti, poi avvia il flusso GitHub «Avviso partner» (segreto GH_AVVISI).
 //     Ogni avviso scritto esce anche in BACHECA (annunci.json, etichetta «Francesco Pardini», con articolo e immagine facoltativi):
 //     l'immagine passa dal KV (partner:img:<id>, scade in 2 giorni) e il flusso la copia nel sito (GET /partner/img/<id>, codice admin).
-//     POST /admin/rimuovi-annuncio {id} (solo ADMIN_TOKEN, dalla pagina admin privata): avvia «Rimuovi annuncio partner».
+//     POST /admin/rimuovi-annuncio {id, azione: cancella|fissa|sblocca} (solo ADMIN_TOKEN, dalla pagina admin privata): avvia
+//     «Rimuovi annuncio partner» su QUALSIASI annuncio. POST /partner/fissa {id, fissa: true|false} (codice di Francesco, 2026-12-06a):
+//     fissa o toglie dall'alto solo i SUOI annunci (il flusso controlla di chi e'). Al massimo 3 fissati a testa.
 //   CONFERMA ARGOMENTI (2026-11-17b): quando Google conferma che un telefono e' iscritto a TUTTI i suoi argomenti, il Worker lo segna nel
 //     database D1 «LIKE» (tabella argok: chiave del telefono + firma delle sue scelte). Niente scritture KV in piu'.
 //     GET /list?...&conf=1 aggiunge "a":1 ai telefoni confermati: in modo «new» il flusso manda l'argomento a tutti e l'invio diretto
@@ -137,7 +139,7 @@ function contaChiavi(g) {
 
 
 // ======================= ARGOMENTI FIREBASE =======================
-const VERSIONE = "2026-11-29o";
+const VERSIONE = "2026-12-06a";
 const MAX_CHIAMATE = 40;     // chiamate a Google per messaggio della coda (il limite del piano gratuito e' 50 per esecuzione, con GET e firma ne servono altre 2)
 const PARALLELE = 6;
 const MAX_CONTINUAZIONI = 10;
@@ -396,6 +398,20 @@ async function partnerRoute(req, env, url, out) {
   }
   const P = PARTNER[p], ora = Math.floor(Date.now() / 1000), attivo = (env.PARDINI_ATTIVO || "on") !== "off";
   const st = await statoPartner(env, p);
+  if (req.method === "POST" && url.pathname === "/partner/fissa") {   // Francesco fissa o toglie dall'alto un SUO annuncio
+    if (!env.GH_AVVISI) return out({ error: "Non configurato (manca GH_AVVISI): contatta Andrea." }, 503);
+    let b; try { b = JSON.parse(await req.text()); } catch (e) { return out({ error: "json non valido" }, 400); }
+    const id = String((b && b.id) || "");
+    if (!/^\d{9,11}$/.test(id)) return out({ error: "id non valido" }, 400);
+    const r = await fetch("https://api.github.com/repos/rakings/VGCrAKings/actions/workflows/rimuovi-annuncio-partner.yml/dispatches", {
+      method: "POST",
+      headers: { "Authorization": "Bearer " + env.GH_AVVISI, "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28",
+                 "User-Agent": "vgc-subs-partner", "Content-Type": "application/json" },
+      body: JSON.stringify({ ref: "main", inputs: { id, azione: b.fissa ? "fissa" : "sblocca", chi: p } }),
+    });
+    if (r.status !== 204) return out({ error: "Non riuscito (GitHub " + r.status + "). Riprova tra poco." }, 502);
+    return out({ ok: true });
+  }
   if (req.method === "GET" && url.pathname === "/partner/stato")
     return out({ ok: true, nome: P.nome, attivo, live: P.live, quote: quote(st, ora), log: st.log.slice(-20).reverse() });
   if (req.method !== "POST" || url.pathname !== "/partner/invia") return out({ error: "richiesta non valida" }, 400);
@@ -894,7 +910,7 @@ export default {
       if (origine && !libero && !originePermessa(env, origine)) return out({ error: "origine non permessa" }, 403);
     }
 
-    if (url.pathname === "/partner/stato" || url.pathname === "/partner/invia" || url.pathname === "/partner/statistiche") return partnerRoute(req, env, url, out);
+    if (url.pathname === "/partner/stato" || url.pathname === "/partner/invia" || url.pathname === "/partner/statistiche" || url.pathname === "/partner/fissa") return partnerRoute(req, env, url, out);
     if (url.pathname === "/like" || url.pathname === "/like/conteggi") {
       try { return await likeRoute(req, env, url, out, admin); } catch (e) { console.log("like:", String(e && e.message || e).slice(0, 120)); return out({ error: "like non disponibili" }, 503); }
     }
@@ -948,19 +964,20 @@ export default {
       if (r.status !== 204) return out({ error: "GitHub ha risposto " + r.status }, 502);
       return out({ ok: true });
     }
-    if (req.method === "POST" && url.pathname === "/admin/rimuovi-annuncio") {   // SOLO Andrea (ADMIN_TOKEN): toglie un annuncio di un partner dalla bacheca
+    if (req.method === "POST" && url.pathname === "/admin/rimuovi-annuncio") {   // SOLO Andrea (ADMIN_TOKEN): cancella, fissa o toglie dall'alto un annuncio
       if (!admin()) return out({ error: "non autorizzato" }, 401);
       let b; try { b = JSON.parse(await req.text()); } catch (e) { return out({ error: "json non valido" }, 400); }
-      const id = String((b && b.id) || "");
-      if (!/^\d{9,11}$/.test(id)) return out({ error: "id non valido" }, 400);
+      const id = String((b && b.id) || ""), azione = ["fissa", "sblocca"].includes(b && b.azione) ? b.azione : "cancella";
+      if (!/^\d{1,11}$/.test(id)) return out({ error: "id non valido" }, 400);
       if (!env.GH_AVVISI) return out({ error: "manca il segreto GH_AVVISI" }, 503);
       const r = await fetch("https://api.github.com/repos/rakings/VGCrAKings/actions/workflows/rimuovi-annuncio-partner.yml/dispatches", {
         method: "POST",
         headers: { "Authorization": "Bearer " + env.GH_AVVISI, "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28",
                    "User-Agent": "vgc-subs-admin", "Content-Type": "application/json" },
-        body: JSON.stringify({ ref: "main", inputs: { id } }),
+        body: JSON.stringify({ ref: "main", inputs: { id, azione, chi: "admin" } }),
       });
       if (r.status !== 204) return out({ error: "GitHub ha risposto " + r.status }, 502);
+      if (azione !== "cancella") return out({ ok: true });
       await env.SUBS.delete("partner:ann:" + id);   // anche la copia veloce: il tocco su una vecchia notifica non lo mostra piu'
       await env.SUBS.delete("partner:img:" + id);
       return out({ ok: true });
