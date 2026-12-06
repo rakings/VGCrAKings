@@ -1,15 +1,8 @@
 name: Regionali - controllo iscrizioni RK9
 on:
-  schedule:
-    # 6 letture al giorno (RK9 + Victory Road). Ora italiana invernale (d'estate +1 ora):
-    #   08:14, 11:52, 16:21, 20:43  -> giornata europea
-    #   23:37, 02:31                -> pomeriggio/sera americani: annunci USA prima delle aperture notturne (19:00 ora USA = 03:00-04:00 da noi)
-    - cron: "14 7 * * *"
-    - cron: "52 10 * * *"
-    - cron: "21 15 * * *"
-    - cron: "43 19 * * *"
-    - cron: "37 22 * * *"
-    - cron: "31 1 * * *"
+  # Niente orari di GitHub (a volte salta i giri): lo fa partire il Worker di Cloudflare 6 volte al giorno
+  # (REGIONALI_ORARI in cloudflare/worker.js, ora italiana: 02:30, 08:15, 11:50, 16:20, 20:45, 23:35).
+  # Vale per Regionali e Internazionali (RK9 + Victory Road). Si puo' avviare anche a mano.
   workflow_dispatch:
 permissions:
   contents: write
