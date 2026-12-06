@@ -172,12 +172,14 @@ li.nw.rp-box{border-left-color:var(--accent)!important;box-shadow:0 0 0 2.5px #f
 #rp-sug{display:flex;flex-direction:column;gap:6px;margin-top:8px}
 .rp-s{display:flex;justify-content:space-between;align-items:center;gap:8px;text-align:left;font:inherit;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);padding:8px 10px;cursor:pointer}.rp-s span{font-size:.74rem;color:var(--mute)}
 .rp-pl{display:flex;align-items:center;gap:8px;margin-bottom:8px}.rp-fonte{text-align:center;font-weight:700;color:var(--mute);font-size:.74rem;margin:-4px 0 8px}.rp-box>.rp-nomi+.rp-fonte{margin:6px 0 0}
-.rp-selr{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.rp-selr{display:flex;align-items:center;gap:6px;margin-bottom:10px}
 .rp-core{display:flex;flex-wrap:wrap;gap:6px;margin:-2px 0 10px}
 .rp-chip{display:inline-flex;align-items:center;gap:5px;border:1.5px solid #ffd21f;border-radius:999px;padding:2px 8px 2px 3px;background:var(--card);color:inherit;font:inherit;font-size:.86em;cursor:pointer}
 .rp-chip b{font-weight:700}.rp-chip span{opacity:.7;font-size:.9em}
-.rp-selr .rp-add{flex:0 0 auto;border-style:dashed;padding:6px 8px;gap:0}
-.rp-selr .rp-add select{width:auto;max-width:84px;font-size:.84em;font-weight:700}.rp-selr .rp-sel{flex:1;min-width:0;margin:0}.rp-selr .rp-vr{margin-left:0}
+.rp-selr .rp-sel:first-child{gap:5px;padding:6px 6px 6px 8px;min-width:0}
+.rp-selr .rp-sel:first-child select{min-width:0;width:100%;font-size:.95rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding-right:2px}
+.rp-selr .rp-sel.rp-add{flex:0 0 auto;border-style:dashed;padding:6px 6px;gap:0}
+.rp-selr .rp-sel.rp-add select{flex:0 0 auto;width:auto;max-width:70px;font-size:.8em;font-weight:700;padding:0 2px}.rp-selr .rp-sel{flex:1;min-width:0;margin:0}.rp-selr .rp-vr{margin-left:0}
 .rp-t{width:100%;justify-content:flex-start;margin-bottom:6px;gap:6px}.rp-t>span:not(.rp-pos){font-size:.7rem;flex:none}.rp-t b{font-size:.9rem;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .rp-pos{font-weight:900;color:#ffd21f;width:26px;flex:none}.rp-t em{font-style:normal;font-weight:800;color:#86d8f0;font-size:.8rem;flex:none}
 .rp-t:disabled{opacity:.6;cursor:default}
