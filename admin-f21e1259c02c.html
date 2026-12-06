@@ -147,9 +147,9 @@ details.old{margin-top:6px}details.old summary{cursor:pointer;color:var(--mu);fo
       <div id="an-imbox" hidden style="margin-top:8px"><img id="an-imprev" alt="" style="max-width:100%;max-height:260px;border-radius:10px;display:block"><button class="sec" id="an-imdel" type="button" style="margin-top:6px">Togli la foto</button></div>
       <div style="margin-top:12px"><button id="an-go" type="button" style="width:100%" disabled>Pubblica e avvisa tutti</button></div>
       <p class="msg" id="an-msg" role="status"></p>
-      <div class="hint">Esce in bacheca con l'etichetta «rAKings VGC» e la notifica arriva a TUTTI gli iscritti in circa 1 minuto. Lo ritrovi qui sotto, in «Annunci in bacheca», dove puoi cancellarlo.</div>
+      <div class="hint">Esce in bacheca con l'etichetta «rAKings VGC» e la notifica arriva a TUTTI gli iscritti in circa 1 minuto. Lo ritrovi qui sotto, in «Annunci in bacheca», dove puoi fissarlo in alto o cancellarlo.</div>
     </div>
-    <div class="card"><h2>Annunci in bacheca (tuoi e di Francesco)</h2><div id="pa"><div class="hint">Carico…</div></div></div>
+    <div class="card"><h2>Annunci in bacheca (tutti)</h2><div id="pa"><div class="hint">Carico…</div></div></div>
   </div>
 
   <div id="p-sc" data-panel="sc" hidden>
@@ -322,37 +322,51 @@ document.addEventListener("click",function(ev){
     function(){Array.prototype.forEach.call(box.querySelectorAll("button"),function(x){x.disabled=false});alert("Nessuna connessione con il Worker.")})
 });
 
-/* ---- annunci di Francesco: elenco + tasto Cancella (il Worker avvia il flusso che li toglie dalla bacheca) ---- */
-/* gli annunci gia' cancellati restano ricordati sul dispositivo (2 ore), cosi' aggiornando la pagina non tornano il tasto «Cancella»
-   mentre GitHub sta ancora pubblicando la bacheca nuova */
-var TOLTI=(function(){try{var t=JSON.parse(localStorage.getItem("adm-tolti")||"{}"),n=Date.now(),o={};for(var k in t)if(n-t[k]<7200000)o[k]=t[k];return o}catch(e){return {}}})();
+/* ---- annunci in bacheca (tuoi, vecchi e di Francesco): Fissa in alto / Togli dall'alto / Cancella (2026-12-06) ----
+   il Worker avvia il flusso che modifica la bacheca; al massimo 3 fissati a testa (tu e Francesco).
+   le azioni appena fatte restano ricordate sul dispositivo (2 ore), finche' GitHub non pubblica la bacheca nuova */
+var TOLTI=(function(){try{var t=JSON.parse(localStorage.getItem("adm-tolti")||"{}"),n=Date.now(),o={};for(var k in t){var v=t[k];if(typeof v==="number")v={az:"cancella",t:v};if(v&&n-v.t<7200000)o[k]=v}return o}catch(e){return {}}})();
 function salvaTolti(){try{localStorage.setItem("adm-tolti",JSON.stringify(TOLTI))}catch(e){}}
+var FISSI_MAX=3,ANN_L=[];
+function annChi(a){return a.partner==="pardini"?"francesco":"andrea"}
 function annunciPartner(token){
   var el=$("pa");el.innerHTML='<div class="hint">Carico…</div>';
   return fetch(SITE+"annunci.json?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error("bacheca "+r.status);return r.json()}).then(function(d){
-    var tutti=((d&&d.annunci)||[]).filter(function(a){return a&&a.partner}),ci={};
-    tutti.forEach(function(a){ci[a.id]=1});
-    for(var k in TOLTI)if(!ci[k])delete TOLTI[k];   // gia' sparito dalla bacheca: non serve piu' ricordarlo
+    var tutti=((d&&d.annunci)||[]).filter(function(a){return a&&a.t}),ci={};
+    tutti.forEach(function(a){ci[a.id]=a});
+    for(var k in TOLTI){var a0=ci[k],z=TOLTI[k].az;   // azione gia' visibile nella bacheca pubblicata: non serve piu' ricordarla
+      if(!a0||(z==="fissa"&&a0.pin)||(z==="sblocca"&&!a0.pin))if(!(z==="cancella"&&a0))delete TOLTI[k]}
     salvaTolti();
-    var l=tutti.sort(function(x,y){return String(y.pub||"").localeCompare(String(x.pub||""))});
-    if(!l.length){el.innerHTML='<div class="hint">Nessun annuncio tuo o di Francesco in bacheca.</div>';return}
-    el.innerHTML=l.map(function(a){var dt=new Date(a.pub||0),tit='<b title="'+esc(a.t||"")+'">'+esc(a.t||"(senza titolo)")+'</b>';
-      if(TOLTI[a.id])return '<div class="pa"><span>'+tit+'<small style="color:var(--ok)">Cancellato ✓ in attesa che il sito si aggiorni</small></span><span></span></div>';
-      return '<div class="pa"><span>'+tit+'<small>'+(isNaN(dt)?"":dt.toLocaleString("it-IT",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}))+(a.partner==="rakings"?" · tuo":" · Francesco")+(a.img?" · con immagine":"")+'</small></span><button class="sec" type="button" data-rm="'+esc(a.id)+'">Cancella</button></div>'}).join("")+
-      '<div class="hint">Dopo «Cancella» l\'annuncio sparisce dalla bacheca entro qualche minuto (il tempo che GitHub aggiorni il sito).</div>'
+    ANN_L=tutti.sort(function(x,y){return (y.pin?1:0)-(x.pin?1:0)||String(y.pub||"").localeCompare(String(x.pub||""))});
+    if(!ANN_L.length){el.innerHTML='<div class="hint">Nessun annuncio in bacheca.</div>';return}
+    var nf={andrea:0,francesco:0};ANN_L.forEach(function(a){if(a.pin)nf[annChi(a)]++});
+    el.innerHTML='<div class="hint">Fissati in alto: tuoi '+nf.andrea+'/'+FISSI_MAX+' · di Francesco '+nf.francesco+'/'+FISSI_MAX+'</div>'+ANN_L.map(function(a){
+      var dt=new Date(a.pub||0),tit='<b title="'+esc(a.t||"")+'">'+(a.pin?"📌 ":"")+esc(a.t||"(senza titolo)")+'</b>',id=esc(a.id),T=TOLTI[a.id];
+      var info=(isNaN(dt)?"":dt.toLocaleString("it-IT",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}))+(annChi(a)==="andrea"?" · tuo":" · Francesco")+(a.img?" · con immagine":"");
+      if(T)return '<div class="pa"><span>'+tit+'<small style="color:var(--ok)">'+(T.az==="cancella"?"Cancellato ✓":T.az==="fissa"?"Fissato in alto ✓":"Tolto dall'alto ✓")+' in attesa che il sito si aggiorni</small></span><span></span></div>';
+      return '<div class="pa"><span>'+tit+'<small>'+info+'</small></span><span style="display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end">'+
+        (a.pin?'<button class="sec" type="button" data-an="sblocca" data-id="'+id+'">Togli dall\'alto</button>':'<button class="sec" type="button" data-an="fissa" data-id="'+id+'">Fissa in alto</button>')+
+        '<button class="sec" type="button" data-an="cancella" data-id="'+id+'">Cancella</button></span></div>'}).join("")+
+      '<div class="hint">Le modifiche si vedono nella bacheca entro qualche minuto (il tempo che GitHub aggiorni il sito). Al massimo '+FISSI_MAX+' fissati a testa: se ne fissi un altro, il tuo fissato più vecchio torna normale. Francesco fissa i suoi dalla sua pagina.</div>'
   }).catch(function(e){el.innerHTML='<div class="hint">Bacheca non letta ('+esc(e.message||"errore")+').</div>'})
 }
 document.addEventListener("click",function(ev){
-  var b=ev.target&&ev.target.closest?ev.target.closest("[data-rm]"):null;if(!b)return;
-  var id=b.getAttribute("data-rm"),tit=(b.parentNode.querySelector("b")||{}).textContent||id,token=getTok();
+  var b=ev.target&&ev.target.closest?ev.target.closest("[data-an]"):null;if(!b)return;
+  var az=b.getAttribute("data-an"),id=b.getAttribute("data-id"),row=b.closest(".pa"),tit=((row&&row.querySelector("b"))||{}).textContent||id,token=getTok();
+  tit=tit.replace(/^📌 /,"");
   if(!token){msg("Rientra con il codice di accesso.",true);return}
-  if(!confirm("Tolgo dalla bacheca l'annuncio:\n\n«"+tit+"»?\n\nNon si puo' annullare."))return;
-  b.disabled=true;b.textContent="…";
-  fetch(W+"/admin/rimuovi-annuncio",{method:"POST",headers:{"Authorization":"Bearer "+token,"Content-Type":"application/json"},body:JSON.stringify({id:id})})
+  var a=null;ANN_L.forEach(function(x){if(String(x.id)===id)a=x});
+  var dom=az==="cancella"?"Tolgo dalla bacheca l'annuncio:\n\n«"+tit+"»?\n\nNon si puo' annullare.":az==="sblocca"?"Tolgo dall'alto «"+tit+"»?":"Fisso in alto «"+tit+"»?";
+  if(az==="fissa"&&a){var n=0;ANN_L.forEach(function(x){if(x.pin&&annChi(x)===annChi(a))n++});
+    if(n>=FISSI_MAX)dom+="\n\nCi sono gia' "+FISSI_MAX+" annunci "+(annChi(a)==="andrea"?"tuoi":"di Francesco")+" fissati: il piu' vecchio torna normale."}
+  if(!confirm(dom))return;
+  var btns=row?row.querySelectorAll("button"):[b];for(var i=0;i<btns.length;i++)btns[i].disabled=true;b.textContent="…";
+  var torna=function(){for(var i=0;i<btns.length;i++)btns[i].disabled=false;b.textContent=az==="cancella"?"Cancella":az==="fissa"?"Fissa in alto":"Togli dall'alto"};
+  fetch(W+"/admin/rimuovi-annuncio",{method:"POST",headers:{"Authorization":"Bearer "+token,"Content-Type":"application/json"},body:JSON.stringify({id:id,azione:az})})
     .then(function(r){return r.json().catch(function(){return {}}).then(function(j){
-      if(r.ok&&j.ok){TOLTI[id]=Date.now();salvaTolti();var row=b.parentNode;row.innerHTML='<span><b>'+esc(tit)+'</b><small style="color:var(--ok)">Cancellato ✓ sparisce dalla bacheca entro qualche minuto</small></span><span></span>'}
-      else{b.disabled=false;b.textContent="Cancella";alert("Non cancellato: "+(j.error||("errore "+r.status)))}})},
-    function(){b.disabled=false;b.textContent="Cancella";alert("Nessuna connessione con il Worker: non cancellato.")})
+      if(r.ok&&j.ok){TOLTI[id]={az:az,t:Date.now()};salvaTolti();row.innerHTML='<span><b>'+esc(tit)+'</b><small style="color:var(--ok)">'+(az==="cancella"?"Cancellato ✓ sparisce dalla bacheca":az==="fissa"?"Fissato in alto ✓ si vede nella bacheca":"Tolto dall'alto ✓ si vede nella bacheca")+' entro qualche minuto</small></span><span></span>'}
+      else{torna();alert("Non fatto: "+(j.error||("errore "+r.status)))}})},
+    function(){torna();alert("Nessuna connessione con il Worker: non fatto.")})
 });
 
 /* ---- annuncio di Andrea: stesso percorso di quelli di Francesco (Worker /admin/annuncio), notifica a TUTTI ---- */

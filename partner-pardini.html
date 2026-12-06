@@ -130,13 +130,20 @@ button:disabled{opacity:.5;cursor:default}
   </section>
 
   <section class="card">
+    <h2>I tuoi annunci in bacheca</h2>
+    <p class="sub" style="margin:0 0 6px">Puoi fissarne fino a 3 in alto nella bacheca. Se ne fissi un quarto, il più vecchio fissato torna normale.</p>
+    <div class="log" id="fx"><small>Carico…</small></div>
+    <p class="msg" id="fxmsg" role="status"></p>
+  </section>
+
+  <section class="card">
     <h2>Ultimi avvisi mandati</h2>
     <div class="log" id="log"><small>Nessuno ancora.</small></div>
   </section>
 
   </div>
   <div class="foot"><span id="when"></span><span><button class="sec" id="again" type="button">Aggiorna</button> <button class="sec" id="out" type="button">Esci</button></span></div>
-  <p class="sub" style="margin-top:12px">Gli avvisi scritti escono anche in bacheca (restano gli ultimi 20); «Sono in live» manda solo la notifica. Regole: un avviso scritto ogni 10 minuti, al massimo 8 al giorno e 35 a settimana. «Sono in live»: uno ogni 30 minuti, al massimo 4 al giorno. Link ammessi: solo Twitch, YouTube e il sito rAKings.</p>
+  <p class="sub" style="margin-top:12px">Gli avvisi scritti escono anche in bacheca (restano gli ultimi 20, più quelli fissati in alto); «Sono in live» manda solo la notifica. Regole: un avviso scritto ogni 10 minuti, al massimo 8 al giorno e 35 a settimana. «Sono in live»: uno ogni 30 minuti, al massimo 4 al giorno. Link ammessi: solo Twitch, YouTube e il sito rAKings.</p>
 </div>
 </main>
 <script>
@@ -188,7 +195,7 @@ function load(t,remember){
     quote(j.quote);$("log").innerHTML=logHtml(j.log);
     if(!j.attivo){msg("smsg","Gli avvisi sono sospesi in questo momento.","err");$("send").disabled=true;$("live").disabled=true}
     var d=new Date();$("when").textContent="Aggiornato alle "+d.toLocaleTimeString("it-IT",{hour:"2-digit",minute:"2-digit"});
-    $("login").hidden=true;$("app").hidden=false;schede()
+    $("login").hidden=true;$("app").hidden=false;schede();fissi()
   },function(){$("go").disabled=false;msg("lmsg","Nessuna connessione con il servizio. Riprova.","err")})
 }
 function invia(body,box,btn){
@@ -200,6 +207,38 @@ function invia(body,box,btn){
     return load(TOK,!!(st()&&st().getItem(KEY))).then(function(){if(j.ok)msg(box,"Mandato ✓ Arriva agli iscritti in circa 1 minuto.","ok");else msg(box,j.error||("Errore "+j._s),"err")})
   },function(){msg(box,"Nessuna connessione: l'avviso NON e' partito. Riprova.","err");btn.disabled=false})
 }
+/* ---------- annunci fissati in alto (al massimo 3; solo i tuoi) ---------- */
+var FX_MAX=3,FX_KEY="vgc-partner-fissi",FX_L=[];
+function fxAtt(){try{var t=JSON.parse(localStorage.getItem(FX_KEY)||"{}"),n=Date.now(),o={};for(var k in t)if(t[k]&&n-t[k].t<7200000)o[k]=t[k];return o}catch(e){return {}}}
+function fxSalva(o){try{localStorage.setItem(FX_KEY,JSON.stringify(o))}catch(e){}}
+function fissi(){
+  var el=$("fx");
+  return fetch("https://rakings.github.io/VGCrAKings/annunci.json?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error("bacheca "+r.status);return r.json()}).then(function(d){
+    FX_L=((d&&d.annunci)||[]).filter(function(a){return a&&a.t&&a.partner==="pardini"}).sort(function(x,y){return (y.pin?1:0)-(x.pin?1:0)||String(y.pub||"").localeCompare(String(x.pub||""))});
+    var att=fxAtt(),ci={};FX_L.forEach(function(a){ci[a.id]=a});
+    for(var k in att){var a0=ci[k];if(!a0||(att[k].az==="fissa")===!!a0.pin)delete att[k]}
+    fxSalva(att);
+    if(!FX_L.length){el.innerHTML="<small>Nessun tuo annuncio in bacheca.</small>";return}
+    var n=FX_L.filter(function(a){return a.pin}).length;
+    el.innerHTML='<small>Fissati in alto: '+n+'/'+FX_MAX+'</small>'+FX_L.map(function(a){
+      var dt=new Date(a.pub||0),q=isNaN(dt)?"":dt.toLocaleString("it-IT",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"});
+      var w=att[a.id];
+      return '<div><small>'+q+(a.pin?" · 📌 fissato in alto":"")+'</small><br><b>'+esc(a.t)+'</b><br>'+(w?'<small style="color:var(--ok)">'+(w.az==="fissa"?"Fissato":"Tolto dall'alto")+' ✓ si vede in bacheca entro qualche minuto</small>':
+        '<button class="sec" type="button" data-fx="'+(a.pin?"0":"1")+'" data-id="'+esc(a.id)+'" style="margin-top:6px">'+(a.pin?"Togli dall'alto":"Fissa in alto")+'</button>')+'</div>'}).join("")
+  }).catch(function(e){el.innerHTML="<small>Bacheca non letta ("+esc(e.message||"errore")+").</small>"})
+}
+document.addEventListener("click",function(ev){
+  var b=ev.target&&ev.target.closest?ev.target.closest("[data-fx]"):null;if(!b)return;
+  var on=b.getAttribute("data-fx")==="1",id=b.getAttribute("data-id"),a=null;FX_L.forEach(function(x){if(String(x.id)===id)a=x});
+  var n=FX_L.filter(function(x){return x.pin}).length,dom=(on?"Fisso in alto «":"Tolgo dall'alto «")+(a?a.t:id)+"»?";
+  if(on&&n>=FX_MAX)dom+="\n\nHai gia' "+FX_MAX+" annunci fissati: il piu' vecchio torna normale.";
+  if(!confirm(dom))return;
+  b.disabled=true;b.textContent="…";msg("fxmsg","");
+  api("/partner/fissa",{id:id,fissa:on}).then(function(j){
+    if(j.ok){var att=fxAtt();att[id]={az:on?"fissa":"sblocca",t:Date.now()};fxSalva(att);fissi();msg("fxmsg","Fatto ✓ La bacheca si aggiorna entro qualche minuto.","ok")}
+    else{b.disabled=false;b.textContent=on?"Fissa in alto":"Togli dall'alto";msg("fxmsg",j.error||("Errore "+j._s),"err")}
+  },function(){b.disabled=false;b.textContent=on?"Fissa in alto":"Togli dall'alto";msg("fxmsg","Nessuna connessione: non fatto. Riprova.","err")})
+});
 /* ---------- statistiche (gli stessi numeri della pagina admin, mai i token) ---------- */
 var SITE="https://rakings.github.io/VGCrAKings/",SKEY="vgc-partner-stat";
 function fmt(n){return Number(n||0).toLocaleString("it-IT")}

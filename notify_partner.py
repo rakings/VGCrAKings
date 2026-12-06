@@ -83,8 +83,8 @@ def bacheca(e, radice="."):
                     f.write(b)
                 voce["img"] = "img/annunci/%d.jpg" % num
         a["annunci"].append(voce)
-        # al massimo PARTNER_MAX annunci del partner: si tolgono i piu' vecchi (con l'immagine). Quelli di Andrea non si toccano.
-        miei = sorted([v for v in a["annunci"] if v.get("partner") == d["partner"]], key=lambda v: v.get("pub", ""))
+        # al massimo PARTNER_MAX annunci NON fissati del partner: si tolgono i piu' vecchi (con l'immagine). Quelli di Andrea non si toccano.
+        miei = sorted([v for v in a["annunci"] if v.get("partner") == d["partner"] and not v.get("pin")], key=lambda v: v.get("pub", ""))   # i fissati non si tolgono mai da soli
         via = miei[:max(0, len(miei) - PARTNER_MAX)]
         for v in via:
             if re.fullmatch(r"img/annunci/\d+\.jpg", v.get("img") or ""):

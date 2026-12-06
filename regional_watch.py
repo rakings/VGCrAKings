@@ -145,9 +145,11 @@ def check():
     for k, e in cur.items():
         s = known.get(k)
         iso = e["opens"].isoformat() if e["opens"] else None
-        if iso and (s is None or s.get("opens") != iso):
+        gia_vr = iso in (((st.get("vr") or {}).get(k) or {}).get("waves") or [])   # stessa apertura gia' annunciata da Victory Road
+        if iso and (s is None or s.get("opens") != iso) and not gia_vr:
             changed = bool(s and s.get("opens"))
-            title = "Regionali: orario iscrizioni aggiornato" if changed else "Regionali: iscrizioni annunciate"
+            tipo = "Internazionali" if e_internazionale(k) else "Regionali"
+            title = ("%s: orario iscrizioni aggiornato" if changed else "%s: iscrizioni annunciate") % tipo
             body = "%s\nApertura iscrizioni: %s (ora italiana)" % (clean(e["name"]), it_time(e["opens"]))
             try:
                 ue.deliver(TOPIC, title, body, ue.sito_url(TOPIC))   # tocco: sezione Regionali di rAKings (regola Google sui tornei con premi)
@@ -173,15 +175,38 @@ MESI_EN = {m: i + 1 for i, m in enumerate(["january", "february", "march", "apri
                                            "october", "november", "december"])}
 RE_APRE = re.compile(r"\bopens?\b[^()]{0,40}?\bon\s+(?:(\d{1,2})\s+([A-Za-z]{3,9})|([A-Za-z]{3,9})\s+(\d{1,2}))[^()]{0,60}?\(([^()]{0,40}?UTC)\)", re.I)
 RE_UTC = re.compile(r"(?:(?:(\d{1,2})\s+([A-Za-z]{3,9})|([A-Za-z]{3,9})\s+(\d{1,2}))\s*(?:at|,)?\s*)?(\d{1,2}):(\d{2})\s*UTC", re.I)
+# pagine degli Internazionali (2026-12-06): «Wave 1 on 15 December at 7 pm GMT (19:00 UTC)»
+RE_WAVE = re.compile(r"\bwave\s*\d*\b[^()]{0,20}?\bon\s+(?:(\d{1,2})\s+([A-Za-z]{3,9})|([A-Za-z]{3,9})\s+(\d{1,2}))[^()]{0,60}?\(([^()]{0,40}?UTC)\)", re.I)
 RE_SORPRESA = re.compile(r"\bwave\b.{0,80}\breleased\b.{0,80}\bunannounced\b|\breleased\b.{0,60}\bunannounced\b", re.I)
 RE_STATO = re.compile(r"\bsign-?ups are (open|closed)\b", re.I)
 RE_DOPO = re.compile(r"\b(will be announced|to be announced|tba|tbd|to be confirmed|not yet)\b", re.I)
 
 
+# Internazionali: Victory Road li chiama con la sigla («2027-euic»). Si leggono SEMPRE quelli della stagione in corso,
+# anche quando RK9 non li elenca ancora (RK9 li pubblica di solito poco prima dell'apertura: troppo tardi per l'avviso).
+IC_SIGLE = {"europe": ("euic", "Europe"), "north-america": ("naic", "North America"),
+            "latin-america": ("laic", "Latin America"), "oceania": ("ocic", "Oceania")}
+
+
 def vr_slug(key):
-    """«2027-stuttgart-pokemon-regional-championships» -> «2027-stuttgart» (gli altri tipi di evento non hanno questo indirizzo)."""
+    """«2027-stuttgart-pokemon-regional-championships» -> «2027-stuttgart»; «2027-europe-pokemon-international-championships» -> «2027-euic»."""
     m = re.match(r"^(20\d\d)-(.+?)-pokemon-regional-championships$", key)
-    return "%s-%s" % (m.group(1), m.group(2)) if m else None
+    if m:
+        return "%s-%s" % (m.group(1), m.group(2))
+    m = re.match(r"^(20\d\d)-(%s)-pokemon-international-championships$" % "|".join(IC_SIGLE), key)
+    return "%s-%s" % (m.group(1), IC_SIGLE[m.group(2)][0]) if m else None
+
+
+def e_internazionale(key):
+    return "-pokemon-international-championships" in key
+
+
+def ic_stagione(rif):
+    """I 4 Internazionali della stagione in corso (la stagione «2027» va da settembre 2026 ad agosto 2027)."""
+    anno = rif.year + 1 if rif.month >= 9 else rif.year
+    return {"%d-%s-pokemon-international-championships" % (anno, z): {"key": "%d-%s-pokemon-international-championships" % (anno, z),
+            "name": "%d Pokémon %s International Championships" % (anno, n), "link": LIST_URL, "opens": None, "raw": ""}
+            for z, (_, n) in IC_SIGLE.items()}
 
 
 def vr_mese(nome):
@@ -222,7 +247,7 @@ def vr_leggi(page, rif):
             out["sorpresa"] += 1
             continue
         trovate = 0
-        for m in RE_APRE.finditer(f):
+        for m in list(RE_APRE.finditer(f)) + list(RE_WAVE.finditer(f)):
             u = RE_UTC.search(m.group(5))
             if not u:
                 continue
@@ -244,7 +269,11 @@ def vr_check(st, cur):
     """Ritorna 1 solo quando il controllo passa da «ok» a «problema» (flusso in rosso = una mail da GitHub), altrimenti 0."""
     known, vr = st.setdefault("ev", {}), st.setdefault("vr", {})
     primo = "vr_controllo" not in st
-    chiavi = [k for k in cur if vr_slug(k)][:VR_MAX_PAGINE]
+    cur = dict(cur)
+    for k, e in ic_stagione(now()).items():
+        cur.setdefault(k, e)
+    ics = [k for k in cur if vr_slug(k) and e_internazionale(k)]
+    chiavi = ics + [k for k in cur if vr_slug(k) and not e_internazionale(k)][:VR_MAX_PAGINE]
     lette = mancanti = errori = 0
     problemi = []
     for k in chiavi:
@@ -263,38 +292,45 @@ def vr_check(st, cur):
         lette += 1
         e, nome = cur[k], clean(cur[k]["name"])
         r = vr_leggi(page, now())
-        if not r["sezione"]:
+        if not r["sezione"] and not e_internazionale(k):   # le pagine degli Internazionali possono avere un'impaginazione diversa
             problemi.append({"nome": nome, "frase": "manca la sezione «Sign-up instructions» (pagina cambiata?)"})
         problemi += [{"nome": nome, "frase": f} for f in r["dubbi"][:2]]
         s = vr.get(k)
+        tipo = "Internazionali" if e_internazionale(k) else "Regionali"
         nuove = [d for d in r["aperture"] if d.isoformat() not in ((s or {}).get("waves") or [])]
         rk9 = (known.get(k) or {}).get("opens")
-        if s is not None and not primo:
-            for d in nuove:
-                if d <= now() + timedelta(minutes=10) or d.isoformat() == rk9:
-                    continue           # gia' passata, o gia' annunciata da RK9: niente doppione
-                prima = bool((s.get("waves") or []) or rk9)
-                titolo = "Regionali: nuova wave di iscrizioni" if prima else "Regionali: iscrizioni annunciate"
+        if (s is not None or e_internazionale(k)) and not primo:   # un Internazionale appena comparso: le sue wave si annunciano subito
+            ss = s or {}
+            da_dire = [d for d in nuove if d > now() + timedelta(minutes=10) and d.isoformat() != rk9]   # niente passate ne' doppioni di RK9
+            if da_dire:   # UN solo avviso anche quando escono piu' wave insieme (es. le 2 wave di un Internazionale)
+                prima = bool((ss.get("waves") or []) or rk9)
+                if len(da_dire) > 1:
+                    titolo = "%s: iscrizioni annunciate" % tipo if not prima else "%s: nuove wave di iscrizioni" % tipo
+                    testo = "%s\n%s (ora italiana)" % (nome, "; ".join("Wave %d: %s" % (i + 1, it_time(d)) for i, d in enumerate(sorted(da_dire))))
+                else:
+                    titolo = ("%s: nuova wave di iscrizioni" if prima else "%s: iscrizioni annunciate") % tipo
+                    testo = "%s\nApertura iscrizioni: %s (ora italiana)" % (nome, it_time(da_dire[0]))
                 try:
-                    ue.deliver(TOPIC, titolo, "%s\nApertura iscrizioni: %s (ora italiana)" % (nome, it_time(d)), ue.sito_url(TOPIC))
-                    log("regional_watch: VR, %s -> %s %s" % (titolo, nome, d.isoformat()))
+                    ue.deliver(TOPIC, titolo, testo, ue.sito_url(TOPIC))
+                    log("regional_watch: VR, %s -> %s %s" % (titolo, nome, [d.isoformat() for d in da_dire]))
                 except Exception as ex:
                     log("regional_watch: avviso VR non inviato:", ex)
-                    r["aperture"] = [x for x in r["aperture"] if x != d]   # si riprova al giro dopo
-            if r["sorpresa"] > (s.get("sorpresa") or 0) and r["stato"] == "open":
+                    r["aperture"] = [x for x in r["aperture"] if x not in da_dire]   # si riprova al giro dopo
+            if r["sorpresa"] > (ss.get("sorpresa") or 0) and r["stato"] == "open":
                 try:
-                    ue.deliver(TOPIC, "Regionali: nuovi posti disponibili", "%s\nSi sono liberati posti: iscrizioni di nuovo aperte" % nome, ue.sito_url(TOPIC))
+                    ue.deliver(TOPIC, "%s: nuovi posti disponibili" % tipo, "%s\nSi sono liberati posti: iscrizioni di nuovo aperte" % nome, ue.sito_url(TOPIC))
                     log("regional_watch: VR, nuovi posti ->", nome)
                 except Exception as ex:
                     log("regional_watch: avviso VR non inviato:", ex)
-                    r["sorpresa"] = s.get("sorpresa") or 0
+                    r["sorpresa"] = ss.get("sorpresa") or 0
         vr[k] = {"name": nome, "link": e.get("link") or LIST_URL, "waves": [d.isoformat() for d in r["aperture"]],
                  "sorpresa": r["sorpresa"], "stato": r["stato"]}
         log("  VR %s: %d aperture, %d a sorpresa, iscrizioni %s%s" % (nome, len(r["aperture"]), r["sorpresa"], r["stato"] or "?",
                                                                       (", %d frasi non capite" % len(r["dubbi"])) if r["dubbi"] else ""))
     for k in [k for k in vr if k not in cur]:
         del vr[k]
-    if chiavi and not lette and (mancanti == len(chiavi) and len(chiavi) >= 3):
+    reg = [k for k in chiavi if not e_internazionale(k)]
+    if reg and not lette and (mancanti >= len(reg) and len(reg) >= 3):
         problemi.append({"nome": "Victory Road", "frase": "nessuna pagina dei Regionali trovata: forse gli indirizzi sono cambiati"})
     ok = not problemi
     prima_ok = (st.get("vr_controllo") or {}).get("ok", True)
