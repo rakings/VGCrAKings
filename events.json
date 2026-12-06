@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T18:02:25+00:00",
+ "updated": "2026-12-06T18:32:39+00:00",
  "events": [
   {
    "name": "🇧🇷 Hit Break #11 | Pokémon Champions",
@@ -201,7 +201,7 @@
    "bo": "Bo3",
    "date": "2026-12-06",
    "time": "22:00",
-   "players": 11,
+   "players": 13,
    "url": "https://play.limitlesstcg.com/tournament/6b0c905dada8eea1c94d5a58/details",
    "reg_letto": true
   },
@@ -233,7 +233,7 @@
    "bo": "Bo3",
    "date": "2026-12-06",
    "time": "23:00",
-   "players": 15,
+   "players": 16,
    "url": "https://play.limitlesstcg.com/tournament/6b0c5e27e0b5cca158bc03d4/details",
    "reg_letto": true
   },
@@ -334,6 +334,22 @@
    "reg_letto": true
   },
   {
+   "name": "The Drywalls Series #29",
+   "org": "The Drywalls Series",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-08",
+   "time": "00:30",
+   "players": 1,
+   "url": "https://play.limitlesstcg.com/tournament/6b15a32dc7486bd27a15f315/details",
+   "reg_letto": true
+  },
+  {
    "name": "Hanta Cup #1",
    "org": "Evaperio",
    "mode": "online",
@@ -361,7 +377,7 @@
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "13:00",
-   "players": 7,
+   "players": 8,
    "url": "https://play.limitlesstcg.com/tournament/6b1210a3e0b5cca158bc3312/details",
    "reg_letto": true
   },
@@ -441,7 +457,7 @@
    "bo": "Bo3",
    "date": "2026-12-09",
    "time": "19:00",
-   "players": 9,
+   "players": 11,
    "url": "https://play.limitlesstcg.com/tournament/6afff366ada8eea1c94ce8ca/details",
    "reg_letto": true
   },
@@ -457,7 +473,7 @@
    "bo": "Bo3",
    "date": "2026-12-10",
    "time": "00:00",
-   "players": 17,
+   "players": 18,
    "url": "https://play.limitlesstcg.com/tournament/6b0cd4e8e0b5cca158bc07f1/details",
    "reg_letto": true
   },
@@ -618,7 +634,7 @@
    "bo": null,
    "date": "2026-12-12",
    "time": "10:00",
-   "players": 106,
+   "players": 108,
    "url": "https://play.limitlesstcg.com/tournament/6af9f938b2fccaf0272d3610/details",
    "reg_letto": true
   },
@@ -666,7 +682,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "22:00",
-   "players": 0,
+   "players": 1,
    "url": "https://play.limitlesstcg.com/tournament/6b133bfee0b5cca158bc3fbc/details",
    "reg_letto": true
   },
@@ -714,7 +730,7 @@
    "bo": "Bo3",
    "date": "2026-12-13",
    "time": "06:00",
-   "players": 17,
+   "players": 18,
    "url": "https://play.limitlesstcg.com/tournament/6b0698daada8eea1c94d233d/details",
    "reg_letto": true
   },
