@@ -139,7 +139,7 @@ function contaChiavi(g) {
 
 
 // ======================= ARGOMENTI FIREBASE =======================
-const VERSIONE = "2026-12-06b";
+const VERSIONE = "2026-12-06c";
 const MAX_CHIAMATE = 40;     // chiamate a Google per messaggio della coda (il limite del piano gratuito e' 50 per esecuzione, con GET e firma ne servono altre 2)
 const PARALLELE = 6;
 const MAX_CONTINUAZIONI = 10;
@@ -696,8 +696,18 @@ function oraDiretta(t) {
   return giorno && m % 15 === 5;
 }
 
-async function lanciaFlusso(env, file, inputs) {
-  const r = await fetch("https://api.github.com/repos/rakings/VGCrAKings/actions/workflows/" + file + "/dispatches", {
+// Diretta dei tornei Victory Road (repo VGCdatiAK, vr.yml), 2026-12-06c: risveglio ogni 30 minuti (minuti 15 e 45 UTC)
+// da sabato alle 11 UTC a lunedi' alle 5 UTC, come gli orari di GitHub (che restano come riserva: se un giro e' gia' acceso,
+// GitHub ne tiene uno solo in coda; senza torneo in corso il giro si chiude subito). Serve che la chiave GH_AVVISI
+// possa avviare i flussi anche di VGCdatiAK: se no il giro non parte e lo si legge nella cronologia degli avvisi automatici.
+function oraVR(t) {
+  const d = new Date(t), g = d.getUTCDay(), h = d.getUTCHours(), m = d.getUTCMinutes();
+  const giorno = (g === 6 && h >= 11) || g === 0 || (g === 1 && h < 5);
+  return giorno && (m === 15 || m === 45);
+}
+
+async function lanciaFlusso(env, file, inputs, repo) {
+  const r = await fetch("https://api.github.com/repos/rakings/" + (repo || "VGCrAKings") + "/actions/workflows/" + file + "/dispatches", {
     method: "POST",
     headers: { "Authorization": "Bearer " + env.GH_AVVISI, "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28",
                "User-Agent": "vgc-subs-flussi", "Content-Type": "application/json" },
@@ -705,7 +715,7 @@ async function lanciaFlusso(env, file, inputs) {
   });
   if (r.status !== 204) {                 // solo se qualcosa non va si scrive (nella cronologia degli avvisi automatici dell'admin)
     const s = await autoStato(env);
-    autoLog(s, "flusso " + file + " non partito: GitHub ha risposto " + r.status);
+    autoLog(s, "flusso " + (repo ? repo + "/" : "") + file + " non partito: GitHub ha risposto " + r.status);
     await autoSalva(env, s);
   }
 }
@@ -717,6 +727,9 @@ async function socialGiro(env, quando) {
   const file = TORNEI_ORARI.includes(hhmm) ? "update.yml" : SOCIAL_ORARI.includes(hhmm) ? "social.yml" : "";
   if (file) await lanciaFlusso(env, file);
   if (REGIONALI_ORARI.includes(hhmm)) await lanciaFlusso(env, "regional-watch.yml");
+  // «Promemoria un'ora prima» (reminders.yml) ogni 15 minuti, ai minuti 10, 25, 40 e 55 (2026-12-06c): prima lo faceva l'orario di GitHub
+  if (new Date(t).getUTCMinutes() % 15 === 10) await lanciaFlusso(env, "reminders.yml");
+  if (oraVR(t)) await lanciaFlusso(env, "vr.yml", { modo: "live", salva: "si" }, "VGCdatiAK");
   if (oraDiretta(t)) await lanciaFlusso(env, "vgc-stats.yml", { modo: "live", salva: "si" });
 }
 
