@@ -1,7 +1,7 @@
 name: Promemoria un'ora prima
 on:
-  schedule:
-    - cron: "*/15 * * * *"
+  # Niente orari di GitHub (a volte salta i giri): lo fa partire il Worker di Cloudflare ogni 15 minuti
+  # (ai minuti 10, 25, 40 e 55, vedi socialGiro in cloudflare/worker.js). Si puo' avviare anche a mano.
   workflow_dispatch:
 permissions:
   contents: write
