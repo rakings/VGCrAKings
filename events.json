@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:03:20+00:00",
+ "updated": "2026-12-06T18:02:25+00:00",
  "events": [
   {
    "name": "🇧🇷 Hit Break #11 | Pokémon Champions",
@@ -62,22 +62,6 @@
    "reg_letto": true
   },
   {
-   "name": "⚔️Torre Lotta Cup #5⚔️ 🏆50€ Amazon Gift Cards🏆",
-   "org": "LaggerVGC",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": true,
-   "prize": "50€",
-   "reg": "M-C",
-   "bo": null,
-   "date": "2026-12-05",
-   "time": "14:00",
-   "players": 180,
-   "url": "https://play.limitlesstcg.com/tournament/6b075278ada8eea1c94d2a21/details",
-   "reg_letto": true
-  },
-  {
    "name": "Sunday Showdown #8",
    "org": "",
    "mode": "online",
@@ -107,6 +91,38 @@
    "time": "13:00",
    "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6b007528e0b5cca158bb9bb5/details",
+   "bo_letto": true
+  },
+  {
+   "name": "FINALES LIGA CANARIA FT. NEKO & WORTEN",
+   "org": "",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": "Bo3",
+   "date": "2026-12-06",
+   "time": "13:00",
+   "players": 9,
+   "url": "https://play.limitlesstcg.com/tournament/6b14ba617af758ea4ced15c5/details",
+   "bo_letto": true
+  },
+  {
+   "name": "Outlanders: Encampment #2 M-D KICKOFF",
+   "org": "",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-06",
+   "time": "12:00",
+   "players": 50,
+   "url": "https://play.limitlesstcg.com/tournament/6b0e33fbe0b5cca158bc166e/details",
    "bo_letto": true
   },
   {
@@ -142,38 +158,6 @@
    "reg_letto": true
   },
   {
-   "name": "FINALES LIGA CANARIA FT. NEKO & WORTEN",
-   "org": "Fiery Sparks",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": "Bo3",
-   "date": "2026-12-06",
-   "time": "13:00",
-   "players": 3,
-   "url": "https://play.limitlesstcg.com/tournament/6b14ba617af758ea4ced15c5/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Outlanders: Encampment #2 M-D",
-   "org": "Outlanders Trainers' Camp",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-06",
-   "time": "12:00",
-   "players": 54,
-   "url": "https://play.limitlesstcg.com/tournament/6b0e33fbe0b5cca158bc166e/details",
-   "reg_letto": true
-  },
-  {
    "name": "[$80] Donuts Grand Championship Qualifier #1",
    "org": "Donut's Bakery",
    "mode": "online",
@@ -201,7 +185,7 @@
    "bo": "Bo3",
    "date": "2026-12-06",
    "time": "21:00",
-   "players": 7,
+   "players": 12,
    "url": "https://play.limitlesstcg.com/tournament/6b0c9a11ada8eea1c94d5a7f/details",
    "reg_letto": true
   },
@@ -217,7 +201,7 @@
    "bo": "Bo3",
    "date": "2026-12-06",
    "time": "22:00",
-   "players": 7,
+   "players": 11,
    "url": "https://play.limitlesstcg.com/tournament/6b0c905dada8eea1c94d5a58/details",
    "reg_letto": true
   },
@@ -233,7 +217,7 @@
    "bo": "Bo3",
    "date": "2026-12-06",
    "time": "22:00",
-   "players": 4,
+   "players": 6,
    "url": "https://play.limitlesstcg.com/tournament/6b0fa9bfe0b5cca158bc2065/details",
    "reg_letto": true
   },
@@ -249,7 +233,7 @@
    "bo": "Bo3",
    "date": "2026-12-06",
    "time": "23:00",
-   "players": 14,
+   "players": 15,
    "url": "https://play.limitlesstcg.com/tournament/6b0c5e27e0b5cca158bc03d4/details",
    "reg_letto": true
   },
@@ -297,7 +281,7 @@
    "bo": "Bo3",
    "date": "2026-12-07",
    "time": "02:00",
-   "players": 17,
+   "players": 20,
    "url": "https://play.limitlesstcg.com/tournament/6b119779ada8eea1c94d8287/details",
    "reg_letto": true
   },
@@ -313,7 +297,7 @@
    "bo": "Bo3",
    "date": "2026-12-07",
    "time": "03:00",
-   "players": 22,
+   "players": 24,
    "url": "https://play.limitlesstcg.com/tournament/6b0d27f1e0b5cca158bc099a/details",
    "reg_letto": true
   },
@@ -329,7 +313,7 @@
    "bo": "Bo3",
    "date": "2026-12-07",
    "time": "20:00",
-   "players": 9,
+   "players": 10,
    "url": "https://play.limitlesstcg.com/tournament/6b0e28fee0b5cca158bc15e7/details",
    "reg_letto": true
   },
@@ -409,7 +393,7 @@
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "19:00",
-   "players": 11,
+   "players": 12,
    "url": "https://play.limitlesstcg.com/tournament/6b060f48ada8eea1c94d1fd8/details",
    "reg_letto": true
   },
@@ -473,7 +457,7 @@
    "bo": "Bo3",
    "date": "2026-12-10",
    "time": "00:00",
-   "players": 16,
+   "players": 17,
    "url": "https://play.limitlesstcg.com/tournament/6b0cd4e8e0b5cca158bc07f1/details",
    "reg_letto": true
   },
@@ -505,7 +489,7 @@
    "bo": "Bo3",
    "date": "2026-12-10",
    "time": "17:00",
-   "players": 5,
+   "players": 6,
    "url": "https://play.limitlesstcg.com/tournament/6b12bf94e0b5cca158bc3873/details",
    "reg_letto": true
   },
@@ -569,7 +553,7 @@
    "bo": "Bo3",
    "date": "2026-12-11",
    "time": "13:00",
-   "players": 4,
+   "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6b14cfb775e96b8a5f6205b9/details",
    "reg_letto": true
   },
@@ -585,7 +569,7 @@
    "bo": "Bo3",
    "date": "2026-12-11",
    "time": "14:00",
-   "players": 2,
+   "players": 3,
    "url": "https://play.limitlesstcg.com/tournament/6b15642b75e96b8a5f62092a/details",
    "reg_letto": true
   },
@@ -634,7 +618,7 @@
    "bo": null,
    "date": "2026-12-12",
    "time": "10:00",
-   "players": 104,
+   "players": 106,
    "url": "https://play.limitlesstcg.com/tournament/6af9f938b2fccaf0272d3610/details",
    "reg_letto": true
   },
@@ -730,7 +714,7 @@
    "bo": "Bo3",
    "date": "2026-12-13",
    "time": "06:00",
-   "players": 15,
+   "players": 17,
    "url": "https://play.limitlesstcg.com/tournament/6b0698daada8eea1c94d233d/details",
    "reg_letto": true
   },
