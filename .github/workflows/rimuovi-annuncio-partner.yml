@@ -1,12 +1,16 @@
 name: Rimuovi annuncio partner
-# Lo lancia SOLO il Worker quando Andrea preme «Cancella» nella sua pagina admin privata. NON serve lanciarlo a mano.
-# Toglie dalla bacheca un annuncio di Francesco Pardini (con l'immagine). I tuoi annunci non si toccano.
-# Si possono cancellare tanti annunci di fila: ogni giro lavora per conto suo (niente coda che annulla gli altri)
-# e, se nel frattempo un altro giro ha gia' salvato, riparte dalla versione nuova e riprova (fino a 10 volte).
+# Lo lancia SOLO il Worker. NON serve lanciarlo a mano. (Il nome resta questo perche' altri flussi lo aspettano.)
+# Modifica un annuncio della bacheca con modifica_annuncio.py:
+#   dalla pagina admin di Andrea: cancella, fissa in alto o togli dall'alto QUALSIASI annuncio (suoi, vecchi e di Francesco);
+#   dalla pagina di Francesco: fissa o togli dall'alto solo i SUOI annunci. Al massimo 3 fissati a testa.
+# Si possono fare tante azioni di fila: ogni giro lavora per conto suo e, se un altro giro ha gia' salvato,
+# riparte dalla versione nuova e riprova (fino a 10 volte).
 on:
   workflow_dispatch:
     inputs:
-      id: { description: "Id dell'annuncio del partner", required: true, type: string }
+      id: { description: "Id dell'annuncio", required: true, type: string }
+      azione: { description: "cancella | fissa | sblocca", required: false, type: string, default: "cancella" }
+      chi: { description: "admin | pardini (lo mette il Worker)", required: false, type: string, default: "admin" }
 permissions:
   contents: write
 jobs:
@@ -15,22 +19,24 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, bloccata allo SHA
-      - name: Toglie l'annuncio e salva su GitHub
+      - name: Modifica l'annuncio e salva su GitHub
         env:
           AR_ID: ${{ inputs.id }}
+          AR_AZIONE: ${{ inputs.azione }}
+          AR_CHI: ${{ inputs.chi }}
         run: |
           git config user.name "bot"
           git config user.email "bot@users.noreply.github.com"
           for i in 1 2 3 4 5 6 7 8 9 10; do
             git fetch -q origin main
             git reset -q --hard origin/main          # sempre dalla versione piu' recente della bacheca
-            python3 -u rimuovi_annuncio.py
+            python3 -u modifica_annuncio.py
             git add -A annunci.json img/annunci
             if git diff --staged --quiet; then
-              echo "Niente da salvare (annuncio gia' tolto)."
+              echo "Niente da salvare."
               exit 0
             fi
-            git commit -q -m "Bacheca: tolto annuncio partner $AR_ID"
+            git commit -q -m "Bacheca: $AR_AZIONE annuncio $AR_ID"
             if git push -q origin HEAD:main; then
               echo "Salvato al tentativo $i."
               exit 0
