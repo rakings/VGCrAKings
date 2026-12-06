@@ -2,6 +2,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <uses-permission android:name="android.permission.INTERNET" />
+    <!-- notifiche (Android 13 e successivi): la finestra «Consentire a rAKings VGC di inviare notifiche?» -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
     <!-- per vedere se Chrome o Samsung Internet sono installati (Android 11 e successivi) -->
     <queries>
@@ -60,6 +62,22 @@
         </activity-alias>
 
         <activity android:name="com.google.androidbrowserhelper.trusted.FocusActivity" />
+        <!-- Delega delle notifiche (versione 27): il permesso lo chiede l'APP, non Chrome, e le notifiche del sito
+             arrivano con il nome e l'icona di rAKings VGC. Senza delega, Chrome recente rifiutava il permesso senza finestra. -->
+        <service
+            android:name="com.google.androidbrowserhelper.trusted.DelegationService"
+            android:enabled="true"
+            android:exported="true">
+            <meta-data android:name="android.support.customtabs.trusted.SMALL_ICON"
+                android:resource="@drawable/ic_notifica" />
+            <intent-filter>
+                <action android:name="android.support.customtabs.trusted.TRUSTED_WEB_ACTIVITY_SERVICE" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </service>
+        <activity
+            android:name="com.google.androidbrowserhelper.trusted.NotificationPermissionRequestActivity"
+            android:exported="false" />
         <activity android:name="com.google.androidbrowserhelper.trusted.WebViewFallbackActivity"
             android:configChanges="orientation|screenSize" />
 
