@@ -5,6 +5,30 @@
  ],
  "richieste": [
   {
+   "id": "sto-174879958",
+   "v": 3,
+   "tipo": "storia",
+   "storia": true,
+   "rif": 0,
+   "creata": "2026-12-07T05:33:32Z",
+   "titolo": "Storia: Raghav Malaviya vince",
+   "sotto": "2027 Las Vegas Pokémon VGC Regional Championships",
+   "img": "social/img/sto-174879958.jpg",
+   "link": "https://rakings.github.io/VGCrAKings/#stats-reg-1000093",
+   "ig": {
+    "stato": "da approvare",
+    "testo": "Tag:"
+   },
+   "x": {
+    "stato": "da approvare",
+    "testo": "🏆 Raghav Malaviya (US) wins 2027 Las Vegas Pokémon VGC Regional Championships!\nTop 8: 2nd Ian Holdeman, 3rd Conner Pietrusinski, 4th Joseph Ugarte, 5th Benny Vasquez, 6th Ethan Rauchwerk\nTeams and results in the app 👇\nhttps://rakings.github.io/VGCrAKings/#stats-reg-1000093\n#PokemonChampions #VGC"
+   },
+   "yt": {
+    "stato": "da approvare",
+    "testo": "Tag #Shorts"
+   }
+  },
+  {
    "id": "reg-224764828",
    "v": 3,
    "tipo": "regionale",
@@ -246,7 +270,7 @@
   "ok": true,
   "msg": "collegato",
   "account": "vgc_rakings",
-  "quando": "2026-12-06T07:30:31Z"
+  "quando": "2026-12-07T05:33:32Z"
  },
  "fatti": [
   "sto-116899157",
@@ -257,7 +281,8 @@
   "reg-33661298",
   "sto-247250579",
   "mon-202649",
-  "reg-224764828"
+  "reg-224764828",
+  "sto-174879958"
  ],
  "tornei_dal": "2026-11-16T07:51:42Z",
  "storie_dal": "2026-11-16T08:29:54Z",
