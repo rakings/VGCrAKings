@@ -234,6 +234,11 @@
    "name": "Seattle Regional Championships",
    "link": "https://rk9.gg/event/pokemon-seattle-2027",
    "opens": "2026-12-10T03:00:00+00:00"
+  },
+  "2027-europe-pokemon-international-championships": {
+   "name": "Europe International Championships",
+   "link": "https://rk9.gg/events/pokemon",
+   "opens": null
   }
  },
  "vr": {
@@ -567,7 +572,7 @@
  },
  "vr_controllo": {
   "ok": true,
-  "quando": "2026-12-07T15:21+00:00",
+  "quando": "2026-12-07T19:46+00:00",
   "pagine": 29,
   "senza_pagina": 3,
   "errori": 0,
