@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:32:52+00:00",
+ "updated": "2026-12-07T23:33:30+00:00",
  "events": [
   {
    "name": "Chaos League Sunday Slam #122",
@@ -34,38 +34,6 @@
    "reg_letto": true
   },
   {
-   "name": "Amyverse VGC Champions Arena #22 ❤️ Cash Prize!",
-   "org": "The Amyverse",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": true,
-   "prize": "Cash",
-   "reg": "M-C",
-   "bo": "Bo3",
-   "date": "2026-12-07",
-   "time": "20:00",
-   "players": 108,
-   "url": "https://play.limitlesstcg.com/tournament/6b0e28fee0b5cca158bc15e7/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Palafin Pals Jet Punch Series 🌊✊Reg M-B #5",
-   "org": "Palafin Pals",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-B",
-   "bo": "Bo3",
-   "date": "2026-12-07",
-   "time": "16:00",
-   "players": 13,
-   "url": "https://play.limitlesstcg.com/tournament/6b16866810f9412be58b7b5e/details",
-   "reg_letto": true
-  },
-  {
    "name": "RookideeVGC Qualifier| Prize Shiny Dondozo",
    "org": "RookideeVGC",
    "mode": "online",
@@ -82,19 +50,19 @@
    "reg_letto": true
   },
   {
-   "name": "Intimidators Champions Challenge #58 REG M-D",
-   "org": "INTIMIDATORS VGC",
+   "name": "Amyverse VGC Champions Arena #22 ❤️ Cash Prize!",
+   "org": "The Amyverse",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo1",
-   "date": "2026-12-08",
-   "time": "00:00",
-   "players": 33,
-   "url": "https://play.limitlesstcg.com/tournament/6b16086010f9412be58b77ef/details",
+   "cash": true,
+   "prize": "Cash",
+   "reg": "M-C",
+   "bo": "Bo3",
+   "date": "2026-12-07",
+   "time": "20:00",
+   "players": 108,
+   "url": "https://play.limitlesstcg.com/tournament/6b0e28fee0b5cca158bc15e7/details",
    "reg_letto": true
   },
   {
@@ -114,6 +82,22 @@
    "reg_letto": true
   },
   {
+   "name": "Intimidators Champions Challenge #58 REG M-D",
+   "org": "INTIMIDATORS VGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo1",
+   "date": "2026-12-08",
+   "time": "00:00",
+   "players": 33,
+   "url": "https://play.limitlesstcg.com/tournament/6b16086010f9412be58b77ef/details",
+   "reg_letto": true
+  },
+  {
    "name": "HOTG Online Series - Champions - S106",
    "org": "Competitive Corner RD",
    "mode": "online",
@@ -125,7 +109,7 @@
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "01:00",
-   "players": 3,
+   "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6b16dbbf10f9412be58b7d52/details",
    "reg_letto": true
   },
@@ -141,24 +125,8 @@
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "05:00",
-   "players": 6,
+   "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6b16224813afd1a674545cf1/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Hanta Cup #1",
-   "org": "Evaperio",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": "Bo3",
-   "date": "2026-12-08",
-   "time": "10:00",
-   "players": 23,
-   "url": "https://play.limitlesstcg.com/tournament/6af7a126ee43ef7891473d15/details",
    "reg_letto": true
   },
   {
@@ -173,7 +141,7 @@
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "11:00",
-   "players": 13,
+   "players": 19,
    "url": "https://play.limitlesstcg.com/tournament/6b16c9a913afd1a674545fdf/details",
    "reg_letto": true
   },
@@ -205,7 +173,7 @@
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "17:30",
-   "players": 11,
+   "players": 12,
    "url": "https://play.limitlesstcg.com/tournament/6b0fd34ae0b5cca158bc208b/details",
    "reg_letto": true
   },
@@ -221,7 +189,7 @@
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "19:00",
-   "players": 38,
+   "players": 41,
    "url": "https://play.limitlesstcg.com/tournament/6b060f48ada8eea1c94d1fd8/details",
    "reg_letto": true
   },
@@ -237,7 +205,7 @@
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "19:30",
-   "players": 11,
+   "players": 12,
    "url": "https://play.limitlesstcg.com/tournament/6b10b1b2ada8eea1c94d7d1d/details",
    "reg_letto": true
   },
@@ -253,8 +221,24 @@
    "bo": "Bo3",
    "date": "2026-12-09",
    "time": "00:00",
-   "players": 2,
+   "players": 3,
    "url": "https://play.limitlesstcg.com/tournament/6b14249b7af758ea4ced0e61/details",
+   "reg_letto": true
+  },
+  {
+   "name": "HeroicTitan’s VGC Battle Arena",
+   "org": "The PokeKitchen Battle Series",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-09",
+   "time": "02:00",
+   "players": 2,
+   "url": "https://play.limitlesstcg.com/tournament/6b17385210f9412be58b825a/details",
    "reg_letto": true
   },
   {
@@ -285,7 +269,7 @@
    "bo": "Bo3",
    "date": "2026-12-09",
    "time": "19:00",
-   "players": 26,
+   "players": 27,
    "url": "https://play.limitlesstcg.com/tournament/6afff366ada8eea1c94ce8ca/details",
    "reg_letto": true
   },
@@ -301,7 +285,7 @@
    "bo": "Bo3",
    "date": "2026-12-10",
    "time": "00:00",
-   "players": 34,
+   "players": 39,
    "url": "https://play.limitlesstcg.com/tournament/6b0cd4e8e0b5cca158bc07f1/details",
    "reg_letto": true
   },
@@ -319,6 +303,22 @@
    "time": "01:00",
    "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b08770fada8eea1c94d32dd/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Hanta Cup #1",
+   "org": "Evaperio",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": "Bo3",
+   "date": "2026-12-10",
+   "time": "10:00",
+   "players": 21,
+   "url": "https://play.limitlesstcg.com/tournament/6af7a126ee43ef7891473d15/details",
    "reg_letto": true
   },
   {
@@ -349,7 +349,7 @@
    "bo": null,
    "date": "2026-12-10",
    "time": "19:30",
-   "players": 11,
+   "players": 12,
    "url": "https://play.limitlesstcg.com/tournament/6aeb39360c463890f304b1c9/details",
    "reg_letto": true
   },
@@ -402,7 +402,7 @@
    "reg_letto": true
   },
   {
-   "name": "ValkrixVGC Rising Champions League #16",
+   "name": "ValkrixVGC x Malaysia Pokeball League",
    "org": "Valkrix/ Pokemon Champions VGC",
    "mode": "online",
    "type": "Torneo",
@@ -429,7 +429,7 @@
    "bo": "Bo3",
    "date": "2026-12-11",
    "time": "13:00",
-   "players": 28,
+   "players": 29,
    "url": "https://play.limitlesstcg.com/tournament/6b164f5410f9412be58b7af1/details",
    "reg_letto": true
   },
@@ -445,7 +445,7 @@
    "bo": "Bo3",
    "date": "2026-12-11",
    "time": "14:00",
-   "players": 7,
+   "players": 8,
    "url": "https://play.limitlesstcg.com/tournament/6b15642b75e96b8a5f62092a/details",
    "reg_letto": true
   },
@@ -461,7 +461,7 @@
    "bo": "Bo3",
    "date": "2026-12-11",
    "time": "18:25",
-   "players": 10,
+   "players": 11,
    "url": "https://play.limitlesstcg.com/tournament/6ac969038a8383117e3e8160/details",
    "reg_letto": true,
    "bo_letto": true
@@ -494,7 +494,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "00:00",
-   "players": 19,
+   "players": 22,
    "url": "https://play.limitlesstcg.com/tournament/6b13bbc875e96b8a5f61fa96/details",
    "reg_letto": true
   },
@@ -510,8 +510,24 @@
    "bo": null,
    "date": "2026-12-12",
    "time": "10:00",
-   "players": 136,
+   "players": 140,
    "url": "https://play.limitlesstcg.com/tournament/6af9f938b2fccaf0272d3610/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Wolfey Patreon Tournament - Pokémon Champions #6",
+   "org": "Wolfey Sub Server",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-12",
+   "time": "16:00",
+   "players": 27,
+   "url": "https://play.limitlesstcg.com/tournament/6b171d6613afd1a6745463e2/details",
    "reg_letto": true
   },
   {
@@ -659,6 +675,22 @@
    "reg_letto": true
   },
   {
+   "name": "‼️ACHO CUP: VGC 🕹️💥 #4 | Heatran Shiny 🌟",
+   "org": "La Liga Murcianica",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo1",
+   "date": "2026-12-13",
+   "time": "16:30",
+   "players": 1,
+   "url": "https://play.limitlesstcg.com/tournament/6b171a4e10f9412be58b80ed/details",
+   "reg_letto": true
+  },
+  {
    "name": "VGC Trainer School; champions M/D #2",
    "org": "VGC Trainers School",
    "mode": "online",
@@ -766,7 +798,7 @@
    "bo": "Bo3",
    "date": "2026-12-15",
    "time": "00:30",
-   "players": 0,
+   "players": 1,
    "url": "https://play.limitlesstcg.com/tournament/6b11ca00e0b5cca158bc3006/details",
    "reg_letto": true
   },
@@ -835,7 +867,7 @@
    "reg_letto": true
   },
   {
-   "name": "🍋Sitrus-Series🍋|Champions-MD|#86",
+   "name": "🍋Sitrus-Series🍋|Champions-MD|#87",
    "org": "HM4coach & The Boys",
    "mode": "online",
    "type": "Torneo",
@@ -932,22 +964,6 @@
    "reg_letto": true
   },
   {
-   "name": "PokeBros Invitational 2026",
-   "org": "Nino",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": null,
-   "date": "2026-12-19",
-   "time": "17:00",
-   "players": 0,
-   "url": "https://play.limitlesstcg.com/tournament/pokebros2026/details",
-   "reg_letto": true
-  },
-  {
    "name": "Virtual Cheese League Friendly 12/19/26",
    "org": "SimplyGabby",
    "mode": "online",
@@ -961,6 +977,22 @@
    "time": "17:00",
    "players": 14,
    "url": "https://play.limitlesstcg.com/tournament/6af4db92dcbca32da6c4ea4c/details",
+   "reg_letto": true
+  },
+  {
+   "name": "PokeBros Invitational 2026",
+   "org": "Nino",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": null,
+   "date": "2026-12-19",
+   "time": "17:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/pokebros2026/details",
    "reg_letto": true
   },
   {
@@ -1023,7 +1055,7 @@
    "bo": "Bo3",
    "date": "2026-12-20",
    "time": "00:00",
-   "players": 7,
+   "players": 8,
    "url": "https://play.limitlesstcg.com/tournament/6b16261613afd1a674545d12/details",
    "reg_letto": true
   },
@@ -1071,7 +1103,7 @@
    "bo": "Bo1",
    "date": "2026-12-20",
    "time": "17:00",
-   "players": 6,
+   "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6b0d4aeee0b5cca158bc09dd/details",
    "reg_letto": true
   },
@@ -1215,7 +1247,7 @@
    "bo": null,
    "date": "2026-12-29",
    "time": "19:00",
-   "players": 20,
+   "players": 21,
    "url": "https://play.limitlesstcg.com/tournament/6ae5c6ff0d00101b48bf3255/details",
    "reg_letto": true
   },
@@ -1362,6 +1394,22 @@
    "time": "10:00",
    "players": 11,
    "url": "https://play.limitlesstcg.com/tournament/6afa0602ee43ef7891475a12/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Pokeball UA Champions League",
+   "org": "Champions Ukraine",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": "Bo3",
+   "date": "2027-01-10",
+   "time": "11:00",
+   "players": 1,
+   "url": "https://play.limitlesstcg.com/tournament/6b169b5110f9412be58b7bb3/details",
    "reg_letto": true
   },
   {
