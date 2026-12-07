@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:33:24+00:00",
+ "updated": "2026-12-07T17:03:09+00:00",
  "events": [
   {
    "name": "Chaos League Sunday Slam #122",
@@ -61,7 +61,7 @@
    "bo": "Bo3",
    "date": "2026-12-07",
    "time": "20:00",
-   "players": 56,
+   "players": 67,
    "url": "https://play.limitlesstcg.com/tournament/6b0e28fee0b5cca158bc15e7/details",
    "reg_letto": true
   },
@@ -77,7 +77,7 @@
    "bo": null,
    "date": "2026-12-07",
    "time": "23:00",
-   "players": 35,
+   "players": 38,
    "url": "https://play.limitlesstcg.com/tournament/6ac16df185920e4d25363417/details",
    "reg_letto": true
   },
@@ -93,7 +93,7 @@
    "bo": "Bo1",
    "date": "2026-12-08",
    "time": "00:00",
-   "players": 19,
+   "players": 23,
    "url": "https://play.limitlesstcg.com/tournament/6b16086010f9412be58b77ef/details",
    "reg_letto": true
   },
@@ -109,8 +109,24 @@
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "00:30",
-   "players": 6,
+   "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6b15a32dc7486bd27a15f315/details",
+   "reg_letto": true
+  },
+  {
+   "name": "HOTG Online Series - Champions - S106",
+   "org": "Competitive Corner RD",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": "Bo3",
+   "date": "2026-12-08",
+   "time": "01:00",
+   "players": 2,
+   "url": "https://play.limitlesstcg.com/tournament/6b16dbbf10f9412be58b7d52/details",
    "reg_letto": true
   },
   {
@@ -141,7 +157,7 @@
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "10:00",
-   "players": 21,
+   "players": 22,
    "url": "https://play.limitlesstcg.com/tournament/6af7a126ee43ef7891473d15/details",
    "reg_letto": true
   },
@@ -157,7 +173,7 @@
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "11:00",
-   "players": 4,
+   "players": 8,
    "url": "https://play.limitlesstcg.com/tournament/6b16c9a913afd1a674545fdf/details",
    "reg_letto": true
   },
@@ -173,7 +189,7 @@
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "13:00",
-   "players": 21,
+   "players": 23,
    "url": "https://play.limitlesstcg.com/tournament/6b1210a3e0b5cca158bc3312/details",
    "reg_letto": true
   },
@@ -189,7 +205,7 @@
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "17:30",
-   "players": 11,
+   "players": 12,
    "url": "https://play.limitlesstcg.com/tournament/6b0fd34ae0b5cca158bc208b/details",
    "reg_letto": true
   },
@@ -269,7 +285,7 @@
    "bo": "Bo3",
    "date": "2026-12-09",
    "time": "19:00",
-   "players": 21,
+   "players": 22,
    "url": "https://play.limitlesstcg.com/tournament/6afff366ada8eea1c94ce8ca/details",
    "reg_letto": true
   },
@@ -285,7 +301,7 @@
    "bo": "Bo3",
    "date": "2026-12-10",
    "time": "00:00",
-   "players": 33,
+   "players": 34,
    "url": "https://play.limitlesstcg.com/tournament/6b0cd4e8e0b5cca158bc07f1/details",
    "reg_letto": true
   },
@@ -413,7 +429,7 @@
    "bo": "Bo3",
    "date": "2026-12-11",
    "time": "13:00",
-   "players": 26,
+   "players": 27,
    "url": "https://play.limitlesstcg.com/tournament/6b164f5410f9412be58b7af1/details",
    "reg_letto": true
   },
@@ -451,6 +467,22 @@
    "bo_letto": true
   },
   {
+   "name": "Metal's Meteor Mash-Up #11 - TOP 4 TEAM GRAPHIC",
+   "org": "Metal VGC Weeklies",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-11",
+   "time": "22:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b16e38f10f9412be58b7d90/details",
+   "reg_letto": true
+  },
+  {
    "name": "Friday Fight Night 85! $50 Prize & Team Report M-D",
    "org": "Team Rainbow Gaming",
    "mode": "online",
@@ -462,7 +494,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "00:00",
-   "players": 17,
+   "players": 18,
    "url": "https://play.limitlesstcg.com/tournament/6b13bbc875e96b8a5f61fa96/details",
    "reg_letto": true
   },
@@ -515,22 +547,6 @@
    "reg_letto": true
   },
   {
-   "name": "Thavorian Trials 16 M-D",
-   "org": "Thavorian Skies",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-12",
-   "time": "22:00",
-   "players": 2,
-   "url": "https://play.limitlesstcg.com/tournament/6b133bfee0b5cca158bc3fbc/details",
-   "reg_letto": true
-  },
-  {
    "name": "Regulation U December Challenge",
    "org": "Regulation U Official",
    "mode": "online",
@@ -544,6 +560,22 @@
    "time": "22:00",
    "players": 1,
    "url": "https://play.limitlesstcg.com/tournament/6b103e39e0b5cca158bc22b0/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Thavorian Trials 16 M-D",
+   "org": "Thavorian Skies",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-12",
+   "time": "22:00",
+   "players": 2,
+   "url": "https://play.limitlesstcg.com/tournament/6b133bfee0b5cca158bc3fbc/details",
    "reg_letto": true
   },
   {
@@ -590,7 +622,7 @@
    "bo": "Bo3",
    "date": "2026-12-13",
    "time": "12:00",
-   "players": 2,
+   "players": 3,
    "url": "https://play.limitlesstcg.com/tournament/6b157d0a7af758ea4ced1b3f/details",
    "reg_letto": true
   },
@@ -686,7 +718,7 @@
    "bo": "Bo3",
    "date": "2026-12-14",
    "time": "07:30",
-   "players": 31,
+   "players": 32,
    "url": "https://play.limitlesstcg.com/tournament/6b12ebf6ada8eea1c94d8f5e/details",
    "reg_letto": true
   },
@@ -991,7 +1023,7 @@
    "bo": "Bo3",
    "date": "2026-12-20",
    "time": "00:00",
-   "players": 2,
+   "players": 3,
    "url": "https://play.limitlesstcg.com/tournament/6b16261613afd1a674545d12/details",
    "reg_letto": true
   },
