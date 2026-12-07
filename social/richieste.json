@@ -5,6 +5,33 @@
  ],
  "richieste": [
   {
+   "id": "mon-202650",
+   "v": 3,
+   "tipo": "money",
+   "rif": 0,
+   "creata": "2026-12-07T07:30:32Z",
+   "titolo": "Money tournament · 7–13 dicembre",
+   "sotto": "3 tornei, dal premio piu' alto",
+   "img": "social/img/mon-202650-1.jpg",
+   "imgs": [
+    "social/img/mon-202650-1.jpg",
+    "social/img/mon-202650-2.jpg"
+   ],
+   "link": "https://rakings.github.io/VGCrAKings/#online",
+   "ig": {
+    "stato": "da approvare",
+    "testo": "💰 Pokémon VGC money tournaments this week · Dec 7–13\n\n1. 100€ · Maddo's Cup #14 | 100€ for the Winner | Reg M-D (Sat Dec 12 · 10:00 CET)\n2. $50 · Friday Fight Night 85! $50 Prize & Team Report M-D (Sat Dec 12 · 00:00 CET)\n3. Cash · Amyverse VGC Champions Arena #22 Cash Prize! (Mon Dec 7 · 20:00 CET)\n\n🔖 Save it for the week and share it with your teammates.\nSign-ups and reminders: rAKings VGC app, link in bio 📲\n\n#PokemonChampions #PokemonVGC #VGC #MoneyTournament #PokemonTournament"
+   },
+   "x": {
+    "stato": "da approvare",
+    "testo": "💰 Money tournaments of the week (Dec 7–13)\n1) 100€ Maddo's Cup #14 | 100€ for the Winner |…\n2) $50 Friday Fight Night 85! $50 Prize & Team…\n3) Cash Amyverse VGC Champions Arena #22 Cash…\nAll of them in the app 👇\nhttps://rakings.github.io/VGCrAKings/#online\n#PokemonChampions #VGC"
+   },
+   "yt": {
+    "stato": "da approvare",
+    "testo": "💰 Pokémon VGC money tournaments this week · Dec 7–13 #Shorts"
+   }
+  },
+  {
    "id": "sto-174879958",
    "v": 3,
    "tipo": "storia",
@@ -282,7 +309,8 @@
   "sto-247250579",
   "mon-202649",
   "reg-224764828",
-  "sto-174879958"
+  "sto-174879958",
+  "mon-202650"
  ],
  "tornei_dal": "2026-11-16T07:51:42Z",
  "storie_dal": "2026-11-16T08:29:54Z",
