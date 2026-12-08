@@ -508,12 +508,48 @@ li.nw.frm>details{margin-top:0}
 @media (min-width:700px){.brand .lcol{width:232px;justify-content:flex-end}.brand .lcol .logo{width:100%;margin:0}.brand .lcol #cta-loc{font-size:.92rem;padding:9px 10px}.brand .nxt{max-width:230px}}
 @keyframes nxhl{0%,60%{box-shadow:0 0 0 3px #ffd21f,0 0 22px #ffd21f}100%{box-shadow:none}}
 li.nxhl{animation:nxhl 2.2s ease-out}
+
+/* barra nuova: Bacheca nel dock, parte alta nascosta, regionali compatti */
+#dk-bk{position:relative}#dk-bk .dot{position:absolute;top:0;right:8px;margin:0}
+#bk,.am-bk{display:none!important}
+.calbar b{display:flex;flex-direction:column;align-items:center;line-height:1.1}
+.calbar .cupd{font-size:.5em;font-weight:600;opacity:.62;margin-top:3px;letter-spacing:.01em;white-space:nowrap}
+body.notop main>.devby,body.notop header.brand,body.notop #ios-tip{display:none!important}
+body.notop main{padding-top:18px}
+body.notop .qwrap{margin-right:62px}
+body.notop #list{margin-top:4px}
+body.notop #vrow{display:none!important}
+body.mreg #f-prize,body.mreg #f-row2>:not(#f-ord){display:none!important}
+body.mreg .filters{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;margin:4px 0 6px!important;display:flex;justify-content:flex-end}
+body.mreg #f-row2{display:flex!important;grid-template-columns:none!important;margin:0!important;padding:0!important;border:0!important;background:none!important}
+body.mreg #f-ord{padding:3px 9px;min-height:0;height:30px;font-size:.8rem}
+body.mreg #f-ord svg{width:13px;height:13px}
+.frm{padding-top:8px!important;padding-bottom:8px!important}
+.frm>details:not([open])>summary .meta{display:none!important}
+.frm>details>summary{padding-top:4px!important;padding-bottom:4px!important;border:0!important;background:none!important}
+.frm>details:not([open])>summary b{font-size:.95rem}
+.frm>details:not([open])>summary b:before{content:"+ ";color:#ffd21f;font-weight:900}
+.frm>details{border:0!important;background:none!important;padding:0!important}
+
+/* intestazione compatta: titolo su una riga in alto, logo più piccolo */
+.brand{flex-wrap:wrap;row-gap:6px;margin-top:0}
+.brand>.head{flex:0 0 100%;order:-1;margin:0!important;padding-right:58px!important;font-size:clamp(.92rem,4.4vw,1.25rem)!important;line-height:1.15;font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;display:block}
+.brand .logo{width:min(36vw,150px)!important}
+#f-ord .ordl{display:none;font-size:.72rem;font-weight:700;margin-left:4px;white-space:nowrap}
+body.mreg #f-ord .ordl{display:inline}
+body.mreg #f-ord{width:auto!important;min-width:0!important;max-width:none!important;display:inline-flex!important;align-items:center;gap:3px;padding:3px 10px!important;flex:none!important}
+body.mreg #f-ord svg{display:inline-block!important;flex:none}
+
+/* Calendario/Elenco più sottile */
+#f-view{padding:2px!important}
+#f-view button{padding-top:3px!important;padding-bottom:3px!important;min-height:0!important;line-height:1.15!important}
+#vrow{margin-top:0!important;margin-bottom:2px!important}
 </style>
 <link rel="stylesheet" href="vgcstats.css?v=20261102n">
 </head>
 <body>
 <main><p class="devby">Developed by: X: <a href="https://x.com/AndreaK_92" target="_blank" rel="noopener noreferrer">@AndreaK_92</a> · IG: <a href="https://www.instagram.com/AndreaK_92/" target="_blank" rel="noopener noreferrer">@AndreaK_92</a></p>
-<header class="brand"><div class="lcol"><img class="logo" src="logo-egg.webp" alt="Logo rAKings VGC" width="190" height="234"><button class="btn main" id="cta-loc" type="button">Organizzi un locale? Carica la top 8</button></div><div class="txt"><h1>rAKings VGC</h1><p class="head">Tornei ufficiali VGC e Tornei online</p><p class="lead">Solo videogioco Pokémon. Ogni torneo ha il tipo, il costo, il regolamento e un marcatore dorato se mette in palio denaro.</p><a class="nxt" id="nxt" href="#" hidden></a><div class="pwa" id="pwa-bar" hidden><span class="pwa-ic" aria-hidden="true">📲</span><div class="pwa-t"><b>Installa l'app</b><span>Aprila dalla Home e ricevi gli avvisi sui tornei.</span></div><button class="btn main" id="pwa-btn" type="button">Installa</button><button class="pwa-x" id="pwa-x" type="button" aria-label="Chiudi">✕</button></div></div></header>
+<header class="brand"><p class="head">Tornei ufficiali VGC e Tornei online</p><div class="lcol"><img class="logo" src="logo-egg.webp" alt="Logo rAKings VGC" width="190" height="234"><button class="btn main" id="cta-loc" type="button">Organizzi un locale? Carica la top 8</button></div><div class="txt"><h1>rAKings VGC</h1><p class="lead">Solo videogioco Pokémon. Ogni torneo ha il tipo, il costo, il regolamento e un marcatore dorato se mette in palio denaro.</p><a class="nxt" id="nxt" href="#" hidden></a><div class="pwa" id="pwa-bar" hidden><span class="pwa-ic" aria-hidden="true">📲</span><div class="pwa-t"><b>Installa l'app</b><span>Aprila dalla Home e ricevi gli avvisi sui tornei.</span></div><button class="btn main" id="pwa-btn" type="button">Installa</button><button class="pwa-x" id="pwa-x" type="button" aria-label="Chiudi">✕</button></div></div></header>
 <div class="qwrap"><input id="q" type="search" placeholder="Cerca tornei, giocatori live e storico" aria-label="Cerca tornei, giocatori in gara (live) e risultati storici"><a class="qsch" href="https://t.me/rakings_vgc_bot" target="_blank" rel="noopener" aria-label="Compila la tua scheda allenatore con il bot Telegram"><span class="qs1">Scheda allenatore</span><b>✈️ Telegram</b></a></div><div class="pres" id="pres" hidden></div>
 
 
@@ -524,7 +560,7 @@ li.nxhl{animation:nxhl 2.2s ease-out}
 <p class="ios-t">Per scaricare l'app e attivare le notifiche push per rimanere sempre aggiornato sui tornei: tocca l'icona di Condivisione 📤 su Safari, seleziona 'Aggiungi alla schermata Home' e poi apri l'app dalla Home Screen per abilitare le notifiche.</p>
 <ol class="ios-steps"><li><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M8 7l4-4 4 4"/><path d="M5 11v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8"/></svg></i><span>Tocca Condividi</span></li><li><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg></i><span>Aggiungi alla schermata Home</span></li><li><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg></i><span>Apri l'app dalla Home e attiva le notifiche</span></li></ol>
 </div>
-<div id="vrow"><div class="grp" id="f-view" role="group" aria-label="Vista"><button data-vw="cal" aria-pressed="true">Calendario</button><button data-vw="list" aria-pressed="false">Elenco</button></div><button type="button" class="bk" id="bk" aria-pressed="false" aria-label="Bacheca"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 17v5"/><path d="M9 3h6l-1 6 3 3v2H7v-2l3-3-1-6z"/></svg><span>Bacheca</span><i class="dot" id="bk-dot" hidden></i></button></div>
+<div id="vrow"><div class="grp" id="f-view" role="group" aria-label="Vista"><button data-vw="cal" aria-pressed="true">Calendario</button><button data-vw="list" aria-pressed="false">Elenco</button></div><button type="button" class="bk" id="bk" aria-pressed="false" aria-label="Bacheca"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 17v5"/><path d="M9 3h6l-1 6 3 3v2H7v-2l3-3-1-6z"/></svg><span>Bacheca</span></button></div>
 <div class="filters">
 <div class="grp" id="f-prize" role="group" aria-label="Premi">
 <button data-v="all" aria-pressed="true">Tutti</button>
@@ -573,7 +609,7 @@ li.nxhl{animation:nxhl 2.2s ease-out}
 <p class="note" id="xrow" hidden style="text-align:center;border-top:0;margin:14px 0 0;padding:0"><a class="btn main" id="x-a" href="#" target="_blank" rel="noopener" aria-label="rAKings VGC on X" style="text-decoration:none;display:inline-block">𝕏 @rAKingsVGC</a></p>
 <div class="don" id="don" hidden><p><b>Il sito è gratuito e senza pubblicità.</b><br>Se ti è utile puoi offrire un caffè per coprire i costi. È facoltativo e non sblocca nulla.</p><a class="btn main" id="don-a" href="#" target="_blank" rel="noopener">Offri un caffè</a></div>
 </main>
-<nav class="dock" aria-label="Tipo di torneo"><div class="pill" id="f-mode" role="group"><button data-v="all" aria-pressed="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Tutti</span></button><button data-v="online" aria-pressed="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg><span>Online</span></button><button data-v="regional" aria-pressed="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg><span>Regionali</span></button><button data-v="follow" aria-pressed="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span>Seguiti</span></button><button data-v="news" aria-pressed="false"><i class="ico-alt" aria-hidden="true"></i><span>Altopiano Blu</span></button><button data-v="vgcs" aria-pressed="false"><i class="ico-stats" aria-hidden="true"></i><span>VGC Stats<br>&amp; Live</span></button></div></nav>
+<nav class="dock" aria-label="Tipo di torneo"><div class="pill" id="f-mode" role="group"><button data-v="all" aria-pressed="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg><span>Online</span></button><button data-v="regional" aria-pressed="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg><span>Regionali</span></button><button data-v="follow" aria-pressed="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span>Seguiti</span></button><button type="button" id="dk-bk" aria-pressed="false" aria-label="Bacheca"><svg width="22" height="22" viewBox="-0.5 -1.8 25.6 25.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(-5 12 15)"><rect x="2.5" y="7" width="18" height="15" rx="1.8"/><path d="M5.5 12.2h12" stroke-width="2.4"/><path d="M5.5 15.8h5M5.5 18.8h5" stroke-width="1.5"/><rect x="12.5" y="15" width="5" height="4.6" rx=".6" stroke-width="1.5"/></g><g transform="translate(11.6 9.4) rotate(35) scale(.68) translate(-12 -22)"><path d="M12 16.5v5.5" stroke="#ff3b5c" stroke-width="3.4"/><path d="M9 3h6l-1 6 3 3v2H7v-2l3-3-1-6z" fill="#ff3b5c" stroke="#ff3b5c" stroke-width="2.6"/></g><path d="M22 1.6l1.4-1.1M23 5.2l1.7.1" stroke-width="1.4" opacity=".8"/></svg><span>Bacheca</span><i class="dot" id="bk-dot" hidden></i></button><button data-v="news" aria-pressed="false"><i class="ico-alt" aria-hidden="true"></i><span>Altopiano Blu</span></button><button data-v="vgcs" aria-pressed="false"><i class="ico-stats" aria-hidden="true"></i><span>VGC Stats<br>&amp; Live</span></button></div></nav>
 <button class="gear" id="gear" type="button" aria-label="Impostazioni"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button><button class="gear gear2" id="bell" type="button" aria-label="Cronologia notifiche"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg><span class="nb" hidden></span></button>
 <div class="np" id="np" hidden role="dialog" aria-modal="true" aria-labelledby="np-t"></div>
 <button type="button" class="menub" id="menub" aria-haspopup="menu" aria-expanded="false" aria-label="Menu" title="Menu"><i class="tab"><b></b><b></b></i></button>
@@ -895,8 +931,8 @@ function inDay(e,d){return !!e.date&&e.date<=d&&d<=(e.end||e.date)}
 function dotCols(e){var c=[dotCol(e)];if(e.org==="Victory Road"||/victoryroad\.pro\/vr-/.test(e.url||""))c.push("var(--vr)");if(e.type==="Global Challenge")c.push("#fff");if(e.cash===true)c.push("var(--money)");return c}
 function dotSt(c){return "background:"+c+((c==="#fff"||c==="#000")?";box-shadow:inset 0 0 0 1.5px var(--mute)":"")}
 function dotCol(e){return e.mode==="online"?"var(--online)":e.type==="Mondiale"?"#000":e.type==="Internazionale"?"var(--intl)":e.type==="Special Event"?"var(--coin)":"var(--amber)"}
-function calInit(){var n=new Date();CAL.y=n.getFullYear();CAL.m=n.getMonth();CAL.day=iso(CAL.y,CAL.m,n.getDate())}calInit();
-function calHtml(ev){var dim=new Date(CAL.y,CAL.m+1,0).getDate(),h='<div class="calbar"><button class="cnav" data-cn="-1" aria-label="Mese precedente">‹</button><b>'+MN[CAL.m]+' '+CAL.y+'</b><button class="cnav" data-cn="1" aria-label="Mese successivo">›</button></div>';
+var UPDT="";function calInit(){var n=new Date();CAL.y=n.getFullYear();CAL.m=n.getMonth();CAL.day=iso(CAL.y,CAL.m,n.getDate())}calInit();
+function calHtml(ev){var dim=new Date(CAL.y,CAL.m+1,0).getDate(),h='<div class="calbar"><button class="cnav" data-cn="-1" aria-label="Mese precedente">‹</button><b>'+MN[CAL.m]+' '+CAL.y+(UPDT?'<small class="cupd"><span>Aggiornato il</span> '+UPDT+'</small>':'')+'</b><button class="cnav" data-cn="1" aria-label="Mese successivo">›</button></div>';
 h+='<div class="cvrow"><div class="grp" style="margin:0"><button data-cv="days" aria-pressed="'+(CAL.view==="days")+'">Giorni</button><button data-cv="month" aria-pressed="'+(CAL.view==="month")+'">Mese</button></div>';
 h+='<div class="dleg">'+[["var(--online)","Online"],["var(--money)","Tornei con premi"],["var(--vr)","Victory Road"],["#fff","Global Challenge"],["var(--amber)","Regionale"],["var(--coin)","Special Event"],["var(--intl)","Internazionale"],["#000","Mondiale"]].map(function(x){return '<span><i style="'+dotSt(x[0])+'"></i>'+x[1]+'</span>'}).join("")+'</div></div>';
 function dots(d){var seen=[],o="";ev.forEach(function(e){if(inDay(e,d)){dotCols(e).forEach(function(c){if(seen.indexOf(c)<0&&seen.length<6){seen.push(c);o+='<i style="'+dotSt(c)+'"></i>'}})}});return o}
@@ -909,7 +945,7 @@ if(t.dataset.cn){CAL.m+=+t.dataset.cn;if(CAL.m<0){CAL.m=11;CAL.y--}if(CAL.m>11){
 else if(t.dataset.cv)CAL.view=t.dataset.cv;else if(t.dataset.day)CAL.day=t.dataset.day;
 render()});
 $("f-view").addEventListener("click",function(ev){var b=ev.target.closest("button");if(!b)return;BK=false;CAL.on=b.dataset.vw==="cal";if(CAL.on&&!CAL.day)calInit();this.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});render()});
-$("bk").addEventListener("click",function(){BK=!BK;if(BK)annSeen();render()});
+$("bk").addEventListener("click",function(){BK=!BK;if(BK)annSeen();render()}); $("dk-bk").addEventListener("click",function(){if(BK){try{window.scrollTo(0,0)}catch(e){}return}if(st.mode==="news")amVisto();if(st.mode==="news"||st.mode==="vgcs")st.mode="all";BK=true;annSeen();render();try{window.scrollTo(0,0)}catch(e){}});
 $("f-big").addEventListener("click",function(){st.big=!st.big;this.setAttribute("aria-pressed",st.big);render()});
 /* Dati di VGC Stats su Cloudflare: dopo la configurazione qui compare l'indirizzo (per esempio https://rakings-dati.pages.dev). Vuoto = solo GitHub. */
 window.VGCS_CF=window.VGCS_CF||"https://rakings-dati.pages.dev";
@@ -934,14 +970,15 @@ if(st.mode==="vgcs"){render();return}var t=document.querySelector('button[data-v
    A ogni render tornano prima al loro posto, cosi' svuotare #cal (Bacheca, VGC Stats, news) non li cancella */
 /* Ordine per data e ora: ORD=false dal più vicino (predefinito), true dal più lontano; i tornei senza data restano in fondo */
 var ORD=false;try{ORD=localStorage.getItem("vgc-ord")==="1"}catch(x){}
-function ordSync(){var b=$("f-ord");if(!b)return;var t=ORD?"Ordine: dal più lontano":"Ordine: dal più vicino";b.setAttribute("aria-pressed",String(ORD));b.setAttribute("aria-label",t);b.title=t;b.querySelector("b").textContent=ORD?"↑":"↓"}
-var FLT=null;function render(){FLT=FLT||document.querySelector(".filters");if(FLT&&FLT.nextElementSibling!==$("upd"))$("upd").parentNode.insertBefore(FLT,$("upd")); var nw=st.mode==="news";$("upd").style.display=(st.mode==="all"&&!BK)?"":"none";$("count").style.display="";
+function ordSync(){var b=$("f-ord");if(!b)return;var t=ORD?"Ordine: dal più lontano":"Ordine: dal più vicino";b.setAttribute("aria-pressed",String(ORD));b.setAttribute("aria-label",t);b.title=t;b.querySelector("b").textContent=ORD?"↑":"↓";var l=b.querySelector(".ordl");if(!l){l=document.createElement("span");l.className="ordl";b.appendChild(l)}l.textContent=ORD?"Più lontani":"Più vicini"}
+function dockSync(){var cb=document.body.classList;cb.toggle("notop",BK||st.mode==="news"||st.mode==="vgcs");cb.toggle("mreg",st.mode==="regional"&&!BK);[].forEach.call(document.querySelectorAll("#f-mode button"),function(x){x.setAttribute("aria-pressed",String(x.id==="dk-bk"?!!BK:(!BK&&x.dataset.v===st.mode)))})}
+var FLT=null;function render(){FLT=FLT||document.querySelector(".filters");if(FLT&&FLT.nextElementSibling!==$("upd"))$("upd").parentNode.insertBefore(FLT,$("upd")); var nw=st.mode==="news";$("upd").style.display="none";dockSync();$("count").style.display="";
 if(st.mode==="vgcs"){bkSync(true);document.querySelector(".filters").style.display="none";$("cal").innerHTML="";$("count").textContent="";$("count").style.display="none";$("list").innerHTML='<li class="vgcs-host" id="vgcs"></li>';vgcsOpen();return}
 bkSync(nw);
 if(BK){document.querySelector(".filters").style.display="none";$("cal").innerHTML="";$("count").textContent="Bacheca: annunci e regolamento";annSeen();bkSync(nw);$("list").innerHTML=(nw?segHtml():"")+infoHtml();return}
 document.querySelector(".filters").style.display=nw?"none":"";if(nw)$("cal").innerHTML="";if(nw){$("count").textContent=({all:"Tutto in un colpo d'occhio",big:"Grandi tornei: tocca un torneo per vedere le squadre",best:"Best Player: almeno una top 16 a un Regionale",loc:"Locali: risultati inviati dagli organizzatori",it:"Italiani in evidenza",rep:"Report: statistiche dalle partite vere dei tornei ufficiali",info:"Regolamento e punti"})[NV];$("list").innerHTML=segHtml()+newsView();return}
 var ev=EVENTS.filter(function(e){
-return (st.mode==="all"||(st.mode==="follow"?FOLL.indexOf(e.url)>-1:e.mode===st.mode))&&(st.prize==="all"||(st.prize==="cash"?e.cash===true:e.cash!==true))
+return (st.mode==="all"?(st.prize==="all"||e.mode==="online"):(st.mode==="follow"?FOLL.indexOf(e.url)>-1:e.mode===st.mode))&&(st.prize==="all"||st.mode==="regional"||(st.prize==="cash"?e.cash===true:e.cash!==true))
 &&(!st.type||e.type===st.type)&&(!st.reg||e.reg===st.reg)&&(!st.bo||(e.bo||(e.mode==="regional"?"Bo3":""))===st.bo)&&(!st.ora||fascia(e)===st.ora)
 &&(!st.fee||(st.fee==="free"?e.fee===0:e.fee>0))&&(!st.big||e.players==null||e.players>33)&&(!st.q||(e.name+" "+(e.org||"")+" "+(e.where||"")+" "+(e.type||"")+" "+(e.reg||"")).toLowerCase().indexOf(st.q)>-1)
 
@@ -1001,7 +1038,7 @@ try{ROMAF=ROMAF||new Intl.DateTimeFormat("en-US",{timeZone:"Europe/Rome",hourCyc
 var q={};ROMAF.formatToParts(new Date(g)).forEach(function(x){q[x.type]=+x.value});var w=Date.UTC(q.year,q.month-1,q.day,q.hour%24,q.minute);return new Date(g-(w-g)).getHours()}catch(x){return +b[0]}}
 function fascia(e){var h=oraLocale(e);return h<0?"":h<6?"n":h<12?"m":h<18?"p":"s"}
 [["f-mode","mode"],["f-prize","prize"]].forEach(function(p){
-$(p[0]).addEventListener("click",function(ev){var b=ev.target.closest("button");if(!b)return;if(p[1]==="mode"){if(st.mode==="news"&&b.dataset.v!=="news")amVisto();if(ev.isTrusted&&b.dataset.v==="news"&&st.mode!=="news")NV="loc";BK=false;try{sessionStorage.setItem("vgc-last-mode",b.dataset.v)}catch(e){}}st[p[1]]=b.dataset.v;
+$(p[0]).addEventListener("click",function(ev){var b=ev.target.closest("button");if(!b||b.id==="dk-bk")return;if(p[1]==="mode"){if(st.mode==="news"&&b.dataset.v!=="news")amVisto();if(ev.isTrusted&&b.dataset.v==="news"&&st.mode!=="news")NV="loc";BK=false;try{sessionStorage.setItem("vgc-last-mode",b.dataset.v)}catch(e){}}st[p[1]]=b.dataset.v;
 this.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});render()})});
 [["f-fee","fee"],["f-bo","bo"],["f-reg","reg"],["f-ora","ora"]].forEach(function(p){
 $(p[0]).addEventListener("change",function(){st[p[1]]=this.value;fltOn();render()})});
@@ -1229,7 +1266,7 @@ function goHash(){var m=location.hash.match(/^#e=([0-9a-z]+)$/);if(!m)return;var
 var ios=/iphone|ipad/i.test(navigator.userAgent),stand=(window.matchMedia&&window.matchMedia("(display-mode: standalone)").matches)||navigator.standalone;
 var inst=stand?"":(DEFER?' <button class="btn main" type="button" data-inst="1">Installa l\'app</button>':(ios?' <span class="meta">Per installare l\'app: tocca Condividi e poi "Aggiungi alla schermata Home".</span>':""));
 var b=$("sbar");b.hidden=false;
-if(ev){$("q").value=ev.name;st.q=ev.name.toLowerCase();st.mode="all";render();b.innerHTML='<b>Torneo condiviso</b> <button class="btn" type="button" data-sall="1">Mostra tutti</button>'+inst}
+if(ev){$("q").value=ev.name;st.q=ev.name.toLowerCase();st.mode="all";BK=false;st.prize="all";[].forEach.call(document.querySelectorAll("#f-prize [data-v]"),function(b){b.setAttribute("aria-pressed",String(b.dataset.v==="all"))});render();b.innerHTML='<b>Torneo condiviso</b> <button class="btn" type="button" data-sall="1">Mostra tutti</button>'+inst}
 else if(EVENTS.length){b.innerHTML='<b>Questo torneo non è più in elenco.</b> <button class="btn" type="button" data-sall="1">Mostra tutti</button>'+inst}
 else{b.hidden=true;return}
 window.scrollTo(0,0)}
@@ -1371,10 +1408,10 @@ function lvBrilla(){if(!NXL.run.length)return;try{if(sessionStorage.getItem("vgc
 document.addEventListener("click",function(ev){var a=ev.target.closest&&ev.target.closest("#nxt");if(!a)return;var h=a.getAttribute("href")||"";if(h.indexOf("#e=")!==0)return;ev.preventDefault();
 var u=a.getAttribute("data-url");if(!u)return;function trova(){var x=null;[].forEach.call(document.querySelectorAll("#list li"),function(li){var l=li.querySelector("h2 a");if(!x&&l&&l.getAttribute("href")===u)x=li});return x}
 if(CAL.on){var fe=null;EVENTS.forEach(function(e){if(e.url===u)fe=e});if(fe&&fe.date&&!inDay(fe,CAL.day)){var dd=new Date(fe.date+"T12:00:00");CAL.y=dd.getFullYear();CAL.m=dd.getMonth();CAL.day=fe.date;render()}}
-var li=trova();if(!li){var bt=document.querySelector('[data-v="all"][aria-pressed]');st.q="";$("q").value="";st.mode="all";[].forEach.call(document.querySelectorAll(".pill [data-v]"),function(b){b.setAttribute("aria-pressed",String(b.getAttribute("data-v")==="all"))});render();li=trova()}
+var li=trova();if(!li){var bt=document.querySelector('[data-v="all"][aria-pressed]');st.q="";$("q").value="";st.mode="all";st.prize="all";[].forEach.call(document.querySelectorAll("#f-prize [data-v]"),function(b){b.setAttribute("aria-pressed",String(b.dataset.v==="all"))});[].forEach.call(document.querySelectorAll(".pill [data-v]"),function(b){b.setAttribute("aria-pressed",String(b.getAttribute("data-v")==="all"))});render();li=trova()}
 if(!li){location.hash=h;goHash();return}var vai=function(){if(li.isConnected)li.scrollIntoView({block:"center"})};vai();setTimeout(vai,300);setTimeout(vai,900);li.classList.remove("nxhl");void li.offsetWidth;li.classList.add("nxhl")});
 setInterval(function(){if(!document.hidden&&EVENTS.length)nxtGo()},3e5);
-fetch("events.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){EVENTS=d.events||[];if(d.updated)$("upd").textContent="Aggiornato il "+new Date(d.updated).toLocaleString(LCL);setup();render();goHash();nxtGo()}).catch(function(){$("upd").textContent="Elenco non disponibile: events.json non trovato."});
+fetch("events.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){EVENTS=d.events||[];if(d.updated){$("upd").textContent="Aggiornato il "+new Date(d.updated).toLocaleString(LCL);try{UPDT=new Date(d.updated).toLocaleString(LCL,{day:"numeric",month:"numeric",hour:"2-digit",minute:"2-digit"})}catch(x){UPDT=""}}setup();render();goHash();nxtGo()}).catch(function(){$("upd").textContent="Elenco non disponibile: events.json non trovato."});
 fetch("news.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
 if(d.types)Object.keys(d.types).forEach(function(k){MT[k]=d.types[k]});
 if(d.news&&d.news.length)NEWS=d.news;if(d.bp&&d.bp.length)BP=d.bp;if(d.ita)ITA=d.ita;render()}).catch(function(){});
@@ -1440,7 +1477,7 @@ if(Object.keys(lkGet(LKP,{})).length)setTimeout(lkFlush,5000);
 fetch("annunci.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){ANN=annMerge(d&&d.annunci);render();annApri()}).catch(function(){});
 /* Link dalle notifiche: #annuncio-ID apre Info con quella tendina aperta; #locali apre la sezione Locali */
 var ANNGO=null;
-var DLINK={italiani:["news","it"],grandi:["news","big"],best:["news","best"],locali:["news","loc"],info:["all"],tutti:["all"],online:["online"],regionali:["regional"]};
+var DLINK={italiani:["news","it"],grandi:["news","big"],best:["news","best"],locali:["news","loc"],info:["all"],tutti:["all"],online:["all"],regionali:["regional"]};
 /* #cpbar apre la CP bar (link del widget) */
 function annGo(){if(location.hash==="#cpbar"){try{history.replaceState(history.state,"",location.pathname+location.search)}catch(e){}(function t(n){if(typeof window.cpOpen==="function")window.cpOpen();else if(n<40)setTimeout(function(){t(n+1)},150)})(0);return}
 var h=location.hash,m=h.match(/^#annuncio-(\d+)$/),d=h.match(/^#([a-z]+)$/),v=h.match(/^#vr-([a-z0-9-]+)$/),lo=h.match(/^#locali-([a-z0-9]+)$/),sg=h.match(/^#stats-(vr|reg)(?:-([a-z0-9-]+))?$/),ca=h.match(/^#cal-(\d{4})-(\d{2})-(\d{2})$/),mode="news",wantBK=false;
@@ -1526,7 +1563,7 @@ if(MENUO){menuClose();return}
 if(CP.open){cpClose();return}
 if(CALC.open){if(CALC.sheet){try{$("calcfr").contentWindow.postMessage({calcBack:1},CTO)}catch(e){calcClose()}}else calcClose();return}
 var p=$("np");if(p&&!p.hidden){p.hidden=true;return}
-if(BK){var b=document.querySelector("[data-bk]");if(b)b.click();return}
+if(BK){BK=false;render();return}
 if(st.mode==="vgcs"&&window.VGCS&&VGCS.back&&VGCS.back())return;
 if(st.mode==="news"&&NV!=="loc"){var n=document.querySelector('[data-nv="loc"]');if(n)n.click();else{NV="loc";render()}try{window.scrollTo(0,0)}catch(e){}return}
 if(st.mode!=="news"&&st.mode!=="vgcs"&&!CAL.on){var l=document.querySelector('#f-view [data-vw="cal"]');if(l){l.click();try{window.scrollTo(0,0)}catch(e){}return}}
