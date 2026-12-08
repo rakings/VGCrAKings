@@ -612,6 +612,10 @@ body.sz-bk #list>li{border-color:rgba(61,220,132,.55)!important;box-shadow:0 0 1
 body.sz-news #list>li{border-color:rgba(125,211,252,.6)!important;box-shadow:0 0 16px rgba(125,211,252,.15)!important}
 body.sz-vgcs .vg-box,body.sz-vgcs .vg-ev,body.sz-vgcs .vg-team,body.sz-vgcs .vg-card,body.sz-vgcs #list>li{border-color:rgba(255,45,61,.6)!important;box-shadow:0 0 16px rgba(255,45,61,.15)!important}
 @media (prefers-reduced-motion:reduce){#sezt .zbadge.live{animation:none}}
+
+/* bollino inizio torneo */
+.tag.t-sb{background:#ffd21f;color:#1a1200;font-weight:800;border-color:#ffd21f}
+.tag.t-sb.done{background:transparent;color:var(--mute);border:1px solid var(--line);font-weight:700}
 </style>
 <link rel="stylesheet" href="vgcstats.css?v=20261102n">
 </head>
@@ -1067,7 +1071,7 @@ var t=(e.mode==="online"?'<span class="tag t-online">Online</span>':'<span class
 (e.cash===true?'<span class="tag t-money"><span>Torneo con premi</span>'+(premioOk(e.prize)?": "+esc(e.prize):"")+'</span>':'<span class="tag t-none">For Fun</span>')+
 (e.fee==null||(e.fee&&playV()&&conPremi(e))?'':'<span class="tag t-none">'+(e.fee?"Iscrizione "+String(e.fee).replace(".",",")+" "+(e.cur||"€")+(e.feeNote?" "+esc(e.feeNote):""):"Gratis")+'</span>')+
 (e.reg||e.bo?'<span class="tag t-none">'+[e.reg?"Reg. "+esc(e.reg):"",e.bo?esc(e.bo):""].filter(Boolean).join(" · ")+'</span>':"");
-var lid=rLive(e),lh=lid?"#stats-reg-"+lid:"";if(lid)t='<a class="lv lvl" href="'+lh+'">LIVE</a>'+t;
+var lid=rLive(e),lh=lid?"#stats-reg-"+lid:"";if(lid)t='<a class="lv lvl" href="'+lh+'">LIVE</a>'+t;else t=sbadge(e)+t;
 var title=lid?'<a href="'+lh+'">'+esc(e.name)+'</a>':playV()&&conPremi(e)?esc(e.name):e.url?'<a href="'+esc(e.url)+'" target="_blank" rel="noopener">'+esc(e.name)+'</a>':esc(e.name);
 return '<li class="'+e.mode+(e.org==="Victory Road"?" vr":"")+(e.cash===true&&e.mode==="online"&&e.org!=="Victory Road"&&e.type!=="Global Challenge"?" cash":"")+(e.type==="Global Challenge"?" gc":e.mode==="regional"?(e.type==="Special Event"?" sp":e.type==="Internazionale"?" int":e.type==="Mondiale"?" ww":" rg"):"")+'">'+'<div class="head"><h2>'+title+'</h2>'+fol(e)+'</div><p class="meta">'+esc(e.org)+' · '+(e.date?fmt(e.date)+(e.end?" – "+fmt(e.end):"")+(e.time?", ore "+e.time:""):(e.type==="Global Challenge"?"date da annunciare":"nei prossimi 7 giorni, data su Limitless"))+(e.mode==="regional"&&e.where?" · "+esc(e.where):"")+'</p><div class="tags">'+t+'</div>'+(e.mode==="regional"?playV()?rsch(e):'<p class="meta" style="margin:8px 0 0">'+(e.regCloseAt&&rtm(e.regCloseAt)?"Iscrizioni fino a "+esc(rtm(e.regCloseAt)):e.regClose?"Iscrizioni fino al "+fmt(e.regClose):"Iscrizioni: controlla sul link ufficiale")+(e.price?" · "+esc(e.price):"")+'</p>'+rsch(e):'')+rem(e)+cal(e)+(lid?'<div class="act"><a class="btn main lvb" href="'+lh+'"><span class="lv">LIVE</span>In diretta su <b>VGC Stats &amp; Live</b> ›</a></div>':playV()&&conPremi(e)?pgBtn(e):e.signup?'<div class="act"><a class="btn main" href="'+esc(e.signup)+'" target="_blank" rel="noopener">'+(e.signupLabel||"Iscriviti su Battlefy")+'</a></div>':'')+'</li>'}).join("")}
 /* VERSIONE DEL PLAY STORE (2026-11-30): l'app scaricata da Google Play (src=play) non invita a iscriversi ai tornei con premi
@@ -1113,6 +1117,11 @@ var ROMAF=null;
 function oraLocale(e){if(!e.date||!e.time)return -1;var a=e.date.split("-"),b=e.time.split(":"),g=Date.UTC(+a[0],a[1]-1,+a[2],+b[0],+b[1]);
 try{ROMAF=ROMAF||new Intl.DateTimeFormat("en-US",{timeZone:"Europe/Rome",hourCycle:"h23",year:"numeric",month:"numeric",day:"numeric",hour:"numeric",minute:"numeric"});
 var q={};ROMAF.formatToParts(new Date(g)).forEach(function(x){q[x.type]=+x.value});var w=Date.UTC(q.year,q.month-1,q.day,q.hour%24,q.minute);return new Date(g-(w-g)).getHours()}catch(x){return +b[0]}}
+/* bollino sulle schede: "Inizia tra…" nelle 3 ore prima, poi "Iniziato" finché il torneo resta in lista. Calcolato sul telefono dall'ora di inizio (ora italiana). */
+function startMs(e){if(!e.date||!e.time||e.end)return 0;var a=e.date.split("-"),b=e.time.split(":"),g=Date.UTC(+a[0],a[1]-1,+a[2],+b[0],+b[1]);try{ROMAF=ROMAF||new Intl.DateTimeFormat("en-US",{timeZone:"Europe/Rome",hourCycle:"h23",year:"numeric",month:"numeric",day:"numeric",hour:"numeric",minute:"numeric"});var q={};ROMAF.formatToParts(new Date(g)).forEach(function(x){q[x.type]=+x.value});var w=Date.UTC(q.year,q.month-1,q.day,q.hour%24,q.minute);return g-(w-g)}catch(x){return 0}}
+function sbTxt(ms){var d=ms-Date.now();if(d<=0)return trStr("Iniziato");if(d>3*36e5)return "";var m=Math.ceil(d/6e4),h=Math.floor(m/60);return trStr("Inizia tra")+" "+(h?h+" h"+(m%60?" "+(m%60)+" min":""):m+" min")}
+function sbadge(e){var ms=startMs(e);if(!ms||ms-Date.now()>24*36e5)return "";var tx=sbTxt(ms);return '<span class="tag t-sb'+(ms<=Date.now()?" done":"")+'" data-st="'+ms+'"'+(tx?"":" hidden")+'>'+esc(tx)+'</span>'}
+setInterval(function(){[].forEach.call(document.querySelectorAll("[data-st]"),function(x){var ms=+x.getAttribute("data-st"),tx=sbTxt(ms);x.hidden=!tx;if(tx&&x.textContent!==tx)x.textContent=tx;x.classList.toggle("done",ms<=Date.now())})},30000);
 function fascia(e){var h=oraLocale(e);return h<0?"":"h"+Math.floor(h/3)}
 [["f-mode","mode"],["f-prize","prize"]].forEach(function(p){
 $(p[0]).addEventListener("click",function(ev){var b=ev.target.closest("button");if(!b||b.id==="dk-bk")return;if(p[1]==="mode"){if(st.mode==="news"&&b.dataset.v!=="news")amVisto();if(ev.isTrusted&&b.dataset.v==="news"&&st.mode!=="news")NV="loc";BK=false;try{sessionStorage.setItem("vgc-last-mode",b.dataset.v)}catch(e){}}st[p[1]]=b.dataset.v;
@@ -1359,7 +1368,7 @@ var MESI_IT=["gennaio","febbraio","marzo","aprile","maggio","giugno","luglio","a
 function langIdx(){for(var i=1;i<LANGS.length;i++)if(LANGS[i][0]===LANG)return i-1;return -1}
 function cap1(s){return s.charAt(0).toUpperCase()+s.slice(1)}
 function esc2(s){return s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")}
-function loadTr(cb){if(EXK.length>0){cb();return}var sc=document.createElement('script');sc.src='i18n-data.js?v=20261208c';sc.onload=cb;document.head.appendChild(sc)}
+function loadTr(cb){if(EXK.length>0){cb();return}var sc=document.createElement('script');sc.src='i18n-data.js?v=20261209a';sc.onload=cb;document.head.appendChild(sc)}
 function buildTr(){EXM={};PHL=[];var i=langIdx();if(i<0)return;
 EXK.forEach(function(k,j){EXM[k]=EXV[j][i]});TYM={};Object.keys(TYPE).forEach(function(k){TYM[k]=Array.isArray(TYPE[k])?TYPE[k][i]:TYPE[k]});PHK.forEach(function(k,j){PHL.push([k,PHV[j][i]])});PHL.sort(function(a,b){return b[0].length-a[0].length});
 var cn=Object.keys(CTRY).sort(function(a,b){return b.length-a.length}).map(esc2).join("|");CTRX=new RegExp("(^|[^A-Za-zÀ-ÿ])("+cn+")(?![A-Za-zÀ-ÿ])","g");
