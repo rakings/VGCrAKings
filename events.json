@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:33:01+00:00",
+ "updated": "2026-12-08T15:33:26+00:00",
  "events": [
   {
    "name": "Chaos League Sunday Slam #122",
@@ -98,18 +98,18 @@
    "reg_letto": true
   },
   {
-   "name": "VGC UmbreNews 08.12.2026 #43 - Champion",
+   "name": "VGC UmbreNews 08.12.2026 #43 - Champion M-D",
    "org": "UmbreNews",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
    "cash": null,
    "prize": "",
-   "reg": null,
+   "reg": "M-D",
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "17:30",
-   "players": 22,
+   "players": 30,
    "url": "https://play.limitlesstcg.com/tournament/6b0fd34ae0b5cca158bc208b/details",
    "reg_letto": true
   },
@@ -125,7 +125,7 @@
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "19:00",
-   "players": 80,
+   "players": 104,
    "url": "https://play.limitlesstcg.com/tournament/6b060f48ada8eea1c94d1fd8/details",
    "reg_letto": true
   },
@@ -141,7 +141,7 @@
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "19:30",
-   "players": 21,
+   "players": 25,
    "url": "https://play.limitlesstcg.com/tournament/6b10b1b2ada8eea1c94d7d1d/details",
    "reg_letto": true
   },
@@ -157,7 +157,7 @@
    "bo": "Bo3",
    "date": "2026-12-09",
    "time": "00:00",
-   "players": 5,
+   "players": 6,
    "url": "https://play.limitlesstcg.com/tournament/6b14249b7af758ea4ced0e61/details",
    "reg_letto": true
   },
@@ -173,7 +173,7 @@
    "bo": "Bo3",
    "date": "2026-12-09",
    "time": "02:00",
-   "players": 7,
+   "players": 9,
    "url": "https://play.limitlesstcg.com/tournament/6b17385210f9412be58b825a/details",
    "reg_letto": true
   },
@@ -205,7 +205,7 @@
    "bo": "Bo3",
    "date": "2026-12-09",
    "time": "19:00",
-   "players": 35,
+   "players": 39,
    "url": "https://play.limitlesstcg.com/tournament/6afff366ada8eea1c94ce8ca/details",
    "reg_letto": true
   },
@@ -221,7 +221,7 @@
    "bo": "Bo3",
    "date": "2026-12-10",
    "time": "00:00",
-   "players": 47,
+   "players": 48,
    "url": "https://play.limitlesstcg.com/tournament/6b0cd4e8e0b5cca158bc07f1/details",
    "reg_letto": true
   },
@@ -269,7 +269,7 @@
    "bo": "Bo3",
    "date": "2026-12-10",
    "time": "02:00",
-   "players": 23,
+   "players": 27,
    "url": "https://play.limitlesstcg.com/tournament/6b17575f13afd1a674546770/details",
    "reg_letto": true
   },
@@ -317,7 +317,7 @@
    "bo": null,
    "date": "2026-12-10",
    "time": "19:30",
-   "players": 13,
+   "players": 14,
    "url": "https://play.limitlesstcg.com/tournament/6aeb39360c463890f304b1c9/details",
    "reg_letto": true
   },
@@ -403,6 +403,22 @@
    "bo_letto": true
   },
   {
+   "name": "Champions Collective #20",
+   "org": "Champions Collective FR",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b17167113afd1a674546378/details",
+   "reg_letto": true
+  },
+  {
    "name": "Friday Fight Night 85! $50 Prize & Team Report M-D",
    "org": "Team Rainbow Gaming",
    "mode": "online",
@@ -414,7 +430,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "00:00",
-   "players": 29,
+   "players": 30,
    "url": "https://play.limitlesstcg.com/tournament/6b13bbc875e96b8a5f61fa96/details",
    "reg_letto": true
   },
@@ -462,7 +478,7 @@
    "bo": null,
    "date": "2026-12-12",
    "time": "10:00",
-   "players": 155,
+   "players": 159,
    "url": "https://play.limitlesstcg.com/tournament/6af9f938b2fccaf0272d3610/details",
    "reg_letto": true
   },
@@ -478,7 +494,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "16:00",
-   "players": 33,
+   "players": 34,
    "url": "https://play.limitlesstcg.com/tournament/6b171d6613afd1a6745463e2/details",
    "reg_letto": true
   },
@@ -494,7 +510,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "18:00",
-   "players": 0,
+   "players": 1,
    "url": "https://play.limitlesstcg.com/tournament/6b17408710f9412be58b8300/details",
    "reg_letto": true
   },
@@ -606,7 +622,7 @@
    "bo": "Bo3",
    "date": "2026-12-13",
    "time": "12:00",
-   "players": 7,
+   "players": 8,
    "url": "https://play.limitlesstcg.com/tournament/6b157d0a7af758ea4ced1b3f/details",
    "reg_letto": true
   },
@@ -622,7 +638,7 @@
    "bo": "Bo3",
    "date": "2026-12-13",
    "time": "14:00",
-   "players": 2,
+   "players": 3,
    "url": "https://play.limitlesstcg.com/tournament/6b16324a10f9412be58b7a34/details",
    "reg_letto": true
   },
@@ -702,7 +718,7 @@
    "bo": "Bo3",
    "date": "2026-12-14",
    "time": "03:00",
-   "players": 3,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b15c83b13afd1a674545adb/details",
    "reg_letto": true
   },
@@ -932,6 +948,22 @@
    "bo_letto": true
   },
   {
+   "name": "Champions Collective #21",
+   "org": "Champions Collective FR",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b180d6110f9412be58b899a/details",
+   "reg_letto": true
+  },
+  {
    "name": "Mamoswine Online 12-18-26",
    "org": "MinnDak VGC",
    "mode": "online",
@@ -1108,6 +1140,22 @@
    "reg_letto": true
   },
   {
+   "name": "Champions Collective #22",
+   "org": "Champions Collective FR",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-21",
+   "time": "18:30",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b180e3113afd1a674546bc6/details",
+   "reg_letto": true
+  },
+  {
    "name": "RookideeVGC Qualifier| Prize Shiny Incineroar",
    "org": "RookideeVGC",
    "mode": "online",
@@ -1172,22 +1220,6 @@
    "reg_letto": true
   },
   {
-   "name": "RookideeVGC Qualifier| Prize Shiny TBD",
-   "org": "RookideeVGC",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": null,
-   "date": "2026-12-26",
-   "time": "18:00",
-   "players": 1,
-   "url": "https://play.limitlesstcg.com/tournament/6b051320ada8eea1c94d1967/details",
-   "reg_letto": true
-  },
-  {
    "name": "Make-A-Wish Team Tour",
    "org": "WonderWorld",
    "mode": "online",
@@ -1201,6 +1233,22 @@
    "time": "18:00",
    "players": 161,
    "url": "https://play.limitlesstcg.com/tournament/6a7d22852b308b6067b52844/details",
+   "reg_letto": true
+  },
+  {
+   "name": "RookideeVGC Qualifier| Prize Shiny TBD",
+   "org": "RookideeVGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": null,
+   "date": "2026-12-26",
+   "time": "18:00",
+   "players": 1,
+   "url": "https://play.limitlesstcg.com/tournament/6b051320ada8eea1c94d1967/details",
    "reg_letto": true
   },
   {
@@ -1220,6 +1268,22 @@
    "reg_letto": true
   },
   {
+   "name": "Champions Collective #23",
+   "org": "Champions Collective FR",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-28",
+   "time": "18:30",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b180e8910f9412be58b89a1/details",
+   "reg_letto": true
+  },
+  {
    "name": "RookideeVGC Qualifier| Prize Shiny TBD",
    "org": "RookideeVGC",
    "mode": "online",
@@ -1233,6 +1297,22 @@
    "time": "23:00",
    "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6ac16f1d245696afb351590d/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Champions Collective #24",
+   "org": "Champions Collective FR",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-29",
+   "time": "18:30",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b180f0a13afd1a674546bc8/details",
    "reg_letto": true
   },
   {
