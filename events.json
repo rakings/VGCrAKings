@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T10:32:48+00:00",
+ "updated": "2026-12-08T12:02:54+00:00",
  "events": [
   {
    "name": "Chaos League Sunday Slam #122",
@@ -76,9 +76,25 @@
    "reg": "M-D",
    "bo": "Bo3",
    "date": "2026-12-08",
-   "time": "13:00",
-   "players": 34,
+   "time": "13:30",
+   "players": 46,
    "url": "https://play.limitlesstcg.com/tournament/6b1210a3e0b5cca158bc3312/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Delhi Local tournament",
+   "org": "Mahir PokéVgc",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": "Bo1",
+   "date": "2026-12-08",
+   "time": "13:30",
+   "players": 2,
+   "url": "https://play.limitlesstcg.com/tournament/6b17ef1c13afd1a674546a87/details",
    "reg_letto": true
   },
   {
@@ -93,7 +109,7 @@
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "17:30",
-   "players": 16,
+   "players": 18,
    "url": "https://play.limitlesstcg.com/tournament/6b0fd34ae0b5cca158bc208b/details",
    "reg_letto": true
   },
@@ -109,7 +125,7 @@
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "19:00",
-   "players": 66,
+   "players": 74,
    "url": "https://play.limitlesstcg.com/tournament/6b060f48ada8eea1c94d1fd8/details",
    "reg_letto": true
   },
@@ -125,7 +141,7 @@
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "19:30",
-   "players": 16,
+   "players": 17,
    "url": "https://play.limitlesstcg.com/tournament/6b10b1b2ada8eea1c94d7d1d/details",
    "reg_letto": true
   },
@@ -141,7 +157,7 @@
    "bo": "Bo3",
    "date": "2026-12-09",
    "time": "00:00",
-   "players": 3,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b14249b7af758ea4ced0e61/details",
    "reg_letto": true
   },
@@ -157,7 +173,7 @@
    "bo": "Bo3",
    "date": "2026-12-09",
    "time": "02:00",
-   "players": 4,
+   "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6b17385210f9412be58b825a/details",
    "reg_letto": true
   },
@@ -189,7 +205,7 @@
    "bo": "Bo3",
    "date": "2026-12-09",
    "time": "19:00",
-   "players": 32,
+   "players": 33,
    "url": "https://play.limitlesstcg.com/tournament/6afff366ada8eea1c94ce8ca/details",
    "reg_letto": true
   },
@@ -207,6 +223,22 @@
    "time": "00:00",
    "players": 44,
    "url": "https://play.limitlesstcg.com/tournament/6b0cd4e8e0b5cca158bc07f1/details",
+   "reg_letto": true
+  },
+  {
+   "name": "🧊 Glacial Shadows • Interno #3 🧊",
+   "org": "TEAM GALAR",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": "Bo3",
+   "date": "2026-12-10",
+   "time": "01:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b17e88513afd1a674546a0e/details",
    "reg_letto": true
   },
   {
@@ -237,7 +269,7 @@
    "bo": "Bo3",
    "date": "2026-12-10",
    "time": "02:00",
-   "players": 22,
+   "players": 23,
    "url": "https://play.limitlesstcg.com/tournament/6b17575f13afd1a674546770/details",
    "reg_letto": true
   },
@@ -365,7 +397,7 @@
    "bo": "Bo3",
    "date": "2026-12-11",
    "time": "18:25",
-   "players": 12,
+   "players": 13,
    "url": "https://play.limitlesstcg.com/tournament/6ac969038a8383117e3e8160/details",
    "reg_letto": true,
    "bo_letto": true
@@ -414,7 +446,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "02:00",
-   "players": 5,
+   "players": 6,
    "url": "https://play.limitlesstcg.com/tournament/6b175cf213afd1a6745467a2/details",
    "reg_letto": true
   },
@@ -430,7 +462,7 @@
    "bo": null,
    "date": "2026-12-12",
    "time": "10:00",
-   "players": 151,
+   "players": 154,
    "url": "https://play.limitlesstcg.com/tournament/6af9f938b2fccaf0272d3610/details",
    "reg_letto": true
   },
@@ -499,22 +531,6 @@
    "reg_letto": true
   },
   {
-   "name": "Thavorian Trials 16 M-D",
-   "org": "Thavorian Skies",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-12",
-   "time": "22:00",
-   "players": 2,
-   "url": "https://play.limitlesstcg.com/tournament/6b133bfee0b5cca158bc3fbc/details",
-   "reg_letto": true
-  },
-  {
    "name": "Regulation U December Challenge",
    "org": "Regulation U Official",
    "mode": "online",
@@ -528,6 +544,22 @@
    "time": "22:00",
    "players": 1,
    "url": "https://play.limitlesstcg.com/tournament/6b103e39e0b5cca158bc22b0/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Thavorian Trials 16 M-D",
+   "org": "Thavorian Skies",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-12",
+   "time": "22:00",
+   "players": 2,
+   "url": "https://play.limitlesstcg.com/tournament/6b133bfee0b5cca158bc3fbc/details",
    "reg_letto": true
   },
   {
@@ -1135,7 +1167,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "16:30",
-   "players": 24,
+   "players": 25,
    "url": "https://play.limitlesstcg.com/tournament/6b0ce0d0ada8eea1c94d5d7d/details",
    "reg_letto": true
   },
