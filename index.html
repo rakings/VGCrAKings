@@ -1000,7 +1000,7 @@ var CAL={on:true,y:0,m:0,day:"",view:"days"};   /* predefinito: Calendario (a gi
 var MN=[],WD=[],WDL=[];
 function iso(y,m,d){return y+"-"+p2(m+1)+"-"+p2(d)}
 function inDay(e,d){return !!e.date&&e.date<=d&&d<=(e.end||e.date)}
-function dotCols(e){var c=[dotCol(e)];if(e.org==="Victory Road"||/victoryroad\.pro\/vr-/.test(e.url||""))c.push("var(--vr)");if(e.type==="Global Challenge")c.push("#fff");if(e.cash===true)c.push("var(--money)");return c}
+function dotCols(e){/* un torneo online con premi ha un solo pallino, quello dei premi; i regionali restano col loro colore */var c=[e.mode==="online"&&e.cash===true?"var(--money)":dotCol(e)];if(e.org==="Victory Road"||/victoryroad\.pro\/vr-/.test(e.url||""))c.push("var(--vr)");if(e.type==="Global Challenge")c.push("#fff");return c}
 function dotSt(c){return "background:"+c+((c==="#fff"||c==="#000")?";box-shadow:inset 0 0 0 1.5px var(--mute)":"")}
 function dotCol(e){return e.mode==="online"?"var(--online)":e.type==="Mondiale"?"#000":e.type==="Internazionale"?"var(--intl)":e.type==="Special Event"?"var(--coin)":"var(--amber)"}
 var UPDT="";function calInit(){var n=new Date();CAL.y=n.getFullYear();CAL.m=n.getMonth();CAL.day=iso(CAL.y,CAL.m,n.getDate())}calInit();
