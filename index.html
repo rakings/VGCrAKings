@@ -616,6 +616,17 @@ body.sz-vgcs .vg-box,body.sz-vgcs .vg-ev,body.sz-vgcs .vg-team,body.sz-vgcs .vg-
 /* bollino inizio torneo */
 .tag.t-sb{background:#ffd21f;color:#1a1200;font-weight:800;border-color:#ffd21f}
 .tag.t-sb.done{background:transparent;color:var(--mute);border:1px solid var(--line);font-weight:700}
+
+/* tocco finale delle sezioni: alone colorato in cima, pulsante attivo del colore della sezione, intestazione colorata */
+body.sz-bk{--sz:#3ddc84;--szr:61,220,132;--szf:linear-gradient(135deg,#3ddc84,#0f8a45)}
+body.sz-news{--sz:#7dd3fc;--szr:125,211,252;--szf:linear-gradient(135deg,#8fdcff,#2b93c4)}
+body.sz-vgcs{--sz:#ff2d3d;--szr:255,45,61;--szf:linear-gradient(135deg,#ff3b4e,#a10816)}
+body.sz-bk,body.sz-news,body.sz-vgcs{background-image:radial-gradient(130% 340px at 25% -40px,rgba(var(--szr),.30),rgba(var(--szr),.08) 55%,transparent 75%)!important;background-repeat:no-repeat!important}
+body.sz-bk #dk-bk[aria-pressed=true],body.sz-news #f-mode [data-v=news][aria-pressed=true],body.sz-vgcs #f-mode [data-v=vgcs][aria-pressed=true]{background:var(--szf)!important;box-shadow:0 6px 22px rgba(var(--szr),.45)!important}
+body.notop #count{text-transform:uppercase;font-size:.76rem!important;letter-spacing:.09em;font-weight:800;color:var(--sz,var(--mute))!important;display:flex!important;align-items:center;gap:10px;margin:14px 0 10px!important}
+body.notop #count .ch{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:75%}
+body.notop #count::after{content:"";flex:1;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--sz,var(--mute)),transparent)}
+body.notop #count:empty,body.sz-vgcs #count{display:none!important}
 </style>
 <link rel="stylesheet" href="vgcstats.css?v=20261102n">
 </head>
@@ -1052,12 +1063,14 @@ var ZF={"Bacheca":"Luckiest+Guy","Altopiano Blu":"Rampart+One","VGC Stats & Live
 function zExtra(nm){var z=document.getElementById("sezt");if(!z)return;var cb=document.body.classList;cb.toggle("sz-bk",nm==="Bacheca");cb.toggle("sz-news",nm==="Altopiano Blu");cb.toggle("sz-vgcs",nm==="VGC Stats & Live");
 var bd=z.querySelector(".zbadge"),t="",cl="";try{if(nm==="Bacheca"){var aa=annAttivi().slice().sort(function(a,b){return String(a.pub||"")<String(b.pub||"")?1:-1})[0];if(aa&&aa.pub){t=trStr("Ultimo annuncio:")+" "+new Date(aa.pub).toLocaleDateString(LCL,{day:"numeric",month:"short"});cl="g"}}else if(nm==="VGC Stats & Live"){if(NXL&&(NXL.v||NXL.r)){t="LIVE";cl="live"}else{var pk=nxtPick(),e=pk.r||pk.v;if(e){t=trStr("Prossimo:")+" "+nxtShort(e)+" · "+nxtDate(e);cl="r"}}}else if(nm==="Altopiano Blu"){if(LOC&&LOC.length){var l=LOC.slice().sort(function(a,b){return a.iso<b.iso?1:-1})[0];t=trStr("Ultimo locale:")+" "+l.c+" · "+new Date(l.iso+"T12:00:00").toLocaleDateString(LCL,{day:"numeric",month:"short"});cl="b"}}}catch(x){}
 if(bd.textContent!==t)bd.textContent=t;bd.className="zbadge "+cl;bd.hidden=!t;}
+/* intestazione colorata nelle sezioni senza parte alta */
+function cntHead(h){var c=$("count");if(!c||!h)return;c.innerHTML='<span class="ch">'+esc(trStr(h))+"</span>"}
 function dockSync(){var cb=document.body.classList;var zt=document.querySelector("#sezt b");if(zt){var nm=BK?"Bacheca":st.mode==="news"?"Altopiano Blu":st.mode==="vgcs"?"VGC Stats & Live":"";zExtra(nm);var tx=nm?trStr(nm):"";if(zt.getAttribute("data-t")!==tx){zFont(nm,tx);zt.setAttribute("data-k",nm);zt.setAttribute("data-t",tx);var h="",n=0;for(var ci=0;ci<tx.length;ci++){var ch=tx.charAt(ci);if(ch===" "){h+=" ";continue}h+='<span style="--i:'+n+'" class="'+(n++%2?"zd":"zl")+'">'+ch.replace(/&/,"&amp;").replace(/</,"&lt;")+"</span>"}zt.innerHTML=h;zt.style.setProperty("--zdur",(8+Math.floor(Math.random()*5))+"s");zt.classList.remove("zin");void zt.offsetWidth;zt.classList.add("zin")}}cb.toggle("notop",BK||st.mode==="news"||st.mode==="vgcs");cb.toggle("mreg",st.mode==="regional"&&!BK);[].forEach.call(document.querySelectorAll("#f-mode button"),function(x){x.setAttribute("aria-pressed",String(x.id==="dk-bk"?!!BK:(!BK&&x.dataset.v===st.mode)))})}
 var FLT=null;function render(){FLT=FLT||document.querySelector(".filters");if(FLT&&FLT.nextElementSibling!==$("upd"))$("upd").parentNode.insertBefore(FLT,$("upd")); var nw=st.mode==="news";$("upd").style.display="none";dockSync();$("count").style.display="";
 if(st.mode==="vgcs"){bkSync(true);document.querySelector(".filters").style.display="none";$("cal").innerHTML="";$("count").textContent="";$("count").style.display="none";$("list").innerHTML='<li class="vgcs-host" id="vgcs"></li>';vgcsOpen();return}
 bkSync(nw);
-if(BK){document.querySelector(".filters").style.display="none";$("cal").innerHTML="";$("count").textContent="Bacheca: annunci e regolamento";annSeen();bkSync(nw);$("list").innerHTML=(nw?segHtml():"")+infoHtml();return}
-document.querySelector(".filters").style.display=nw?"none":"";if(nw)$("cal").innerHTML="";if(nw){$("count").textContent=({all:"Tutto in un colpo d'occhio",big:"Grandi tornei: tocca un torneo per vedere le squadre",best:"Best Player: almeno una top 16 a un Regionale",loc:"Locali: risultati inviati dagli organizzatori",it:"Italiani in evidenza",rep:"Report: statistiche dalle partite vere dei tornei ufficiali",info:"Regolamento e punti"})[NV];$("list").innerHTML=segHtml()+newsView();return}
+if(BK){document.querySelector(".filters").style.display="none";$("cal").innerHTML="";$("count").textContent="Bacheca: annunci e regolamento";cntHead("Annunci e regolamento");annSeen();bkSync(nw);$("list").innerHTML=(nw?segHtml():"")+infoHtml();return}
+document.querySelector(".filters").style.display=nw?"none":"";if(nw)$("cal").innerHTML="";if(nw){$("count").textContent=({all:"Tutto in un colpo d'occhio",big:"Grandi tornei: tocca un torneo per vedere le squadre",best:"Best Player: almeno una top 16 a un Regionale",loc:"Locali: risultati inviati dagli organizzatori",it:"Italiani in evidenza",rep:"Report: statistiche dalle partite vere dei tornei ufficiali",info:"Regolamento e punti"})[NV];cntHead(({all:"Tutto in un colpo d'occhio",big:"Grandi tornei",best:"Best Player",loc:"Risultati dei locali",it:"Italiani in evidenza",rep:"Report",info:"Regolamento e punti"})[NV]);$("list").innerHTML=segHtml()+newsView();return}
 var ev=EVENTS.filter(function(e){
 return (st.mode==="all"?(st.prize==="all"||e.mode==="online"):(st.mode==="follow"?FOLL.indexOf(e.url)>-1:e.mode===st.mode))&&(st.prize==="all"||st.mode==="regional"||(st.prize==="cash"?e.cash===true:e.cash!==true))
 &&(!st.type||e.type===st.type)&&(!st.reg||e.reg===st.reg)&&(!st.bo||(e.bo||(e.mode==="regional"?"Bo3":""))===st.bo)&&(!st.ora||fascia(e)===st.ora)
@@ -1368,7 +1381,7 @@ var MESI_IT=["gennaio","febbraio","marzo","aprile","maggio","giugno","luglio","a
 function langIdx(){for(var i=1;i<LANGS.length;i++)if(LANGS[i][0]===LANG)return i-1;return -1}
 function cap1(s){return s.charAt(0).toUpperCase()+s.slice(1)}
 function esc2(s){return s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")}
-function loadTr(cb){if(EXK.length>0){cb();return}var sc=document.createElement('script');sc.src='i18n-data.js?v=20261209a';sc.onload=cb;document.head.appendChild(sc)}
+function loadTr(cb){if(EXK.length>0){cb();return}var sc=document.createElement('script');sc.src='i18n-data.js?v=20261209b';sc.onload=cb;document.head.appendChild(sc)}
 function buildTr(){EXM={};PHL=[];var i=langIdx();if(i<0)return;
 EXK.forEach(function(k,j){EXM[k]=EXV[j][i]});TYM={};Object.keys(TYPE).forEach(function(k){TYM[k]=Array.isArray(TYPE[k])?TYPE[k][i]:TYPE[k]});PHK.forEach(function(k,j){PHL.push([k,PHV[j][i]])});PHL.sort(function(a,b){return b[0].length-a[0].length});
 var cn=Object.keys(CTRY).sort(function(a,b){return b.length-a.length}).map(esc2).join("|");CTRX=new RegExp("(^|[^A-Za-zÀ-ÿ])("+cn+")(?![A-Za-zÀ-ÿ])","g");
