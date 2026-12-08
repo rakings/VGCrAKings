@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:03:15+00:00",
+ "updated": "2026-12-08T18:02:28+00:00",
  "events": [
   {
    "name": "Chaos League Sunday Slam #122",
@@ -82,22 +82,6 @@
    "reg_letto": true
   },
   {
-   "name": "[Shiny Rillaboom to 1st] The Grim Challenge #15",
-   "org": "The Grim Team",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": "Bo3",
-   "date": "2026-12-08",
-   "time": "11:00",
-   "players": 51,
-   "url": "https://play.limitlesstcg.com/tournament/6b16c9a913afd1a674545fdf/details",
-   "reg_letto": true
-  },
-  {
    "name": "˗ˋˏ❤︎ˎˊ˗ Pomelo Late Night Practice (M-D)",
    "org": "Pomelo",
    "mode": "online",
@@ -125,7 +109,7 @@
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "19:00",
-   "players": 127,
+   "players": 153,
    "url": "https://play.limitlesstcg.com/tournament/6b060f48ada8eea1c94d1fd8/details",
    "reg_letto": true
   },
@@ -141,7 +125,7 @@
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "19:30",
-   "players": 28,
+   "players": 38,
    "url": "https://play.limitlesstcg.com/tournament/6b10b1b2ada8eea1c94d7d1d/details",
    "reg_letto": true
   },
@@ -173,7 +157,7 @@
    "bo": "Bo3",
    "date": "2026-12-09",
    "time": "02:00",
-   "players": 12,
+   "players": 13,
    "url": "https://play.limitlesstcg.com/tournament/6b17385210f9412be58b825a/details",
    "reg_letto": true
   },
@@ -189,7 +173,7 @@
    "bo": "Bo3",
    "date": "2026-12-09",
    "time": "13:00",
-   "players": 14,
+   "players": 15,
    "url": "https://play.limitlesstcg.com/tournament/6b16302713afd1a674545dad/details",
    "reg_letto": true
   },
@@ -205,7 +189,7 @@
    "bo": "Bo3",
    "date": "2026-12-09",
    "time": "19:00",
-   "players": 40,
+   "players": 41,
    "url": "https://play.limitlesstcg.com/tournament/6afff366ada8eea1c94ce8ca/details",
    "reg_letto": true
   },
@@ -301,7 +285,7 @@
    "bo": "Bo3",
    "date": "2026-12-10",
    "time": "17:00",
-   "players": 7,
+   "players": 8,
    "url": "https://play.limitlesstcg.com/tournament/6b12bf94e0b5cca158bc3873/details",
    "reg_letto": true
   },
@@ -333,7 +317,7 @@
    "bo": null,
    "date": "2026-12-11",
    "time": "01:00",
-   "players": 9,
+   "players": 10,
    "url": "https://play.limitlesstcg.com/tournament/6ad8ed9a8a8383117e3f0bae/details",
    "reg_letto": true
   },
@@ -430,7 +414,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "00:00",
-   "players": 31,
+   "players": 35,
    "url": "https://play.limitlesstcg.com/tournament/6b13bbc875e96b8a5f61fa96/details",
    "reg_letto": true
   },
@@ -478,7 +462,7 @@
    "bo": null,
    "date": "2026-12-12",
    "time": "10:00",
-   "players": 161,
+   "players": 162,
    "url": "https://play.limitlesstcg.com/tournament/6af9f938b2fccaf0272d3610/details",
    "reg_letto": true
   },
@@ -494,7 +478,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "16:00",
-   "players": 35,
+   "players": 36,
    "url": "https://play.limitlesstcg.com/tournament/6b171d6613afd1a6745463e2/details",
    "reg_letto": true
   },
@@ -739,7 +723,7 @@
    "reg_letto": true
   },
   {
-   "name": "🎮 🍬 CARAMELO RARO #8 - Prize Shiny Heatran",
+   "name": "🎮 🍬 CARAMELO RARO #9 - Prize Shiny Heatran",
    "org": "Papuno - Caramelo Raro",
    "mode": "online",
    "type": "Torneo",
@@ -1135,7 +1119,7 @@
    "bo": "Bo3",
    "date": "2026-12-20",
    "time": "00:00",
-   "players": 4,
+   "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6b18311f13afd1a674546c75/details",
    "reg_letto": true
   },
@@ -1295,7 +1279,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "16:30",
-   "players": 24,
+   "players": 25,
    "url": "https://play.limitlesstcg.com/tournament/6b0ce0d0ada8eea1c94d5d7d/details",
    "reg_letto": true
   },
