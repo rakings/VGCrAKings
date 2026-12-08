@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T02:32:50+00:00",
+ "updated": "2026-12-08T05:33:07+00:00",
  "events": [
   {
    "name": "Chaos League Sunday Slam #122",
@@ -50,22 +50,6 @@
    "bo_letto": true
   },
   {
-   "name": "Amyverse VGC Champions Arena #22 ❤️ Cash Prize!",
-   "org": "The Amyverse",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": true,
-   "prize": "Cash",
-   "reg": "M-C",
-   "bo": "Bo3",
-   "date": "2026-12-07",
-   "time": "20:00",
-   "players": 108,
-   "url": "https://play.limitlesstcg.com/tournament/6b0e28fee0b5cca158bc15e7/details",
-   "reg_letto": true
-  },
-  {
    "name": "HOTG Online Series - Champions - S106",
    "org": "",
    "mode": "online",
@@ -82,24 +66,8 @@
    "bo_letto": true
   },
   {
-   "name": "The Drywalls Series #29",
-   "org": "The Drywalls Series",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-08",
-   "time": "00:30",
-   "players": 14,
-   "url": "https://play.limitlesstcg.com/tournament/6b15a32dc7486bd27a15f315/details",
-   "reg_letto": true
-  },
-  {
    "name": "Intimidators Champions Challenge #58 REG M-D",
-   "org": "INTIMIDATORS VGC",
+   "org": "",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
@@ -109,9 +77,9 @@
    "bo": "Bo1",
    "date": "2026-12-08",
    "time": "00:00",
-   "players": 33,
+   "players": 75,
    "url": "https://play.limitlesstcg.com/tournament/6b16086010f9412be58b77ef/details",
-   "reg_letto": true
+   "bo_letto": true
   },
   {
    "name": "˗ˋˏ❤︎ˎˊ˗ Pomelo Late Night Practice (M-D)",
@@ -130,6 +98,22 @@
    "reg_letto": true
   },
   {
+   "name": "The Drywalls Series #29",
+   "org": "The Drywalls Series",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-08",
+   "time": "00:30",
+   "players": 14,
+   "url": "https://play.limitlesstcg.com/tournament/6b15a32dc7486bd27a15f315/details",
+   "reg_letto": true
+  },
+  {
    "name": "[Shiny Rillaboom to 1st] The Grim Challenge #15",
    "org": "The Grim Team",
    "mode": "online",
@@ -141,7 +125,7 @@
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "11:00",
-   "players": 23,
+   "players": 30,
    "url": "https://play.limitlesstcg.com/tournament/6b16c9a913afd1a674545fdf/details",
    "reg_letto": true
   },
@@ -157,7 +141,7 @@
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "13:00",
-   "players": 25,
+   "players": 29,
    "url": "https://play.limitlesstcg.com/tournament/6b1210a3e0b5cca158bc3312/details",
    "reg_letto": true
   },
@@ -173,7 +157,7 @@
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "17:30",
-   "players": 12,
+   "players": 11,
    "url": "https://play.limitlesstcg.com/tournament/6b0fd34ae0b5cca158bc208b/details",
    "reg_letto": true
   },
@@ -189,7 +173,7 @@
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "19:00",
-   "players": 46,
+   "players": 54,
    "url": "https://play.limitlesstcg.com/tournament/6b060f48ada8eea1c94d1fd8/details",
    "reg_letto": true
   },
@@ -205,7 +189,7 @@
    "bo": "Bo3",
    "date": "2026-12-08",
    "time": "19:30",
-   "players": 13,
+   "players": 12,
    "url": "https://play.limitlesstcg.com/tournament/6b10b1b2ada8eea1c94d7d1d/details",
    "reg_letto": true
   },
@@ -253,7 +237,7 @@
    "bo": "Bo3",
    "date": "2026-12-09",
    "time": "13:00",
-   "players": 6,
+   "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6b16302713afd1a674545dad/details",
    "reg_letto": true
   },
@@ -269,7 +253,7 @@
    "bo": "Bo3",
    "date": "2026-12-09",
    "time": "19:00",
-   "players": 28,
+   "players": 30,
    "url": "https://play.limitlesstcg.com/tournament/6afff366ada8eea1c94ce8ca/details",
    "reg_letto": true
   },
@@ -285,7 +269,7 @@
    "bo": "Bo3",
    "date": "2026-12-10",
    "time": "00:00",
-   "players": 40,
+   "players": 41,
    "url": "https://play.limitlesstcg.com/tournament/6b0cd4e8e0b5cca158bc07f1/details",
    "reg_letto": true
   },
@@ -301,7 +285,7 @@
    "bo": null,
    "date": "2026-12-10",
    "time": "01:00",
-   "players": 4,
+   "players": 3,
    "url": "https://play.limitlesstcg.com/tournament/6b08770fada8eea1c94d32dd/details",
    "reg_letto": true
   },
@@ -317,7 +301,7 @@
    "bo": "Bo3",
    "date": "2026-12-10",
    "time": "02:00",
-   "players": 7,
+   "players": 13,
    "url": "https://play.limitlesstcg.com/tournament/6b17575f13afd1a674546770/details",
    "reg_letto": true
   },
@@ -381,7 +365,7 @@
    "bo": null,
    "date": "2026-12-11",
    "time": "01:00",
-   "players": 7,
+   "players": 9,
    "url": "https://play.limitlesstcg.com/tournament/6ad8ed9a8a8383117e3f0bae/details",
    "reg_letto": true
   },
@@ -413,24 +397,8 @@
    "bo": "Bo3",
    "date": "2026-12-11",
    "time": "13:00",
-   "players": 7,
+   "players": 9,
    "url": "https://play.limitlesstcg.com/tournament/6b14cfb775e96b8a5f6205b9/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Sky Pillar Weekly Competition - SS10 - W1",
-   "org": "Zorya Academy",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-11",
-   "time": "13:00",
-   "players": 30,
-   "url": "https://play.limitlesstcg.com/tournament/6b164f5410f9412be58b7af1/details",
    "reg_letto": true
   },
   {
@@ -478,7 +446,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "00:00",
-   "players": 25,
+   "players": 26,
    "url": "https://play.limitlesstcg.com/tournament/6b13bbc875e96b8a5f61fa96/details",
    "reg_letto": true
   },
@@ -510,7 +478,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "02:00",
-   "players": 2,
+   "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6b175cf213afd1a6745467a2/details",
    "reg_letto": true
   },
@@ -526,7 +494,7 @@
    "bo": null,
    "date": "2026-12-12",
    "time": "10:00",
-   "players": 142,
+   "players": 144,
    "url": "https://play.limitlesstcg.com/tournament/6af9f938b2fccaf0272d3610/details",
    "reg_letto": true
   },
@@ -542,7 +510,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "16:00",
-   "players": 28,
+   "players": 30,
    "url": "https://play.limitlesstcg.com/tournament/6b171d6613afd1a6745463e2/details",
    "reg_letto": true
   },
@@ -670,7 +638,7 @@
    "bo": "Bo3",
    "date": "2026-12-13",
    "time": "12:00",
-   "players": 6,
+   "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6b157d0a7af758ea4ced1b3f/details",
    "reg_letto": true
   },
@@ -803,7 +771,23 @@
    "reg_letto": true
   },
   {
-   "name": "RookideeVGC Qualifier| Prize Shiny TBD",
+   "name": "Amyverse VGC Champions Arena #23 ❤️ Cash Prize!",
+   "org": "The Amyverse",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "Cash",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-14",
+   "time": "20:00",
+   "players": 1,
+   "url": "https://play.limitlesstcg.com/tournament/6b1786df10f9412be58b870a/details",
+   "reg_letto": true
+  },
+  {
+   "name": "RookideeVGC Qualifier| Prize Shiny Annihilape",
    "org": "RookideeVGC",
    "mode": "online",
    "type": "Torneo",
@@ -814,7 +798,7 @@
    "bo": null,
    "date": "2026-12-14",
    "time": "23:00",
-   "players": 1,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6ac16ebf85920e4d25363472/details",
    "reg_letto": true
   },
@@ -1044,7 +1028,7 @@
    "reg_letto": true
   },
   {
-   "name": "RookideeVGC Qualifier| Prize Shiny TBD",
+   "name": "RookideeVGC Qualifier| Prize Shiny Archaludon",
    "org": "RookideeVGC",
    "mode": "online",
    "type": "Torneo",
@@ -1055,7 +1039,7 @@
    "bo": null,
    "date": "2026-12-19",
    "time": "18:00",
-   "players": 1,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b05129cada8eea1c94d1966/details",
    "reg_letto": true
   },
@@ -1156,7 +1140,7 @@
    "reg_letto": true
   },
   {
-   "name": "RookideeVGC Qualifier| Prize Shiny TBD",
+   "name": "RookideeVGC Qualifier| Prize Shiny Incineroar",
    "org": "RookideeVGC",
    "mode": "online",
    "type": "Torneo",
@@ -1215,7 +1199,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "16:30",
-   "players": 24,
+   "players": 25,
    "url": "https://play.limitlesstcg.com/tournament/6b0ce0d0ada8eea1c94d5d7d/details",
    "reg_letto": true
   },
@@ -1578,7 +1562,7 @@
    "bo": null,
    "date": "2027-01-23",
    "time": "18:00",
-   "players": 4,
+   "players": 6,
    "url": "https://play.limitlesstcg.com/tournament/6afbd74fb2fccaf0272d49e4/details",
    "reg_letto": true
   },
