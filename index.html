@@ -563,6 +563,15 @@ body.mreg #f-ord svg{display:inline-block!important;flex:none}
 #tut .tt-n{font-size:.78rem;opacity:.7;margin-right:auto}
 #tut .tt-s{background:none;border:0;color:var(--mute);font:inherit;font-weight:700;cursor:pointer;padding:6px 8px}
 #tut .tt-a{padding:8px 18px;margin:0}
+
+/* fondo pagina più pulito */
+li.loc.intro{padding-top:12px!important;padding-bottom:12px!important}
+li.loc.intro details{margin:0!important}
+li.loc.intro summary{min-height:0!important;padding-top:2px!important;padding-bottom:2px!important}
+details.legal .note{font-size:.84rem}
+.don{padding:12px 14px!important}
+.don p{font-size:.86rem!important;line-height:1.35!important;margin:0 0 8px!important}
+.don .btn{padding:7px 18px!important;font-size:.92rem!important}
 </style>
 <link rel="stylesheet" href="vgcstats.css?v=20261102n">
 </head>
@@ -623,8 +632,12 @@ body.mreg #f-ord svg{display:inline-block!important;flex:none}
 </form>
 </details>
 
-<p class="note">Tornei online da <a href="https://play.limitlesstcg.com/tournaments/?game=VGC" target="_blank" rel="noopener">Limitless</a> e <a href="https://victoryroad.pro/" target="_blank" rel="noopener">Victory Road</a>, aggiornati in automatico ogni 3 ore. Premio e regolamento sono ricavati dal titolo: se non c'è scritto, resta "non indicato". Data, ora e iscrizione sono sul link di ogni torneo. I Regionali vengono dai calendari ufficiali: controlla sempre date e iscrizioni sul link. Il banner "Eventi ufficiali" porta a Pokémon Event Locator but better, che mostra gli eventi dal vivo dal localizzatore ufficiale.</p>
-<p class="note" style="margin-top:8px;border-top:0;padding-top:0">rAKings VGC è un progetto di fan non ufficiale, non affiliato né approvato da Nintendo, Game Freak, Creatures o The Pokémon Company. Pokémon e i nomi dei Pokémon sono marchi dei rispettivi proprietari. <a href="privacy.html">Privacy</a> <span id="vgc-build" style="opacity:.55;font-size:.85em">· v20261115b</span></p>
+<details class="legal">
+<summary>Info e note legali</summary>
+<p class="note" style="border-top:0;margin-top:6px;padding-top:0">Tornei online da <a href="https://play.limitlesstcg.com/tournaments/?game=VGC" target="_blank" rel="noopener">Limitless</a> e <a href="https://victoryroad.pro/" target="_blank" rel="noopener">Victory Road</a>, aggiornati in automatico ogni 3 ore. Premio e regolamento sono ricavati dal titolo: se non c'è scritto, resta "non indicato". Data, ora e iscrizione sono sul link di ogni torneo. I Regionali vengono dai calendari ufficiali: controlla sempre date e iscrizioni sul link. Il banner "Eventi ufficiali" porta a Pokémon Event Locator but better, che mostra gli eventi dal vivo dal localizzatore ufficiale.</p>
+<p class="note" style="margin-top:8px;border-top:0;padding-top:0">rAKings VGC è un progetto di fan non ufficiale, non affiliato né approvato da Nintendo, Game Freak, Creatures o The Pokémon Company. Pokémon e i nomi dei Pokémon sono marchi dei rispettivi proprietari.</p>
+</details>
+<p class="note" style="margin-top:8px;border-top:0;padding-top:0;text-align:center"><a href="privacy.html">Privacy</a> <span id="vgc-build" style="opacity:.55;font-size:.85em">· v20261115b</span></p>
 <p class="note" id="xrow" hidden style="text-align:center;border-top:0;margin:14px 0 0;padding:0"><a class="btn main" id="x-a" href="#" target="_blank" rel="noopener" aria-label="rAKings VGC on X" style="text-decoration:none;display:inline-block">𝕏 @rAKingsVGC</a></p>
 <div class="don" id="don" hidden><p><b>Il sito è gratuito e senza pubblicità.</b><br>Se ti è utile puoi offrire un caffè per coprire i costi. È facoltativo e non sblocca nulla.</p><a class="btn main" id="don-a" href="#" target="_blank" rel="noopener">Offri un caffè</a></div>
 </main>
@@ -902,7 +915,7 @@ function formHtml(){return '<li class="nw frm"><details'+(FORMOPEN?' open':'')+'
 +'<p class="hint">La conferma serve solo se indichi dei nomi.</p><label class="chk"><input type="checkbox" id="l-ok"> Ho informato i giocatori maggiorenni citati che i risultati sono pubblici sul sito. Per i minorenni indico solo il soprannome o le iniziali.</label>'
 +'<button class="btn main" type="button" id="l-go">Prepara la scheda</button><label>Scheda da inviare<textarea id="l-out" readonly></textarea></label><button class="btn" type="button" id="l-copy">Copia il testo</button><a class="btn main" id="l-send" hidden>Invia per email</a><p class="hint" id="l-msg" aria-live="polite"></p></form></details></li>'}
 function lid(l){return eh([l.t,l.s,l.c,l.d].join("|"))}
-var LOCINFO='<li class="nw loc intro"><p class="meta" style="margin:0">Risultati dei tornei locali (Sfide e Coppe di Lega) inviati dagli organizzatori. Non sono risultati ufficiali: i punti campionato si riportano solo a Pok\u00e9mon. Per i maggiorenni si possono indicare nome e cognome; per i minorenni solo iniziali o soprannomi. Chi non vuole comparire pu\u00f2 chiedere di essere rimosso.</p></li>';
+var LOCINFO='<li class="nw loc intro"><details><summary><b>Come funzionano i risultati</b></summary><p class="meta" style="margin:8px 0 0">Risultati dei tornei locali (Sfide e Coppe di Lega) inviati dagli organizzatori. Non sono risultati ufficiali: i punti campionato si riportano solo a Pok\u00e9mon. Per i maggiorenni si possono indicare nome e cognome; per i minorenni solo iniziali o soprannomi. Chi non vuole comparire pu\u00f2 chiedere di essere rimosso.</p></details></li>';
 function locCards(){return (LOC.length?LOC.map(function(l){var id=lid(l);return '<li class="nw loc" data-lid="'+id+'"><details'+(id===LOCGO?' open':'')+'><summary><span class="lh">'+(l.real?'':'<span class="tag t-reg">Esempio</span> ')+'<span class="tag t-none">'+esc(l.t)+'</span> <b>'+esc(l.s)+' \u00b7 '+esc(l.c)+'</b></span><span class="meta lm">'+esc(l.d)+' \u00b7 '+l.n+' giocatori \u00b7 <span class="lvin">Vincitore: '+esc(l.top[0])+'</span></span>'+locSquadraVinc(l)+'<button class="shr lsh" type="button" data-shl="'+id+'" aria-label="Condividi questo locale" title="Condividi"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.6l6.8-4M8.6 13.4l6.8 4"/></svg></button></summary>'+l.top.map(function(n,i){var tm=l.tm&&l.tm[i],rt=l.rt&&l.rt[i],full=tm&&tm.some(function(s){return !s.x});return '<div class="row"><b>'+(i+1)+'\u00b0 \u00b7 '+(n?esc(n):'<i>Giocatore anonimo</i>')+'</b>'+(tm?'<div class="team">'+tm.map(monHtml).join("")+'</div>'+(full?'<details class="ots"><summary>Open Team Sheet</summary>'+sheetHtml(tm)+'</details>':''):'')+(rt?'<div class="rt">Rental team: <b>'+esc(rt)+'</b> <button class="btn" type="button" data-cpl="'+esc(rt)+'" data-lab="Copia codice">Copia codice</button></div>':'')+'</div>'}).join("")+'<p class="meta">Risultato inviato dall\'organizzatore</p></details></li>'}).join(""):'<li class="nw loc"><p class="meta" style="margin:0">Ancora nessun risultato inviato.</p></li>')+LOCINFO}
 /* scheda chiusa: squadra del vincitore (se l'organizzatore l'ha inviata), i 6 Pokemon su una sola riga */
 function locSquadraVinc(l){var tm=l.tm&&l.tm[0];if(!tm||!tm.length)return "";return '<span class="lwt">'+tm.map(function(m){return '<span class="lwm" title="'+esc(m.n||"")+'">'+phHtml(m.n||"")+'<b>'+esc(String(m.n||"?").replace(/-Mega(-[XYZ])?$/i,"").replace(/^(Vivillon|Basculegion|Floette)-.*/i,"$1"))+'</b></span>'}).join("")+'</span>'}
