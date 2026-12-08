@@ -531,10 +531,18 @@ body.mreg #f-ord svg{width:13px;height:13px}
 .frm>details:not([open])>summary b:before{content:"+ ";color:#ffd21f;font-weight:900}
 .frm>details{border:0!important;background:none!important;padding:0!important}
 
-/* intestazione compatta: titolo su una riga in alto, logo più piccolo */
+/* intestazione compatta: su telefono titolo su una riga in alto e logo più piccolo; su schermi larghi titolo sopra la descrizione, accanto al logo */
+@media (max-width:560px){
 .brand{flex-wrap:wrap;row-gap:6px;margin-top:0}
-.brand>.head{flex:0 0 100%;order:-1;margin:0!important;padding-right:58px!important;font-size:clamp(.92rem,4.4vw,1.25rem)!important;line-height:1.15;font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;display:block}
+.brand>.head{flex:0 0 100%;order:-1;margin:0!important;padding-right:58px!important;font-size:clamp(.92rem,4.4vw,1.25rem)!important;line-height:1.15;display:block;font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .brand .logo{width:min(36vw,150px)!important}
+}
+@media (min-width:561px){
+.brand{display:grid!important;grid-template-columns:auto 1fr;grid-template-areas:"l h" "l t";column-gap:22px;row-gap:4px;align-items:start}
+.brand>.lcol{grid-area:l}
+.brand>.head{grid-area:h;margin:0!important;padding-right:56px!important;align-self:end}
+.brand>.txt{grid-area:t}
+}
 #f-ord .ordl{display:none;font-size:.72rem;font-weight:700;margin-left:4px;white-space:nowrap}
 body.mreg #f-ord .ordl{display:inline}
 body.mreg #f-ord{width:auto!important;min-width:0!important;max-width:none!important;display:inline-flex!important;align-items:center;gap:3px;padding:3px 10px!important;flex:none!important}
@@ -544,6 +552,17 @@ body.mreg #f-ord svg{display:inline-block!important;flex:none}
 #f-view{padding:2px!important}
 #f-view button{padding-top:3px!important;padding-bottom:3px!important;min-height:0!important;line-height:1.15!important}
 #vrow{margin-top:0!important;margin-bottom:2px!important}
+
+/* tutorial */
+#tut{position:fixed;inset:0;z-index:99999}
+#tut .tt-hl{position:fixed;border-radius:18px;box-shadow:0 0 0 9999px rgba(8,2,4,.76),0 0 0 3px #ffd21f;transition:all .25s ease;pointer-events:none}
+#tut .tt-bx{position:fixed;background:var(--card);color:var(--ink);border:2px solid #ffd21f;border-radius:16px;padding:14px 16px;box-shadow:0 10px 30px rgba(0,0,0,.5);box-sizing:border-box}
+#tut .tt-h{display:block;font-size:1.05rem;margin-bottom:4px}
+#tut .tt-p{margin:0 0 12px;font-size:.92rem;line-height:1.35;color:var(--mute)}
+#tut .tt-r{display:flex;align-items:center;gap:8px}
+#tut .tt-n{font-size:.78rem;opacity:.7;margin-right:auto}
+#tut .tt-s{background:none;border:0;color:var(--mute);font:inherit;font-weight:700;cursor:pointer;padding:6px 8px}
+#tut .tt-a{padding:8px 18px;margin:0}
 </style>
 <link rel="stylesheet" href="vgcstats.css?v=20261102n">
 </head>
@@ -1633,5 +1652,23 @@ addEventListener("touchcancel",function(){act=false;pull=0;draw(0,true)},{passiv
 
 </script>
 <script>if("serviceWorker"in navigator){var swGo=function(){navigator.serviceWorker.getRegistration().then(function(r){if(!r)navigator.serviceWorker.register("sw.js").catch(function(){})}).catch(function(){})};if(typeof NOTIF_ON!=="undefined"&&NOTIF_ON&&NOTIF_ON!=="demo")window.addEventListener("load",function(){setTimeout(swGo,4000)});else swGo()}</script>
+<script>/* Tutorial alla prima apertura: illumina un pulsante alla volta. Si vede una volta sola (vgc-tut). */
+(function(){var TS=[["#gear", "Impostazioni", "Attiva le notifiche, cambia lingua e tema, e installa l'app."], ["#bell", "Notifiche ricevute", "Qui ritrovi tutte le notifiche che ti sono arrivate."], ["#f-mode [data-v=\"all\"],#f-mode [data-v=\"regional\"],#f-mode [data-v=\"follow\"]", "Online, Regionali e Seguiti", "Online mostra tutti i tornei: con i filtri scegli quelli con premi o For Fun. Regionali mostra solo i regionali e i grandi eventi. Seguiti è la sezione apposta per i tuoi tornei: qui compaiono solo quelli su cui hai toccato «+ Notifiche», e solo di quelli ricevi gli avvisi."], ["#menub", "Menu laterale", "Tocca la linguetta gialla per aprire il calcolatore danni e la classifica CP."], ["#f-mode [data-v=\"vgcs\"]", "VGC Stats & Live", "Classifiche, squadre e dirette dei tornei."], ["#f-mode [data-v=\"news\"]", "Altopiano Blu", "Tornei locali, grandi tornei, Best Player e Report."], ["#dk-bk", "Bacheca", "Annunci e novità. Il pallino rosso ti avvisa quando c'è qualcosa di nuovo."]],ov=null,hl,bx,i=0;
+function fine(){try{localStorage.setItem("vgc-tut","1")}catch(e){}if(ov){ov.remove();ov=null}}
+function show(){var s=TS[i],L=[].filter.call(document.querySelectorAll(s[0]),function(x){return x.getBoundingClientRect().width>0});if(!L.length){i++;if(i<TS.length)return show();return fine()}
+var r=L.reduce(function(a,x){var b=x.getBoundingClientRect();if(!a)return {left:b.left,top:b.top,right:b.right,bottom:b.bottom};return {left:Math.min(a.left,b.left),top:Math.min(a.top,b.top),right:Math.max(a.right,b.right),bottom:Math.max(a.bottom,b.bottom)}},null);r.width=r.right-r.left;r.height=r.bottom-r.top;var pd=6,vh=innerHeight,w=Math.min(320,innerWidth-24);
+hl.style.left=(r.left-pd)+"px";hl.style.top=(r.top-pd)+"px";hl.style.width=(r.width+pd*2)+"px";hl.style.height=(r.height+pd*2)+"px";
+bx.querySelector(".tt-h").textContent=s[1];bx.querySelector(".tt-p").textContent=s[2];bx.querySelector(".tt-n").textContent=(i+1)+" / "+TS.length;bx.querySelector("[data-tn]").textContent=i===TS.length-1?"Fine":"Avanti";
+bx.style.width=w+"px";bx.style.left=Math.max(12,Math.min(innerWidth-w-12,r.left+r.width/2-w/2))+"px";
+if(r.top>vh/2){bx.style.top="auto";bx.style.bottom=(vh-r.top+pd+12)+"px"}else{bx.style.bottom="auto";bx.style.top=(r.bottom+pd+12)+"px"}}
+window.tutStart=function(){if(ov)return;i=0;ov=document.createElement("div");ov.id="tut";
+ov.innerHTML='<div class="tt-hl"></div><div class="tt-bx" role="dialog" aria-live="polite"><b class="tt-h"></b><p class="tt-p"></p><div class="tt-r"><span class="tt-n"></span><button type="button" class="tt-s" data-ts="1">Salta</button><button type="button" class="btn main tt-a" data-tn="1">Avanti</button></div></div>';
+document.body.appendChild(ov);hl=ov.querySelector(".tt-hl");bx=ov.querySelector(".tt-bx");
+ov.addEventListener("click",function(e){if(e.target.closest("[data-ts]"))return fine();if(e.target.closest("[data-tn]")){i++;if(i>=TS.length)return fine();show()}});show()};
+addEventListener("resize",function(){if(ov)show()});
+function auto(){try{if(localStorage.getItem("vgc-tut"))return}catch(e){return}if(location.hash)return;try{if(window.self!==window.top)return}catch(e){return}
+setTimeout(function(){var np=document.getElementById("np");if(np&&!np.hidden)return;tutStart()},1800)}
+if(document.readyState==="complete")auto();else addEventListener("load",auto)})();
+</script>
 </body>
 </html>
