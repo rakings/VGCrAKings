@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:32:57+00:00",
+ "updated": "2026-12-09T17:03:22+00:00",
  "events": [
   {
    "name": "ValkrixVGC Rising Champions League #15",
@@ -45,7 +45,7 @@
    "bo": "Bo3",
    "date": "2026-12-09",
    "time": "19:00",
-   "players": 90,
+   "players": 110,
    "url": "https://play.limitlesstcg.com/tournament/6afff366ada8eea1c94ce8ca/details",
    "reg_letto": true
   },
@@ -61,7 +61,7 @@
    "bo": "Bo3",
    "date": "2026-12-10",
    "time": "00:00",
-   "players": 94,
+   "players": 105,
    "url": "https://play.limitlesstcg.com/tournament/6b0cd4e8e0b5cca158bc07f1/details",
    "reg_letto": true
   },
@@ -77,7 +77,7 @@
    "bo": "Bo3",
    "date": "2026-12-10",
    "time": "00:40",
-   "players": 9,
+   "players": 15,
    "url": "https://play.limitlesstcg.com/tournament/6b193fb413afd1a6745473df/details",
    "reg_letto": true
   },
@@ -125,7 +125,7 @@
    "bo": "Bo3",
    "date": "2026-12-10",
    "time": "02:00",
-   "players": 56,
+   "players": 59,
    "url": "https://play.limitlesstcg.com/tournament/6b17575f13afd1a674546770/details",
    "reg_letto": true
   },
@@ -141,7 +141,7 @@
    "bo": "Bo3",
    "date": "2026-12-10",
    "time": "10:00",
-   "players": 20,
+   "players": 21,
    "url": "https://play.limitlesstcg.com/tournament/6af7a126ee43ef7891473d15/details",
    "reg_letto": true
   },
@@ -173,7 +173,7 @@
    "bo": null,
    "date": "2026-12-10",
    "time": "19:30",
-   "players": 23,
+   "players": 25,
    "url": "https://play.limitlesstcg.com/tournament/6aeb39360c463890f304b1c9/details",
    "reg_letto": true
   },
@@ -189,7 +189,7 @@
    "bo": null,
    "date": "2026-12-11",
    "time": "01:00",
-   "players": 16,
+   "players": 17,
    "url": "https://play.limitlesstcg.com/tournament/6ad8ed9a8a8383117e3f0bae/details",
    "reg_letto": true
   },
@@ -237,7 +237,7 @@
    "bo": "Bo3",
    "date": "2026-12-11",
    "time": "14:00",
-   "players": 13,
+   "players": 14,
    "url": "https://play.limitlesstcg.com/tournament/6b15642b75e96b8a5f62092a/details",
    "reg_letto": true
   },
@@ -270,7 +270,7 @@
    "bo": "Bo3",
    "date": "2026-12-11",
    "time": "19:00",
-   "players": 10,
+   "players": 11,
    "url": "https://play.limitlesstcg.com/tournament/6b17167113afd1a674546378/details",
    "reg_letto": true
   },
@@ -286,7 +286,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "00:00",
-   "players": 45,
+   "players": 47,
    "url": "https://play.limitlesstcg.com/tournament/6b13bbc875e96b8a5f61fa96/details",
    "reg_letto": true
   },
@@ -318,7 +318,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "01:30",
-   "players": 2,
+   "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6b195fcc13afd1a6745474bb/details",
    "reg_letto": true
   },
@@ -350,7 +350,7 @@
    "bo": null,
    "date": "2026-12-12",
    "time": "10:00",
-   "players": 186,
+   "players": 191,
    "url": "https://play.limitlesstcg.com/tournament/6af9f938b2fccaf0272d3610/details",
    "reg_letto": true
   },
@@ -366,7 +366,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "16:00",
-   "players": 46,
+   "players": 48,
    "url": "https://play.limitlesstcg.com/tournament/6b171d6613afd1a6745463e2/details",
    "reg_letto": true
   },
@@ -430,7 +430,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "21:00",
-   "players": 4,
+   "players": 3,
    "url": "https://play.limitlesstcg.com/tournament/6b12e9f7e0b5cca158bc3b1d/details",
    "reg_letto": true
   },
@@ -510,7 +510,7 @@
    "bo": "Bo3",
    "date": "2026-12-13",
    "time": "12:00",
-   "players": 15,
+   "players": 16,
    "url": "https://play.limitlesstcg.com/tournament/6b157d0a7af758ea4ced1b3f/details",
    "reg_letto": true
   },
@@ -686,7 +686,7 @@
    "bo": "Bo3",
    "date": "2026-12-14",
    "time": "07:30",
-   "players": 35,
+   "players": 37,
    "url": "https://play.limitlesstcg.com/tournament/6b12ebf6ada8eea1c94d8f5e/details",
    "reg_letto": true
   },
@@ -1359,7 +1359,7 @@
    "bo": null,
    "date": "2026-12-29",
    "time": "19:00",
-   "players": 21,
+   "players": 22,
    "url": "https://play.limitlesstcg.com/tournament/6ae5c6ff0d00101b48bf3255/details",
    "reg_letto": true
   },
