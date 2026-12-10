@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:03:08+00:00",
+ "updated": "2026-12-10T13:33:24+00:00",
  "events": [
   {
    "name": "Hanta Cup #1",
@@ -45,7 +45,7 @@
    "bo": "Bo3",
    "date": "2026-12-10",
    "time": "17:00",
-   "players": 35,
+   "players": 40,
    "url": "https://play.limitlesstcg.com/tournament/6b12bf94e0b5cca158bc3873/details",
    "reg_letto": true
   },
@@ -61,7 +61,7 @@
    "bo": null,
    "date": "2026-12-10",
    "time": "19:30",
-   "players": 59,
+   "players": 64,
    "url": "https://play.limitlesstcg.com/tournament/6aeb39360c463890f304b1c9/details",
    "reg_letto": true
   },
@@ -93,7 +93,7 @@
    "bo": null,
    "date": "2026-12-11",
    "time": "01:00",
-   "players": 43,
+   "players": 45,
    "url": "https://play.limitlesstcg.com/tournament/6ad8ed9a8a8383117e3f0bae/details",
    "reg_letto": true
   },
@@ -141,7 +141,7 @@
    "bo": "Bo3",
    "date": "2026-12-11",
    "time": "14:00",
-   "players": 21,
+   "players": 24,
    "url": "https://play.limitlesstcg.com/tournament/6b15642b75e96b8a5f62092a/details",
    "reg_letto": true
   },
@@ -157,7 +157,7 @@
    "bo": "Bo3",
    "date": "2026-12-11",
    "time": "18:15",
-   "players": 20,
+   "players": 19,
    "url": "https://play.limitlesstcg.com/tournament/6ac969038a8383117e3e8160/details",
    "reg_letto": true,
    "bo_letto": true
@@ -190,7 +190,7 @@
    "bo": "Bo3",
    "date": "2026-12-11",
    "time": "21:00",
-   "players": 2,
+   "players": 3,
    "url": "https://play.limitlesstcg.com/tournament/6b19afd910f9412be58b94d1/details",
    "reg_letto": true
   },
@@ -270,7 +270,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "02:00",
-   "players": 11,
+   "players": 12,
    "url": "https://play.limitlesstcg.com/tournament/6b175cf213afd1a6745467a2/details",
    "reg_letto": true
   },
@@ -286,7 +286,7 @@
    "bo": null,
    "date": "2026-12-12",
    "time": "10:00",
-   "players": 217,
+   "players": 219,
    "url": "https://play.limitlesstcg.com/tournament/6af9f938b2fccaf0272d3610/details",
    "reg_letto": true
   },
@@ -302,7 +302,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "16:00",
-   "players": 52,
+   "players": 53,
    "url": "https://play.limitlesstcg.com/tournament/6b171d6613afd1a6745463e2/details",
    "reg_letto": true
   },
@@ -446,7 +446,7 @@
    "bo": "Bo3",
    "date": "2026-12-13",
    "time": "12:00",
-   "players": 0,
+   "players": 3,
    "url": "https://play.limitlesstcg.com/tournament/6b1a79c413afd1a674547d1d/details",
    "reg_letto": true
   },
@@ -606,7 +606,7 @@
    "bo": "Bo3",
    "date": "2026-12-14",
    "time": "02:00",
-   "players": 2,
+   "players": 3,
    "url": "https://play.limitlesstcg.com/tournament/6b175aa410f9412be58b8553/details",
    "reg_letto": true
   },
@@ -798,7 +798,7 @@
    "bo": "Bo3",
    "date": "2026-12-16",
    "time": "13:00",
-   "players": 1,
+   "players": 11,
    "url": "https://play.limitlesstcg.com/tournament/6b1a489c10f9412be58b9b99/details",
    "reg_letto": true
   },
@@ -835,7 +835,7 @@
    "reg_letto": true
   },
   {
-   "name": "🍋Sitrus-Series🍋|Champions-MD|#87",
+   "name": "🍋Sitrus-Series🍋x USPA 2027|MD|#87|Showdown",
    "org": "HM4coach & The Boys",
    "mode": "online",
    "type": "Torneo",
@@ -846,8 +846,8 @@
    "bo": "Bo3",
    "date": "2026-12-17",
    "time": "00:00",
-   "players": 1,
-   "url": "https://play.limitlesstcg.com/tournament/6b1182f2e0b5cca158bc2cee/details",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b1aa07613afd1a674547e00/details",
    "reg_letto": true
   },
   {
@@ -1188,7 +1188,7 @@
    "reg_letto": true
   },
   {
-   "name": "🍋Sitrus-Series🍋|Champions-MD|#88",
+   "name": "🍋Sitrus-Series🍋x USA 2027|MD|#88|Showdown",
    "org": "HM4coach & The Boys",
    "mode": "online",
    "type": "Torneo",
@@ -1200,7 +1200,7 @@
    "date": "2026-12-24",
    "time": "00:00",
    "players": 0,
-   "url": "https://play.limitlesstcg.com/tournament/6b1a22f510f9412be58b9b3c/details",
+   "url": "https://play.limitlesstcg.com/tournament/6b1aa02e13afd1a674547dff/details",
    "reg_letto": true
   },
   {
