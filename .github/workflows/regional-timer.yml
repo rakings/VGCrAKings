@@ -16,6 +16,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # ultima versione di main: se questo giro era in coda, vede gli avvisi già mandati dal giro prima (niente doppioni)
       - run: python3 -u regional_watch.py timer
         env:
           NTFY_PREFIX: ${{ vars.NTFY_PREFIX }}
