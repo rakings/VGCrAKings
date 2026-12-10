@@ -1,0 +1,41 @@
+name: Regionali - controllo iscrizioni RK9
+on:
+  # Niente orari di GitHub (a volte salta i giri): lo fa partire il Worker di Cloudflare 6 volte al giorno
+  # (REGIONALI_ORARI in cloudflare/worker.js, ora italiana: 02:30, 08:15, 11:50, 16:20, 20:45, 23:35).
+  # Vale per Regionali e Internazionali (RK9 + Victory Road). Si puo' avviare anche a mano.
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: regional-state
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main   # ultima versione di main: se questo giro era in coda, vede gli avvisi già mandati dal giro prima (niente doppioni)
+      - run: python3 -u regional_watch.py check
+        env:
+          NTFY_PREFIX: ${{ vars.NTFY_PREFIX }}
+          FCM_SERVICE_ACCOUNT: ${{ secrets.FCM_SERVICE_ACCOUNT }}
+          SUBS_URL: ${{ vars.SUBS_URL }}
+          SUBS_TOKEN: ${{ secrets.SUBS_TOKEN }}
+          SITE_URL: ${{ vars.SITE_URL }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          X_ISSUES: ${{ vars.X_ISSUES }}
+          X_REPO: ${{ vars.X_REPO }}
+          X_TOKEN: ${{ secrets.X_TOKEN }}
+      - if: always()
+        run: |
+          git config user.name "bot"
+          git config user.email "bot@users.noreply.github.com"
+          [ -f regional_watch_state.json ] && git add regional_watch_state.json
+          [ -f notifiche_avvisi.json ] && git add notifiche_avvisi.json
+          git diff --staged --quiet && exit 0
+          git commit -m "Regionali: iscrizioni RK9"
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && exit 0; sleep 5; done
+          exit 1
