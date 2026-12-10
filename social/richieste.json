@@ -51,12 +51,14 @@
     "url": "https://www.instagram.com/stories/"
    },
    "x": {
-    "stato": "da approvare",
-    "testo": "🏆 Raghav Malaviya (US) wins 2027 Las Vegas Pokémon VGC Regional Championships!\nTop 8: 2nd Ian Holdeman, 3rd Conner Pietrusinski, 4th Joseph Ugarte, 5th Benny Vasquez, 6th Ethan Rauchwerk\nTeams and results in the app 👇\nhttps://rakings.github.io/VGCrAKings/#stats-reg-1000093\n#PokemonChampions #VGC"
+    "stato": "annullato",
+    "testo": "🏆 Raghav Malaviya (US) wins 2027 Las Vegas Pokémon VGC Regional Championships!\nTop 8: 2nd Ian Holdeman, 3rd Conner Pietrusinski, 4th Joseph Ugarte, 5th Benny Vasquez, 6th Ethan Rauchwerk\nTeams and results in the app 👇\nhttps://rakings.github.io/VGCrAKings/#stats-reg-1000093\n#PokemonChampions #VGC",
+    "msg": "notizia ormai vecchia"
    },
    "yt": {
-    "stato": "da approvare",
-    "testo": "Tag #Shorts"
+    "stato": "annullato",
+    "testo": "Tag #Shorts",
+    "msg": "notizia ormai vecchia"
    }
   },
   {
