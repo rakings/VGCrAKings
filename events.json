@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:32:52+00:00",
+ "updated": "2026-12-10T05:32:51+00:00",
  "events": [
   {
    "name": "Hatterene Series Weekly #15 2027 - 7PM EST - M-D",
@@ -18,24 +18,8 @@
    "bo_letto": true
   },
   {
-   "name": "Off Meta Fight Club #14 ($50+ USD prize pool)",
-   "org": "DevinTLegend",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": true,
-   "prize": "$50",
-   "reg": "M-C",
-   "bo": "Bo3",
-   "date": "2026-12-10",
-   "time": "02:00",
-   "players": 83,
-   "url": "https://play.limitlesstcg.com/tournament/6b17575f13afd1a674546770/details",
-   "reg_letto": true
-  },
-  {
    "name": "VGC: 2do Torneo Express Reg M-D",
-   "org": "MI.Team",
+   "org": "",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
@@ -45,25 +29,25 @@
    "bo": "Bo3",
    "date": "2026-12-10",
    "time": "00:40",
-   "players": 36,
+   "players": 40,
    "url": "https://play.limitlesstcg.com/tournament/6b193fb413afd1a6745473df/details",
-   "reg_letto": true
+   "bo_letto": true
   },
   {
-   "name": "🍋Sitrus-Series🍋|Champions-MD|#86|Showdown",
-   "org": "HM4coach & The Boys",
+   "name": "🍋Sitrus-Series🍋x USPA 2027|MD|#86|Showdown",
+   "org": "",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
    "cash": null,
    "prize": "",
-   "reg": "M-C",
+   "reg": null,
    "bo": "Bo3",
    "date": "2026-12-10",
    "time": "00:00",
-   "players": 126,
+   "players": 104,
    "url": "https://play.limitlesstcg.com/tournament/6b0cd4e8e0b5cca158bc07f1/details",
-   "reg_letto": true
+   "bo_letto": true
   },
   {
    "name": "˗ˋˏ❤︎ˎˊ˗ Pomelo Late Night Practice (M-D)",
@@ -82,6 +66,22 @@
    "reg_letto": true
   },
   {
+   "name": "Off Meta Fight Club #14 ($50+ USD prize pool)",
+   "org": "DevinTLegend",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "$50",
+   "reg": "M-C",
+   "bo": "Bo3",
+   "date": "2026-12-10",
+   "time": "02:00",
+   "players": 83,
+   "url": "https://play.limitlesstcg.com/tournament/6b17575f13afd1a674546770/details",
+   "reg_letto": true
+  },
+  {
    "name": "Hanta Cup #1",
    "org": "Evaperio",
    "mode": "online",
@@ -93,7 +93,7 @@
    "bo": "Bo3",
    "date": "2026-12-10",
    "time": "10:00",
-   "players": 30,
+   "players": 33,
    "url": "https://play.limitlesstcg.com/tournament/6af7a126ee43ef7891473d15/details",
    "reg_letto": true
   },
@@ -109,7 +109,7 @@
    "bo": "Bo3",
    "date": "2026-12-10",
    "time": "17:00",
-   "players": 22,
+   "players": 21,
    "url": "https://play.limitlesstcg.com/tournament/6b12bf94e0b5cca158bc3873/details",
    "reg_letto": true
   },
@@ -125,7 +125,7 @@
    "bo": null,
    "date": "2026-12-10",
    "time": "19:30",
-   "players": 36,
+   "players": 40,
    "url": "https://play.limitlesstcg.com/tournament/6aeb39360c463890f304b1c9/details",
    "reg_letto": true
   },
@@ -157,7 +157,7 @@
    "bo": null,
    "date": "2026-12-11",
    "time": "01:00",
-   "players": 26,
+   "players": 36,
    "url": "https://play.limitlesstcg.com/tournament/6ad8ed9a8a8383117e3f0bae/details",
    "reg_letto": true
   },
@@ -205,7 +205,7 @@
    "bo": "Bo3",
    "date": "2026-12-11",
    "time": "14:00",
-   "players": 15,
+   "players": 17,
    "url": "https://play.limitlesstcg.com/tournament/6b15642b75e96b8a5f62092a/details",
    "reg_letto": true
   },
@@ -221,7 +221,7 @@
    "bo": "Bo3",
    "date": "2026-12-11",
    "time": "18:15",
-   "players": 18,
+   "players": 20,
    "url": "https://play.limitlesstcg.com/tournament/6ac969038a8383117e3e8160/details",
    "reg_letto": true,
    "bo_letto": true
@@ -259,6 +259,22 @@
    "reg_letto": true
   },
   {
+   "name": "Friday Fight Night 85! $50 Prize & Team Report M-D",
+   "org": "Team Rainbow Gaming",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "$50",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-12",
+   "time": "00:00",
+   "players": 61,
+   "url": "https://play.limitlesstcg.com/tournament/6b13bbc875e96b8a5f61fa96/details",
+   "reg_letto": true
+  },
+  {
    "name": "DMV USPA 2027 tryout tournament",
    "org": "Yotam",
    "mode": "online",
@@ -272,22 +288,6 @@
    "time": "00:00",
    "players": 13,
    "url": "https://play.limitlesstcg.com/tournament/6b198c6413afd1a67454757f/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Friday Fight Night 85! $50 Prize & Team Report M-D",
-   "org": "Team Rainbow Gaming",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": true,
-   "prize": "$50",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-12",
-   "time": "00:00",
-   "players": 56,
-   "url": "https://play.limitlesstcg.com/tournament/6b13bbc875e96b8a5f61fa96/details",
    "reg_letto": true
   },
   {
@@ -350,7 +350,7 @@
    "bo": null,
    "date": "2026-12-12",
    "time": "10:00",
-   "players": 201,
+   "players": 206,
    "url": "https://play.limitlesstcg.com/tournament/6af9f938b2fccaf0272d3610/details",
    "reg_letto": true
   },
@@ -366,7 +366,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "16:00",
-   "players": 50,
+   "players": 52,
    "url": "https://play.limitlesstcg.com/tournament/6b171d6613afd1a6745463e2/details",
    "reg_letto": true
   },
@@ -510,7 +510,7 @@
    "bo": "Bo3",
    "date": "2026-12-13",
    "time": "12:00",
-   "players": 19,
+   "players": 20,
    "url": "https://play.limitlesstcg.com/tournament/6b157d0a7af758ea4ced1b3f/details",
    "reg_letto": true
   },
@@ -542,8 +542,24 @@
    "bo": "Bo1",
    "date": "2026-12-13",
    "time": "14:30",
-   "players": 6,
+   "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6b18279e13afd1a674546c2c/details",
+   "reg_letto": true
+  },
+  {
+   "name": "✨👑 King's Gambit #14 | Reg M-D | Shiny Prize 👑✨",
+   "org": "Astral Community",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-13",
+   "time": "15:00",
+   "players": 8,
+   "url": "https://play.limitlesstcg.com/tournament/6b16d3cb10f9412be58b7d25/details",
    "reg_letto": true
   },
   {
@@ -560,22 +576,6 @@
    "time": "15:00",
    "players": 3,
    "url": "https://play.limitlesstcg.com/tournament/6b111428ada8eea1c94d803a/details",
-   "reg_letto": true
-  },
-  {
-   "name": "✨👑 King's Gambit #14 | Reg M-D | Shiny Prize 👑✨",
-   "org": "Astral Community",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-13",
-   "time": "15:00",
-   "players": 7,
-   "url": "https://play.limitlesstcg.com/tournament/6b16d3cb10f9412be58b7d25/details",
    "reg_letto": true
   },
   {
@@ -734,7 +734,7 @@
    "bo": null,
    "date": "2026-12-14",
    "time": "23:00",
-   "players": 2,
+   "players": 3,
    "url": "https://play.limitlesstcg.com/tournament/6ac16ebf85920e4d25363472/details",
    "reg_letto": true
   },
@@ -750,7 +750,7 @@
    "bo": "Bo3",
    "date": "2026-12-15",
    "time": "01:30",
-   "players": 1,
+   "players": 3,
    "url": "https://play.limitlesstcg.com/tournament/6b11ca00e0b5cca158bc3006/details",
    "reg_letto": true
   },
@@ -816,6 +816,22 @@
    "time": "19:00",
    "players": 1,
    "url": "https://play.limitlesstcg.com/tournament/6b185c4213afd1a674546e28/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Tuesday Throwdowns #5",
+   "org": "The #1 Fanatics",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-16",
+   "time": "01:30",
+   "players": 2,
+   "url": "https://play.limitlesstcg.com/tournament/6b18f54d13afd1a674547345/details",
    "reg_letto": true
   },
   {
@@ -1060,22 +1076,6 @@
    "reg_letto": true
   },
   {
-   "name": "DMV Open 4",
-   "org": "KingDomVGC",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-20",
-   "time": "00:00",
-   "players": 10,
-   "url": "https://play.limitlesstcg.com/tournament/6b18311f13afd1a674546c75/details",
-   "reg_letto": true
-  },
-  {
    "name": "[💰] Donuts Grand Championship Qualifier #2",
    "org": "Donut's Bakery",
    "mode": "online",
@@ -1089,6 +1089,22 @@
    "time": "00:00",
    "players": 10,
    "url": "https://play.limitlesstcg.com/tournament/6b16261613afd1a674545d12/details",
+   "reg_letto": true
+  },
+  {
+   "name": "DMV Open 4",
+   "org": "KingDomVGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-20",
+   "time": "00:00",
+   "players": 10,
+   "url": "https://play.limitlesstcg.com/tournament/6b18311f13afd1a674546c75/details",
    "reg_letto": true
   },
   {
@@ -1201,6 +1217,22 @@
    "time": "19:00",
    "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6afff40aada8eea1c94ce8cc/details",
+   "reg_letto": true
+  },
+  {
+   "name": "🍋Sitrus-Series🍋|Champions-MD|#88",
+   "org": "HM4coach & The Boys",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-24",
+   "time": "00:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b1a22f510f9412be58b9b3c/details",
    "reg_letto": true
   },
   {
