@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:33:16+00:00",
+ "updated": "2026-12-11T15:32:58+00:00",
  "events": [
   {
    "name": "🧊 Glacial Shadows • Interno #3 🧊",
@@ -92,8 +92,8 @@
    "reg": "M-D",
    "bo": "Bo3",
    "date": "2026-12-11",
-   "time": "18:15",
-   "players": 39,
+   "time": "18:25",
+   "players": 53,
    "url": "https://play.limitlesstcg.com/tournament/6ac969038a8383117e3e8160/details",
    "reg_letto": true,
    "bo_letto": true
@@ -110,7 +110,7 @@
    "bo": "Bo3",
    "date": "2026-12-11",
    "time": "19:00",
-   "players": 26,
+   "players": 28,
    "url": "https://play.limitlesstcg.com/tournament/6b17167113afd1a674546378/details",
    "reg_letto": true
   },
@@ -126,7 +126,7 @@
    "bo": "Bo3",
    "date": "2026-12-11",
    "time": "21:00",
-   "players": 6,
+   "players": 9,
    "url": "https://play.limitlesstcg.com/tournament/6b19afd910f9412be58b94d1/details",
    "reg_letto": true
   },
@@ -142,7 +142,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "00:00",
-   "players": 104,
+   "players": 117,
    "url": "https://play.limitlesstcg.com/tournament/6b13bbc875e96b8a5f61fa96/details",
    "reg_letto": true
   },
@@ -174,7 +174,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "01:00",
-   "players": 10,
+   "players": 12,
    "url": "https://play.limitlesstcg.com/tournament/6b16e38f10f9412be58b7d90/details",
    "reg_letto": true
   },
@@ -222,7 +222,7 @@
    "bo": null,
    "date": "2026-12-12",
    "time": "10:00",
-   "players": 267,
+   "players": 281,
    "url": "https://play.limitlesstcg.com/tournament/6af9f938b2fccaf0272d3610/details",
    "reg_letto": true
   },
@@ -238,7 +238,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "16:00",
-   "players": 54,
+   "players": 57,
    "url": "https://play.limitlesstcg.com/tournament/6b171d6613afd1a6745463e2/details",
    "reg_letto": true
   },
@@ -318,7 +318,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "21:30",
-   "players": 1,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b1b5b2510f9412be58ba42c/details",
    "reg_letto": true
   },
@@ -398,7 +398,7 @@
    "bo": "Bo3",
    "date": "2026-12-13",
    "time": "06:00",
-   "players": 33,
+   "players": 34,
    "url": "https://play.limitlesstcg.com/tournament/6b0698daada8eea1c94d233d/details",
    "reg_letto": true
   },
@@ -446,7 +446,7 @@
    "bo": "Bo3",
    "date": "2026-12-13",
    "time": "14:00",
-   "players": 12,
+   "players": 13,
    "url": "https://play.limitlesstcg.com/tournament/6b16324a10f9412be58b7a34/details",
    "reg_letto": true
   },
@@ -478,7 +478,7 @@
    "bo": "Bo3",
    "date": "2026-12-13",
    "time": "15:00",
-   "players": 12,
+   "players": 13,
    "url": "https://play.limitlesstcg.com/tournament/6b16d3cb10f9412be58b7d25/details",
    "reg_letto": true
   },
@@ -766,7 +766,7 @@
    "bo": "Bo3",
    "date": "2026-12-16",
    "time": "13:00",
-   "players": 17,
+   "players": 18,
    "url": "https://play.limitlesstcg.com/tournament/6b1a489c10f9412be58b9b99/details",
    "reg_letto": true
   },
@@ -782,7 +782,7 @@
    "bo": "Bo3",
    "date": "2026-12-16",
    "time": "19:00",
-   "players": 6,
+   "players": 8,
    "url": "https://play.limitlesstcg.com/tournament/6afff3f6e0b5cca158bb96d1/details",
    "reg_letto": true
   },
@@ -798,7 +798,7 @@
    "bo": null,
    "date": "2026-12-16",
    "time": "20:00",
-   "players": 0,
+   "players": 1,
    "url": "https://play.limitlesstcg.com/tournament/6b087754e0b5cca158bbe0ce/details",
    "reg_letto": true
   },
@@ -830,7 +830,7 @@
    "bo": null,
    "date": "2026-12-17",
    "time": "19:30",
-   "players": 3,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6aeb39a8e94eae0f947470ff/details",
    "reg_letto": true
   },
@@ -862,7 +862,7 @@
    "bo": "Bo3",
    "date": "2026-12-18",
    "time": "13:00",
-   "players": 11,
+   "players": 13,
    "url": "https://play.limitlesstcg.com/tournament/6b1742a910f9412be58b8333/details",
    "reg_letto": true
   },
@@ -916,22 +916,6 @@
    "reg_letto": true
   },
   {
-   "name": "Shaymin's Xmas Showdown🎁$150 USD Prize!",
-   "org": "Mahir PokéVgc",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": true,
-   "prize": "$150",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-19",
-   "time": "13:30",
-   "players": 0,
-   "url": "https://play.limitlesstcg.com/tournament/6b1bb051d3a8bbad6366701c/details",
-   "reg_letto": true
-  },
-  {
    "name": "Christmas Charity Tour|M-D|£116 Prize Pot|£5 Entry",
    "org": "The Brum Drum",
    "mode": "online",
@@ -943,7 +927,7 @@
    "bo": null,
    "date": "2026-12-19",
    "time": "16:00",
-   "players": 15,
+   "players": 16,
    "url": "https://play.limitlesstcg.com/tournament/6aec7b2b0c463890f304bd09/details",
    "reg_letto": true
   },
@@ -1028,6 +1012,22 @@
    "reg_letto": true
   },
   {
+   "name": "DMV Open 4",
+   "org": "KingDomVGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-20",
+   "time": "00:00",
+   "players": 11,
+   "url": "https://play.limitlesstcg.com/tournament/6b18311f13afd1a674546c75/details",
+   "reg_letto": true
+  },
+  {
    "name": "[💰] Donuts Grand Championship Qualifier #2",
    "org": "Donut's Bakery",
    "mode": "online",
@@ -1044,22 +1044,6 @@
    "reg_letto": true
   },
   {
-   "name": "DMV Open 4",
-   "org": "KingDomVGC",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-20",
-   "time": "00:00",
-   "players": 10,
-   "url": "https://play.limitlesstcg.com/tournament/6b18311f13afd1a674546c75/details",
-   "reg_letto": true
-  },
-  {
    "name": "Raichu Rivalry",
    "org": "Raichu Rivalry VGC",
    "mode": "online",
@@ -1071,7 +1055,7 @@
    "bo": "Bo3",
    "date": "2026-12-20",
    "time": "01:00",
-   "players": 14,
+   "players": 15,
    "url": "https://play.limitlesstcg.com/tournament/6b14d31775e96b8a5f6205fe/details",
    "reg_letto": true
   },
@@ -1105,6 +1089,22 @@
    "time": "17:00",
    "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6b0d4aeee0b5cca158bc09dd/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Shaymin's Xmas Showdown🎁$150 USD Prize!",
+   "org": "Mahir PokéVgc",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "$150",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-21",
+   "time": "13:30",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b1bb051d3a8bbad6366701c/details",
    "reg_letto": true
   },
   {
@@ -1215,7 +1215,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "07:00",
-   "players": 13,
+   "players": 14,
    "url": "https://play.limitlesstcg.com/tournament/6b18d3fb13afd1a6745472c7/details",
    "reg_letto": true
   },
@@ -1231,7 +1231,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "16:30",
-   "players": 29,
+   "players": 31,
    "url": "https://play.limitlesstcg.com/tournament/6b0ce0d0ada8eea1c94d5d7d/details",
    "reg_letto": true
   },
@@ -1687,7 +1687,7 @@
    "bo": null,
    "date": "2027-01-30",
    "time": "17:00",
-   "players": 53,
+   "players": 54,
    "url": "https://play.limitlesstcg.com/tournament/6a9efb1ca4272c53be649eb3/details",
    "reg_letto": true
   },
