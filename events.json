@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:32:57+00:00",
+ "updated": "2026-12-11T23:33:26+00:00",
  "events": [
   {
    "name": "🧊 Glacial Shadows • Interno #3 🧊",
@@ -18,7 +18,7 @@
    "reg_letto": true
   },
   {
-   "name": "VGC Indigo League #10 (Prize: Shiny Dondozo)",
+   "name": "Champions Collective #20",
    "org": "",
    "mode": "online",
    "type": "Torneo",
@@ -28,9 +28,9 @@
    "reg": null,
    "bo": "Bo3",
    "date": "2026-12-11",
-   "time": "14:00",
-   "players": 43,
-   "url": "https://play.limitlesstcg.com/tournament/6b15642b75e96b8a5f62092a/details",
+   "time": "19:00",
+   "players": 40,
+   "url": "https://play.limitlesstcg.com/tournament/6b17167113afd1a674546378/details",
    "bo_letto": true
   },
   {
@@ -47,22 +47,6 @@
    "time": "21:00",
    "players": 15,
    "url": "https://play.limitlesstcg.com/tournament/6b19afd910f9412be58b94d1/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Champions Collective #20",
-   "org": "Champions Collective FR",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-11",
-   "time": "19:00",
-   "players": 30,
-   "url": "https://play.limitlesstcg.com/tournament/6b17167113afd1a674546378/details",
    "reg_letto": true
   },
   {
@@ -142,7 +126,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "00:00",
-   "players": 17,
+   "players": 18,
    "url": "https://play.limitlesstcg.com/tournament/6b198c6413afd1a67454757f/details",
    "reg_letto": true
   },
@@ -158,7 +142,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "01:00",
-   "players": 18,
+   "players": 31,
    "url": "https://play.limitlesstcg.com/tournament/6b16e38f10f9412be58b7d90/details",
    "reg_letto": true
   },
@@ -174,7 +158,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "01:30",
-   "players": 14,
+   "players": 16,
    "url": "https://play.limitlesstcg.com/tournament/6b195fcc13afd1a6745474bb/details",
    "reg_letto": true
   },
@@ -190,7 +174,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "02:00",
-   "players": 23,
+   "players": 27,
    "url": "https://play.limitlesstcg.com/tournament/6b175cf213afd1a6745467a2/details",
    "reg_letto": true
   },
@@ -206,7 +190,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "05:00",
-   "players": 4,
+   "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6b1c3d4e0b0fde77631db691/details",
    "reg_letto": true
   },
@@ -222,7 +206,7 @@
    "bo": null,
    "date": "2026-12-12",
    "time": "10:00",
-   "players": 305,
+   "players": 320,
    "url": "https://play.limitlesstcg.com/tournament/6af9f938b2fccaf0272d3610/details",
    "reg_letto": true
   },
@@ -238,7 +222,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "16:00",
-   "players": 57,
+   "players": 59,
    "url": "https://play.limitlesstcg.com/tournament/6b171d6613afd1a6745463e2/details",
    "reg_letto": true
   },
@@ -254,7 +238,7 @@
    "bo": "Bo1",
    "date": "2026-12-12",
    "time": "17:00",
-   "players": 41,
+   "players": 44,
    "url": "https://play.limitlesstcg.com/tournament/6b18276a13afd1a674546c27/details",
    "reg_letto": true
   },
@@ -302,7 +286,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "21:00",
-   "players": 6,
+   "players": 9,
    "url": "https://play.limitlesstcg.com/tournament/6b12e9f7e0b5cca158bc3b1d/details",
    "reg_letto": true
   },
@@ -318,7 +302,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "21:30",
-   "players": 5,
+   "players": 6,
    "url": "https://play.limitlesstcg.com/tournament/6b1b5b2510f9412be58ba42c/details",
    "reg_letto": true
   },
@@ -819,6 +803,22 @@
    "reg_letto": true
   },
   {
+   "name": "Copa Ranciarda IV",
+   "org": "MI.Team",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-17",
+   "time": "00:40",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b1c7eb70b0fde77631db9ef/details",
+   "reg_letto": true
+  },
+  {
    "name": "Tenki's Cart Weekly #131 - Reg M-D",
    "org": "TenkiPK",
    "mode": "online",
@@ -830,7 +830,7 @@
    "bo": "Bo3",
    "date": "2026-12-17",
    "time": "17:00",
-   "players": 0,
+   "players": 1,
    "url": "https://play.limitlesstcg.com/tournament/6b1c22d30b0fde77631db5f4/details",
    "reg_letto": true
   },
