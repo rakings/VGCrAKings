@@ -865,7 +865,8 @@ def tornei(d, adesso=None):
         except ValueError:
             continue
         url = str(e.get("url") or "")
-        if "victoryroad.pro/vr-" in url:
+        # VR: pagina del sito principale, oppure (da dicembre 2026) solo il sito del circuito; se era gia' iniziato quando e' stato trovato, niente post
+        if "victoryroad.pro/vr-" in url or (url.startswith("https://circuit.victoryroad.pro/tournament/") and not e.get("vrLive")):
             rid = "vr-%d" % numero(url)
             aperte = e.get("signup") and g >= oggi
             if aperte and e.get("opensAt"):
