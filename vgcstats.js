@@ -312,9 +312,9 @@ now=Date.now(),ap=!!p.signup&&(!p.opensAt||Date.parse(p.opensAt)<=now)&&(!p.regC
 return'<div class="vg-vrb vg-rgb"><span class="vg-vrb-x"><b>'+E(p.name||"Prossimo Regionale")+"</b> · "+E(q)+(p.where?" · "+E(p.where):"")+" · "+(gg===1?"domani":"tra "+gg+"g")+'</span><span class="vg-vrb-a">'+(ap?'<a href="'+E(p.signup)+'" target="_blank" rel="noopener">Iscriviti</a>':"")+(p.url?'<a href="'+E(p.url)+'" target="_blank" rel="noopener" title="Fonte: Serebii">Info</a>':"")+"</span></div>"}
 function vrTick(){clearInterval(VRTM);if(!document.getElementById("vg-vrc"))return;VRTM=setInterval(function(){var el=document.getElementById("vg-vrc");if(!el){clearInterval(VRTM);return}var ms=Number(el.getAttribute("data-t"))-Date.now();el.textContent=ms>0?vrDur(ms):"sta per iniziare"},30000)}
 function setSx(x){x=x==="vr"?"vr":"reg";if(S.sx===x)return;S.sx=x;IDX=x==="vr"?(IDXV||{events:[],current:(IDXR&&IDXR.current)||"M-C"}):IDXR;
-S.reg="all";S.treg=IDX.current;S.q="";S.msg="";S.sec="arc";S.mon=null;S.ev=firstEv();draw();window.scrollTo(0,0)}
+S.reg=IDX.current||"all";S.treg=IDX.current;S.q="";S.msg="";S.sec="arc";S.mon=null;S.ev=firstEv();draw();window.scrollTo(0,0)}
 function sxHtml(){return'<div class="vg-sx" role="group" aria-label="Regionali o VR"><button type="button" data-vg="sx" data-v="reg" aria-pressed="'+(S.sx!=="vr")+'">Regionali</button><button type="button" data-vg="sx" data-v="vr" aria-pressed="'+(S.sx==="vr")+'">VR</button></div>'}
-function init(){return firstIndex().then(function(x){x.events=inCorsoPrima(x.events);IDX=x;S.treg=x.current;return archCarica(x).then(function(){IDXR=x;return vrCarica()}).then(function(){navRestore();return J("vincitori.json").then(function(w){(w.events||[]).forEach(function(e){WIN[e.id]=e})}).catch(function(){})})}).then(function(){return J("ref.json").then(function(r){if(r&&r.t&&r.m)REF=r}).catch(function(){})}).then(function(){if(!S.ev)S.ev=firstEv();S.ready=true;goApply()}).catch(function(){S.fail=true})}
+function init(){return firstIndex().then(function(x){x.events=inCorsoPrima(x.events);IDX=x;S.treg=x.current;S.reg=x.current||"all";/* di base solo il regolamento attuale: i passati nel menu «Regolamenti passati» */return archCarica(x).then(function(){IDXR=x;return vrCarica()}).then(function(){navRestore();return J("vincitori.json").then(function(w){(w.events||[]).forEach(function(e){WIN[e.id]=e})}).catch(function(){})})}).then(function(){return J("ref.json").then(function(r){if(r&&r.t&&r.m)REF=r}).catch(function(){})}).then(function(){if(!S.ev)S.ev=firstEv();S.ready=true;goApply()}).catch(function(){S.fail=true})}
 /* ---------- aggiornamento automatico (solo regionale in corso) ----------
    Pensato per tanta gente insieme: ogni controllo e' UNA richiesta a un file minuscolo (meta.json), senza numeri casuali
    nell'indirizzo (cosi' risponde la copia gia' pronta di GitHub e non il server), con tempi un po' sfalsati per ogni telefono.
@@ -427,7 +427,7 @@ return'<div class="pr-p"><div class="pr-h"><b>'+E(p.name)+'</b><span class="pr-c
 (sid2?'<div class="pr-nasc" data-sch-r="'+E(sid2)+'" hidden>'+p.rows.map(function(r){return pRiga(r,p.name,p.cc)}).join("")+'</div>':"")+
 (espandi&&espandi===pn(p.name)+"|"+p.cc?p.rows:p.rows.slice(0,5)).map(function(r){return pRiga(r,p.name,p.cc)}).join("")+
 (p.rows.length>5&&!(espandi&&espandi===pn(p.name)+"|"+p.cc)?'<button type="button" class="pr-more" data-k="'+E(pn(p.name)+"|"+p.cc)+'">+ '+(p.rows.length-5)+" altri tornei</button>":"")+"</div>"}).join("")+(LIMON?'<p class="pr-fonte">Storico dei giocatori: Pokédata e <a href="https://limitlessvgc.com" target="_blank" rel="noopener">Limitless VGC</a></p>':"")+"</div>"})}
-function apriGiocatore(id,name,cc,pl){var vr=!!VRID[id];if(vr&&S.sx!=="vr"&&IDXV){S.sx="vr";IDX=IDXV;S.reg="all";S.treg=IDX.current}else if(!vr&&S.sx==="vr"&&IDXR){S.sx="reg";IDX=IDXR;S.reg="all";S.treg=IDX.current}
+function apriGiocatore(id,name,cc,pl){var vr=!!VRID[id];if(vr&&S.sx!=="vr"&&IDXV){S.sx="vr";IDX=IDXV;S.reg=IDX.current||"all";S.treg=IDX.current}else if(!vr&&S.sx==="vr"&&IDXR){S.sx="reg";IDX=IDXR;S.reg=IDX.current||"all";S.treg=IDX.current}
 S.ev=id;S.sec="swi";S.sq="";S.onlyIt=false;S.mon=null;S.shown=80;S.fn={ev:id,n:pn(name),cc:String(cc||""),pl:pl?Number(pl):null};PEND=null;if(host&&S.ready)draw()}
 /* Da una notifica: apre la Swiss del torneo (VR o Regionale) con il tabellone TOP 8 aperto e portato in vista. */
 function slugNome(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")}
@@ -437,7 +437,7 @@ if(vr)ev=L.events.filter(function(e){return String(e.id)===k||slugNome(e.name)==
 else ev=L.events.filter(function(e){return String(e.id)===k})[0];
 if(!ev)return;
 if(vr){S.sx="vr";IDX=IDXV}else{S.sx="reg";IDX=IDXR}
-S.reg="all";S.treg=ev.reg||IDX.current;S.ev=ev.id;S.sec="swi";S.sq="";S.onlyIt=false;S.mon=null;S.shown=80;S.br=true;S.brGo=true;S.fn=null;PEND=null}
+S.reg=ev.reg||IDX.current||"all";S.treg=ev.reg||IDX.current;S.ev=ev.id;S.sec="swi";S.sq="";S.onlyIt=false;S.mon=null;S.shown=80;S.br=true;S.brGo=true;S.fn=null;PEND=null}
 function vaiAlBr(){if(!S.brGo)return;S.brGo=false;setTimeout(function(){var el=host&&host.querySelector(".vg-br");if(el)el.scrollIntoView({block:"start"})},150)}
 window.VGCS={cerca:cercaGiocatori,apri:apriGiocatore,vai:function(sx,key){S.go={sx:sx,key:key};if(host&&S.ready){goApply();draw()}},mount:function(h){if(host&&host!==h){host.removeEventListener("click",onClick);host.removeEventListener("input",onInput);host.removeEventListener("change",onChange)}
 host=h;h.addEventListener("click",onClick);h.addEventListener("input",onInput);h.addEventListener("change",onChange);

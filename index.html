@@ -1056,7 +1056,7 @@ window.VGCS_VR=window.VGCS_VR||"https://rakings.github.io/VGCdatiAK/vr/";
 /* Icone degli strumenti nelle squadre e nelle statistiche. Vuoto = nessuna icona. {id} = nome dello strumento (es. life-orb). */
 window.VGCS_ICONS=window.VGCS_ICONS||"https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/{id}.png";
 var VGP=null;
-function vgcsLoad(){if(window.VGCS)return Promise.resolve();if(VGP)return VGP;VGP=new Promise(function(ok,ko){var sc=document.createElement("script");sc.src="vgcstats.js?v=20261205c";sc.onload=ok;sc.onerror=function(){VGP=null;ko()};document.head.appendChild(sc)});return VGP}
+function vgcsLoad(){if(window.VGCS)return Promise.resolve();if(VGP)return VGP;VGP=new Promise(function(ok,ko){var sc=document.createElement("script");sc.src="vgcstats.js?v=20261212a";sc.onload=ok;sc.onerror=function(){VGP=null;ko()};document.head.appendChild(sc)});return VGP}
 function vgcsOpen(){var h=$("vgcs");if(window.VGCS){VGCS.mount(h);return}vgcsLoad().then(function(){var x=$("vgcs");if(st.mode==="vgcs"&&x)VGCS.mount(x)}).catch(function(){h.innerHTML='<p class="meta">Non riesco a caricare la sezione. Riprova tra poco.</p>'})}
 /* ricerca giocatore: parte da 3 lettere, in tutte le schede */
 var PT=0,PQ="";
@@ -1382,6 +1382,7 @@ var ios=/iphone|ipad/i.test(navigator.userAgent),stand=(window.matchMedia&&windo
 var inst=stand?"":(DEFER?' <button class="btn main" type="button" data-inst="1">Installa l\'app</button>':(ios?' <span class="meta">Per installare l\'app: tocca Condividi e poi "Aggiungi alla schermata Home".</span>':""));
 var b=$("sbar");b.hidden=false;
 if(ev){$("q").value=ev.name;st.q=ev.name.toLowerCase();st.mode="all";BK=false;st.prize="all";st.type=st.fee=st.reg=st.bo=st.ora=st.region=st.prov="";["f-fee","f-ora"].forEach(function(i){var x=$(i);if(x)x.value=""});CAL.on=false;document.querySelectorAll("#f-view button").forEach(function(x){x.setAttribute("aria-pressed",String(x.dataset.vw!=="cal"))});[].forEach.call(document.querySelectorAll("#f-prize [data-v]"),function(b){b.setAttribute("aria-pressed",String(b.dataset.v==="all"))});render();b.innerHTML='<b>Torneo condiviso</b> <button class="btn" type="button" data-sall="1">Mostra tutti</button>'+inst}
+else if(EVENTS.length&&!goHash.rip&&typeof evRefresh==="function"){b.hidden=true;goHash.rip=1;evRefresh(function(){goHash();goHash.rip=0});return}
 else if(EVENTS.length){b.innerHTML='<b>Questo torneo non è più in elenco.</b> <button class="btn" type="button" data-sall="1">Mostra tutti</button>'+inst}
 else{b.hidden=true;return}
 window.scrollTo(0,0)}
@@ -1526,7 +1527,18 @@ if(CAL.on){var fe=null;EVENTS.forEach(function(e){if(e.url===u)fe=e});if(fe&&fe.
 var li=trova();if(!li){var bt=document.querySelector('[data-v="all"][aria-pressed]');st.q="";$("q").value="";st.mode="all";st.prize="all";[].forEach.call(document.querySelectorAll("#f-prize [data-v]"),function(b){b.setAttribute("aria-pressed",String(b.dataset.v==="all"))});[].forEach.call(document.querySelectorAll(".pill [data-v]"),function(b){b.setAttribute("aria-pressed",String(b.getAttribute("data-v")==="all"))});render();li=trova()}
 if(!li){location.hash=h;goHash();return}var vai=function(){if(li.isConnected)li.scrollIntoView({block:"center"})};vai();setTimeout(vai,300);setTimeout(vai,900);li.classList.remove("nxhl");void li.offsetWidth;li.classList.add("nxhl")});
 setInterval(function(){if(!document.hidden&&EVENTS.length)nxtGo()},3e5);
-fetch("events.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){EVENTS=d.events||[];if(d.updated){$("upd").textContent="Aggiornato il "+new Date(d.updated).toLocaleString(LCL);try{UPDT=new Date(d.updated).toLocaleString(LCL,{day:"numeric",month:"numeric",hour:"2-digit",minute:"2-digit"})}catch(x){UPDT=""}}setup();render();goHash();nxtGo()}).catch(function(){$("upd").textContent="Elenco non disponibile: events.json non trovato."});
+fetch("events.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){EVUPD=d.updated||"";EVT=Date.now();EVENTS=d.events||[];if(d.updated){$("upd").textContent="Aggiornato il "+new Date(d.updated).toLocaleString(LCL);try{UPDT=new Date(d.updated).toLocaleString(LCL,{day:"numeric",month:"numeric",hour:"2-digit",minute:"2-digit"})}catch(x){UPDT=""}}setup();render();goHash();nxtGo()}).catch(function(){$("upd").textContent="Elenco non disponibile: events.json non trovato."});
+/* L'elenco dei tornei si aggiorna da solo (2026-12-12): quando l'app torna in primo piano (se l'ultimo controllo ha piu' di 5 minuti)
+   e ogni 15 minuti mentre la si guarda. Si riscarica solo il file (circa 6 KB compresso); se non e' cambiato non si tocca niente,
+   altrimenti si ridisegna tenendo sezione, filtri e ricerca. */
+var EVUPD="",EVT=Date.now(),EVBUSY=false;
+function evRefresh(cb){if(EVBUSY){if(cb)setTimeout(cb,1500);return}EVBUSY=true;var fine=function(){EVBUSY=false;if(cb)cb()};
+fetch("events.json?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){EVT=Date.now();
+if(!d||!Array.isArray(d.events)||(d.updated||"")===EVUPD){fine();return}
+EVUPD=d.updated||"";EVENTS=d.events;if(d.updated){$("upd").textContent="Aggiornato il "+new Date(d.updated).toLocaleString(LCL);try{UPDT=new Date(d.updated).toLocaleString(LCL,{day:"numeric",month:"numeric",hour:"2-digit",minute:"2-digit"})}catch(x){UPDT=""}}
+var kb=$("f-bo").value,kr=$("f-reg").value;setup();$("f-bo").value=kb;$("f-reg").value=kr;fltOn();render();try{nxtGo()}catch(x){}fine()}).catch(fine)}
+document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible"&&Date.now()-EVT>3e5)evRefresh()});
+setInterval(function(){if(document.visibilityState==="visible"&&Date.now()-EVT>=9e5)evRefresh()},60000);
 fetch("news.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
 if(d.types)Object.keys(d.types).forEach(function(k){MT[k]=d.types[k]});
 if(d.news&&d.news.length)NEWS=d.news;if(d.bp&&d.bp.length)BP=d.bp;if(d.ita)ITA=d.ita;render()}).catch(function(){});

@@ -171,6 +171,43 @@ def slug(name):
     return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
 
 
+# Regolamenti nuovi: la diretta dei VR (repo VGCdatiAK) scrive il primo giorno in cui Victory Road ha giocato con ogni regolamento.
+# Cosi' il regolamento «attuale» cambia da solo (es. M-C -> M-D) senza toccare REG_WINDOWS. Se il file non si legge, resta la tabella sopra.
+REG_REMOTI = ["https://rakings.github.io/VGCdatiAK/vr/regolamenti.json", "https://raw.githubusercontent.com/rakings/VGCdatiAK/main/vr/regolamenti.json"]
+
+
+def reg_aggiungi(nuovi):
+    """Aggiunge a REG_WINDOWS i regolamenti nuovi visti da Victory Road (quelli gia' scritti a mano restano come sono)."""
+    noti = {r for r, _ in REG_WINDOWS}
+    for reg, dal in sorted((nuovi or {}).items(), key=lambda x: x[1]):
+        if reg not in noti and re.match(r"^M-[A-Z]$", str(reg)) and re.match(r"^\d{4}-\d{2}-\d{2}$", str(dal)):
+            REG_WINDOWS.append((reg, dal))
+            noti.add(reg)
+    REG_WINDOWS.sort(key=lambda x: x[1], reverse=True)
+
+
+def reg_remoti():
+    for url in REG_REMOTI:
+        try:
+            req = urllib.request.Request(url + "?t=%d" % int(time.time()), headers={"User-Agent": UA, "Cache-Control": "no-cache"})
+            with urllib.request.urlopen(req, timeout=15) as r:
+                d = json.loads(r.read().decode("utf-8"))
+            if isinstance(d, dict):
+                reg_aggiungi(d)
+                return
+        except Exception as e:
+            print("Regolamenti da Victory Road non letti (%s): %s" % (url.split("/")[2], e))
+
+
+def reg_attuale():
+    """Il regolamento in vigore oggi: l'ultimo iniziato (data <= oggi)."""
+    today = time.strftime("%Y-%m-%d", time.gmtime())
+    for reg, since in REG_WINDOWS:
+        if since <= today:
+            return reg
+    return None
+
+
 def reg_of(start):
     for reg, since in REG_WINDOWS:
         if start and start >= since:
@@ -478,6 +515,9 @@ def vecchi_in_corso(events, oggi=None):
 
 
 def current_reg(events):
+    attuale = reg_attuale()
+    if attuale:
+        return attuale
     today = time.strftime("%Y-%m-%d", time.gmtime())
     for e in events:                       # il piu' recente gia' iniziato: decide il regolamento "attuale"
         if e["start"] and e["start"] <= today:
@@ -1528,6 +1568,7 @@ def live(write, commit, max_cycles=0, max_run=LIVE_MAX_RUN, now=time.time, sleep
 
 def main():
     global budget
+    reg_remoti()   # regolamenti nuovi visti da Victory Road (M-D, M-E...): il cambio di regolamento avviene da solo
     ap = argparse.ArgumentParser()
     g = ap.add_mutually_exclusive_group(required=True)
     g.add_argument("--list", action="store_true", help="elenco di tutti i regionali")
