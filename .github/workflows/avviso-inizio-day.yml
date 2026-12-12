@@ -1,0 +1,63 @@
+name: Avviso inizio Day 1 / Day 2 (diretta)
+# Lo lanciano DA SOLE le dirette: Regionali (vgc-stats.yml di questo repo) e VR (repo VGCdatiAK, chiave AVVISI_TOKEN),
+# appena escono gli abbinamenti del round 1 o del primo round del Day 2. NON serve lanciarlo a mano.
+# Canali gia' esistenti: Regionali -> «regionali», VR -> «vr». Lo stato evita doppioni (notify_day_state.json).
+on:
+  workflow_dispatch:
+    inputs:
+      tipo:
+        description: "reg = Regionale, vr = Victory Road"
+        required: true
+        type: string
+      id:
+        required: true
+        type: string
+      nome:
+        required: true
+        type: string
+      giorno:
+        description: "1 o 2"
+        required: true
+        type: string
+      data:
+        required: false
+        type: string
+permissions:
+  contents: write
+concurrency:
+  group: avviso-vincitore-live
+  cancel-in-progress: false
+jobs:
+  avviso:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u notify_day.py
+        env:
+          AV_TIPO: ${{ inputs.tipo }}
+          AV_ID: ${{ inputs.id }}
+          AV_NOME: ${{ inputs.nome }}
+          AV_GIORNO: ${{ inputs.giorno }}
+          AV_DATA: ${{ inputs.data }}
+          NTFY_PREFIX: ${{ vars.NTFY_PREFIX }}
+          FCM_SERVICE_ACCOUNT: ${{ secrets.FCM_SERVICE_ACCOUNT }}
+          SUBS_URL: ${{ vars.SUBS_URL }}
+          SUBS_TOKEN: ${{ secrets.SUBS_TOKEN }}
+          SITE_URL: ${{ vars.SITE_URL }}
+      - name: Salva lo stato (per non mandare due volte lo stesso avviso)
+        if: ${{ always() }}
+        run: |
+          git config user.name "bot"
+          git config user.email "bot@users.noreply.github.com"
+          [ -f notify_day_state.json ] && git add notify_day_state.json
+          if ! git diff --staged --quiet; then
+            git commit -m "Avviso inizio Day (diretta)"
+            ok=0
+            for i in 1 2 3 4; do
+              if git pull --rebase --autostash && git push; then ok=1; break; fi
+              git rebase --abort 2>/dev/null || true
+              sleep 6
+            done
+            [ "$ok" = 1 ] || { echo "Salvataggio dello stato non riuscito."; exit 1; }
+          fi
