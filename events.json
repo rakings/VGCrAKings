@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:55:00+00:00",
+ "updated": "2026-12-12T19:22:05+00:00",
  "events": [
   {
    "name": "🧊 Glacial Shadows • Interno #3 🧊",
@@ -109,7 +109,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "21:00",
-   "players": 53,
+   "players": 61,
    "url": "https://play.limitlesstcg.com/tournament/6b12e9f7e0b5cca158bc3b1d/details",
    "reg_letto": true
   },
@@ -125,7 +125,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "21:30",
-   "players": 21,
+   "players": 23,
    "url": "https://play.limitlesstcg.com/tournament/6b1b5b2510f9412be58ba42c/details",
    "reg_letto": true
   },
@@ -157,9 +157,28 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "22:00",
-   "players": 6,
+   "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6b133bfee0b5cca158bc3fbc/details",
    "reg_letto": true
+  },
+  {
+   "name": "VR December Challenge #1",
+   "org": "Victory Road",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cur": null,
+   "feeNote": null,
+   "cash": true,
+   "prize": "montepremi",
+   "reg": "M-D",
+   "bo": null,
+   "date": "2026-12-12",
+   "end": null,
+   "time": "15:00",
+   "url": "https://circuit.victoryroad.pro/tournament/vr-dec26",
+   "signup": "https://battlefy.com/victoryroad/victory-road-december-challenge-1/6b19a92054f255001aa7b44c/info?infoTab=details",
+   "vrLive": true
   },
   {
    "name": "Road to Area 229 #8 (Reg M-D)",
@@ -205,7 +224,7 @@
    "bo": "Bo3",
    "date": "2026-12-13",
    "time": "06:00",
-   "players": 58,
+   "players": 59,
    "url": "https://play.limitlesstcg.com/tournament/6b0698daada8eea1c94d233d/details",
    "reg_letto": true
   },
@@ -450,6 +469,22 @@
    "reg_letto": true
   },
   {
+   "name": "🇧🇷 Hit Break #12 | Pokémon Champions",
+   "org": "Hit Legends TCG",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": "Bo3",
+   "date": "2026-12-15",
+   "time": "01:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b1d9b600b0fde77631dc7e1/details",
+   "reg_letto": true
+  },
+  {
    "name": "Pokepal Smackdown #165 (Champions) (Reg M-D)",
    "org": "MI PokéPals",
    "mode": "online",
@@ -530,6 +565,22 @@
    "reg_letto": true
   },
   {
+   "name": "🇧🇷 Hit Nexus #7 | Pokémon Champions",
+   "org": "Hit Legends TCG",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": "Bo3",
+   "date": "2026-12-16",
+   "time": "00:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b1d9ccc0b0fde77631dc7e8/details",
+   "reg_letto": true
+  },
+  {
    "name": "Tuesday Throwdowns #5",
    "org": "The #1 Fanatics",
    "mode": "online",
@@ -573,7 +624,7 @@
    "bo": "Bo3",
    "date": "2026-12-16",
    "time": "19:00",
-   "players": 10,
+   "players": 12,
    "url": "https://play.limitlesstcg.com/tournament/6afff3f6e0b5cca158bb96d1/details",
    "reg_letto": true
   },
@@ -734,7 +785,7 @@
    "bo": "Bo3",
    "date": "2026-12-19",
    "time": "00:00",
-   "players": 7,
+   "players": 8,
    "url": "https://play.limitlesstcg.com/tournament/6b1d054ad3a8bbad63667e92/details",
    "reg_letto": true
   },
@@ -947,13 +998,13 @@
    "reg_letto": true
   },
   {
-   "name": "Torneio Posseyddon Brasil R$ 3,00",
+   "name": "Torneio Posseyddon Brasil R$ 3,00. Inscrição",
    "org": "Posseyddon",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
    "cash": true,
-   "prize": "$ 3,00",
+   "prize": "$ 3,00.",
    "reg": "M-D",
    "bo": null,
    "date": "2026-12-21",
