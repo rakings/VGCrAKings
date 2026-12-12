@@ -78,7 +78,8 @@ function ctlArc(){var pr=pastRegs();return'<input class="vg-in" id="vg-q" type="
 function resArc(){var f=S.q.toLowerCase(),h="";
 if(S.msg)h+='<div class="vg-box">'+S.msg+"</div>";
 if(S.reg!=="all"&&S.reg!=="arch"){var all=IDX.events.filter(function(e){return e.reg===S.reg}),n=all.filter(function(e){return e.collected}).length;
-h+='<button type="button" class="vg-ev" data-vg="tot" data-v="'+E(S.reg)+'"><span><b>Totali '+E(regLabel(S.reg))+'</b><small>'+all.length+' regionali · '+n+' con dati</small></span><span class="vg-bd'+(n?" ok":"")+'">'+(n?"Apri":"Nessun dato")+"</span></button>"}
+/* riepilogo del regolamento: solo con almeno 2 tornei con dati (con uno solo ripeterebbe lo stesso torneo); aspetto diverso da un torneo */
+if(n>=2)h+='<button type="button" class="vg-ev vg-tot" data-vg="tot" data-v="'+E(S.reg)+'"><span class="vg-ti" aria-hidden="true">\ud83d\udcca</span><span style="flex:1"><b>Riepilogo '+E(regLabel(S.reg))+'</b><small>'+(S.sx==="vr"?"Pokémon e statistiche di tutti i tornei VR insieme · "+n+" tornei":"Pokémon e statistiche di tutti i regionali insieme · "+n+" con dati")+'</small></span><span class="vg-bd ok">Apri</span></button>'}
 var k=0;IDX.events.forEach(function(e){if(f&&(e.city+" "+e.kind).toLowerCase().indexOf(f)<0)return;if(S.reg!=="all"&&e.reg!==S.reg)return;k++;
 var w=(WIN[e.id]||{}).winners||e.winners||{},m=w.masters,line="";
 if(m&&m.name)line='Vincitore: <b>'+E(m.name)+"</b>"+(m.cc?" ("+E(m.cc)+")":"")+italia(m.cc);else if(e.winner)line="Vincitore: <b>"+E(e.winner)+"</b>";
