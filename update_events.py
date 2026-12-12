@@ -396,10 +396,57 @@ def victory_road():
             KEEP.add(url)
             continue
         if ev:
+            if (CIRC + "tournament/" + slug) in PREV:  # gia' preso dal circuito: stesso indirizzo, niente avvisi doppi
+                ev["url"] = CIRC + "tournament/" + slug
             out.append(ev)
         elif "Victory Road" in page:
             print("Victory Road %s: pagina senza data riconoscibile" % slug)
             KEEP.add(url)
+    try:
+        out += vr_circuito({e["url"].rstrip("/").rsplit("/", 1)[-1] for e in out})
+    except Exception as ex:
+        print("Circuito Victory Road non letto:", ex)
+        KEEP.update(u for u in PREV if u.startswith(CIRC))
+    return out
+
+# Dal dicembre 2026 Victory Road annuncia alcuni tornei solo sul sito del circuito (circuit.victoryroad.pro),
+# senza la pagina vr-... sul sito principale (il loro «More info» dava 404): si leggono anche da li'.
+CIRC = "https://circuit.victoryroad.pro/"
+
+def vr_circuito(gia):
+    """Tornei del circuito VR non ancora finiti e senza pagina sul sito principale. gia = slug gia' trovati."""
+    out, now = [], datetime.now(timezone.utc)
+    home = get(CIRC)
+    for blocco in re.split(r'<div class="row">', home)[1:]:
+        sl = re.search(r'href="/tournament/([a-z0-9-]+)"', blocco)
+        nome = re.search(r'class="row-name">([^<]+)<', blocco)
+        if not sl or not nome or sl[1] in gia or "Champion" in blocco:
+            continue  # finito (c'e' il campione) o gia' preso dalla pagina VR
+        dt = re.search(r'class="row-date">(\d{1,2}) ([A-Za-z]{3})[a-z]*<.*?class="row-time">(\d{1,2}):(\d{2}) UTC', blocco, re.S)
+        sigle = [m[:3] for m in MESI]
+        if not dt or dt[2].lower() not in sigle:
+            print("Circuito VR: %s senza data riconoscibile" % nome[1])
+            continue
+        mese = sigle.index(dt[2].lower()) + 1
+        anno = now.year + (1 if mese < now.month - 6 else 0) - (1 if mese > now.month + 6 else 0)
+        inizio = datetime(anno, mese, int(dt[1]), int(dt[3]), int(dt[4]), tzinfo=timezone.utc).astimezone(ROME)
+        reg = re.search(r"Regulation Set (M-[A-Z])", blocco)
+        signup = None
+        try:
+            time.sleep(1)
+            sg = re.search(r'href="(https://battlefy\.com/victoryroad/[\w-]+/[0-9a-f]{24}[^"#]*)"', get(CIRC + "tournament/" + sl[1]))
+            signup = html.unescape(sg[1]) if sg else None
+        except Exception as ex:
+            print("Circuito VR: pagina di %s non letta: %s" % (sl[1], ex))
+        out.append({
+            "name": html.unescape(nome[1]).strip().replace("Victory Road ", "VR ", 1), "org": "Victory Road", "mode": "online", "type": "Torneo",
+            "fee": None, "cur": None, "feeNote": None, "cash": True, "prize": "montepremi",
+            "reg": reg[1] if reg else None, "bo": None,
+            "date": inizio.strftime("%Y-%m-%d"), "end": None, "time": inizio.strftime("%H:%M"),
+            "url": CIRC + "tournament/" + sl[1], "signup": signup,
+        })
+        if "badge-live" in blocco:
+            out[-1]["vrLive"] = True   # gia' in corso: si mostra, ma niente avviso in ritardo
     return out
 
 # ---------- Regionali ----------
@@ -537,6 +584,8 @@ def candidates(e):
     out = []
     low = ((e.get("name") or "") + " " + (e.get("org") or "")).lower()
     opened = bool(e.get("signup")) or "limitlesstcg.com" in (e.get("url") or "")
+    if e.get("vrLive"):
+        return out    # torneo VR trovato quando era gia' iniziato: niente avviso «nuovo torneo» a giochi fatti
     if e.get("mode") == "online" and e.get("cash") is True:
         out.append(("money", "new", "Torneo con premi"))
         if (e.get("players") or 0) > 33:

@@ -1381,7 +1381,7 @@ function goHash(){var m=location.hash.match(/^#e=([0-9a-z]+)$/);if(!m)return;var
 var ios=/iphone|ipad/i.test(navigator.userAgent),stand=(window.matchMedia&&window.matchMedia("(display-mode: standalone)").matches)||navigator.standalone;
 var inst=stand?"":(DEFER?' <button class="btn main" type="button" data-inst="1">Installa l\'app</button>':(ios?' <span class="meta">Per installare l\'app: tocca Condividi e poi "Aggiungi alla schermata Home".</span>':""));
 var b=$("sbar");b.hidden=false;
-if(ev){$("q").value=ev.name;st.q=ev.name.toLowerCase();st.mode="all";BK=false;st.prize="all";[].forEach.call(document.querySelectorAll("#f-prize [data-v]"),function(b){b.setAttribute("aria-pressed",String(b.dataset.v==="all"))});render();b.innerHTML='<b>Torneo condiviso</b> <button class="btn" type="button" data-sall="1">Mostra tutti</button>'+inst}
+if(ev){$("q").value=ev.name;st.q=ev.name.toLowerCase();st.mode="all";BK=false;st.prize="all";st.type=st.fee=st.reg=st.bo=st.ora=st.region=st.prov="";["f-fee","f-ora"].forEach(function(i){var x=$(i);if(x)x.value=""});CAL.on=false;document.querySelectorAll("#f-view button").forEach(function(x){x.setAttribute("aria-pressed",String(x.dataset.vw!=="cal"))});[].forEach.call(document.querySelectorAll("#f-prize [data-v]"),function(b){b.setAttribute("aria-pressed",String(b.dataset.v==="all"))});render();b.innerHTML='<b>Torneo condiviso</b> <button class="btn" type="button" data-sall="1">Mostra tutti</button>'+inst}
 else if(EVENTS.length){b.innerHTML='<b>Questo torneo non è più in elenco.</b> <button class="btn" type="button" data-sall="1">Mostra tutti</button>'+inst}
 else{b.hidden=true;return}
 window.scrollTo(0,0)}
@@ -1594,7 +1594,7 @@ fetch("annunci.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;retur
 var ANNGO=null;
 var DLINK={italiani:["news","it"],grandi:["news","big"],best:["news","best"],locali:["news","loc"],info:["all"],tutti:["all"],online:["all"],regionali:["regional"]};
 /* #cpbar apre la CP bar (link del widget) */
-function annGo(){if(location.hash==="#cpbar"){try{history.replaceState(history.state,"",location.pathname+location.search)}catch(e){}(function t(n){if(typeof window.cpOpen==="function")window.cpOpen();else if(n<40)setTimeout(function(){t(n+1)},150)})(0);return}
+function annGo(){if(/^#e=/.test(location.hash)){goHash();return}if(location.hash==="#cpbar"){try{history.replaceState(history.state,"",location.pathname+location.search)}catch(e){}(function t(n){if(typeof window.cpOpen==="function")window.cpOpen();else if(n<40)setTimeout(function(){t(n+1)},150)})(0);return}
 var h=location.hash,m=h.match(/^#annuncio-(\d+)$/),d=h.match(/^#([a-z]+)$/),v=h.match(/^#vr-([a-z0-9-]+)$/),lo=h.match(/^#locali-([a-z0-9]+)$/),sg=h.match(/^#stats-(vr|reg)(?:-([a-z0-9-]+))?$/),ca=h.match(/^#cal-(\d{4})-(\d{2})-(\d{2})$/),mode="news",wantBK=false;
 /* widget Calendario dell'app: apre il calendario su quel giorno (#cal-AAAA-MM-GG) */
 if(ca){VRGO=null;CAL.on=true;CAL.y=+ca[1];CAL.m=+ca[2]-1;CAL.day=ca[1]+"-"+ca[2]+"-"+ca[3];document.querySelectorAll("#f-view button").forEach(function(x){x.setAttribute("aria-pressed",x.dataset.vw==="cal")});try{history.replaceState(history.state,"",location.pathname+location.search)}catch(e){}mode="all"}

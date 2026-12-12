@@ -319,6 +319,22 @@ def vr_top8(link, data=None):
     d = data or vr_page(link)
     return ["%d. %s%s%s" % (r["pos"], r["pl"], (" (%s)" % r["cc"]) if r["cc"] else "", (" - " + r["pz"]) if r["pz"] else "") for r in d["rows"]]
 
+def vr_circuito_annunci():
+    """Tornei VR presi dal sito del circuito (in events.json) che non sono ancora iniziati: stesso avviso «iscrizioni aperte».
+    Il tocco apre la scheda del torneo nell'app. Dà [(nome, link, evento)]."""
+    out = []
+    try:
+        ora = datetime.now(ue.ROME)
+        for e in json.load(open("events.json", encoding="utf-8")).get("events") or []:
+            if not (e.get("url") or "").startswith(ue.CIRC) or e.get("vrLive") or not e.get("date"):
+                continue
+            inizio = datetime.strptime(e["date"] + " " + (e.get("time") or "23:59"), "%Y-%m-%d %H:%M").replace(tzinfo=ue.ROME)
+            if inizio > ora:
+                out.append((e["name"], e["url"], e))
+    except Exception as ex:
+        print("Tornei del circuito VR non letti:", ex)
+    return out
+
 def dataita(ev):
     try:
         a = datetime.fromisoformat(ev["date"]); b = datetime.fromisoformat(ev["end"]) if ev.get("end") else None
@@ -428,7 +444,7 @@ def main():
                 if vr_ready:  # la prima volta si memorizza soltanto
                     vr_new.append((pl, ev, link))
     ann = []  # annunci Victory Road con iscrizioni aperte (avviso "vrreg")
-    for nome, link, ev in vr_annunci(VR_HOME["html"] or ""):
+    for nome, link, ev in vr_annunci(VR_HOME["html"] or "") + vr_circuito_annunci():
         if ("R|%s" % nome) not in sent:
             sent.add("R|%s" % nome)
             ann.append((nome, link, ev))
@@ -460,7 +476,8 @@ def main():
                 ue.deliver(TOPIC, "Player in evidenza: %s" % x["pl"], "%s a %s%s" % (place(x["p"]), x["t"], (" (%s)" % x["d"]) if x.get("d") else ""),
                            ue.sito_url(TOPIC))   # il tocco apre la sezione Italiani dell'app (prima portava fuori, su Limitless)
         for nome, link, ev in ann:
-            ue.deliver_multi(["vrreg", "vr"], "Victory Road: iscrizioni aperte", "%s\n%s" % (nome, dataita(ev)), ue.sito_url("vr"))  # chi ha attivo "Victory Road" o la casella dedicata: un solo avviso
+            ue.deliver_multi(["vrreg", "vr"], "Victory Road: iscrizioni aperte", "%s\n%s" % (nome, dataita(ev)),
+                             ue.card_url(ev) if ev.get("url") else ue.sito_url("vr"))  # chi ha attivo "Victory Road" o la casella dedicata: un solo avviso
         for pl, ev, link in vr_new:
             data = vr_page(link)
             art = vr_article(ev, link, data)
