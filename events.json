@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T02:33:03+00:00",
+ "updated": "2026-12-12T05:33:17+00:00",
  "events": [
   {
    "name": "🧊 Glacial Shadows • Interno #3 🧊",
@@ -16,22 +16,6 @@
    "players": 8,
    "url": "https://play.limitlesstcg.com/tournament/6b17e88513afd1a674546a0e/details",
    "reg_letto": true
-  },
-  {
-   "name": "Meeklosh's Fight Night Friday | REG M-D",
-   "org": "",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-11",
-   "time": "21:00",
-   "players": 24,
-   "url": "https://play.limitlesstcg.com/tournament/6b19afd910f9412be58b94d1/details",
-   "bo_letto": true
   },
   {
    "name": "SoCal USPA Tryouts v1",
@@ -66,6 +50,38 @@
    "reg_letto": true
   },
   {
+   "name": "Pokemon Dominicana - Champions League #19",
+   "org": "",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-12",
+   "time": "01:30",
+   "players": 11,
+   "url": "https://play.limitlesstcg.com/tournament/6b195fcc13afd1a6745474bb/details",
+   "bo_letto": true
+  },
+  {
+   "name": "˗ˋˏ❤︎ˎˊ˗ Pomelo Late Night Practice (M-D)",
+   "org": "Pomelo",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-12",
+   "time": "05:00",
+   "players": 15,
+   "url": "https://play.limitlesstcg.com/tournament/6b1c3d4e0b0fde77631db691/details",
+   "reg_letto": true
+  },
+  {
    "name": "Texas Throwdown #4 [NTX + STX USPA Tryout]",
    "org": "SyncTours",
    "mode": "online",
@@ -79,22 +95,6 @@
    "time": "02:00",
    "players": 27,
    "url": "https://play.limitlesstcg.com/tournament/6b175cf213afd1a6745467a2/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Pokemon Dominicana - Champions League #19",
-   "org": "Smilegazer League",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-12",
-   "time": "01:30",
-   "players": 16,
-   "url": "https://play.limitlesstcg.com/tournament/6b195fcc13afd1a6745474bb/details",
    "reg_letto": true
   },
   {
@@ -130,22 +130,6 @@
    "reg_letto": true
   },
   {
-   "name": "˗ˋˏ❤︎ˎˊ˗ Pomelo Late Night Practice (M-D)",
-   "org": "Pomelo",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-12",
-   "time": "05:00",
-   "players": 15,
-   "url": "https://play.limitlesstcg.com/tournament/6b1c3d4e0b0fde77631db691/details",
-   "reg_letto": true
-  },
-  {
    "name": "Maddo's Cup #14 | 100€ for the Winner | Reg M-D",
    "org": "Maddo's Cup",
    "mode": "online",
@@ -157,7 +141,7 @@
    "bo": null,
    "date": "2026-12-12",
    "time": "10:00",
-   "players": 333,
+   "players": 350,
    "url": "https://play.limitlesstcg.com/tournament/6af9f938b2fccaf0272d3610/details",
    "reg_letto": true
   },
@@ -173,7 +157,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "16:00",
-   "players": 60,
+   "players": 61,
    "url": "https://play.limitlesstcg.com/tournament/6b171d6613afd1a6745463e2/details",
    "reg_letto": true
   },
@@ -189,7 +173,7 @@
    "bo": "Bo1",
    "date": "2026-12-12",
    "time": "17:00",
-   "players": 48,
+   "players": 50,
    "url": "https://play.limitlesstcg.com/tournament/6b18276a13afd1a674546c27/details",
    "reg_letto": true
   },
@@ -237,7 +221,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "21:00",
-   "players": 10,
+   "players": 12,
    "url": "https://play.limitlesstcg.com/tournament/6b12e9f7e0b5cca158bc3b1d/details",
    "reg_letto": true
   },
@@ -253,24 +237,8 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "21:30",
-   "players": 8,
+   "players": 10,
    "url": "https://play.limitlesstcg.com/tournament/6b1b5b2510f9412be58ba42c/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Regulation U December Challenge",
-   "org": "Regulation U Official",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-12",
-   "time": "22:00",
-   "players": 1,
-   "url": "https://play.limitlesstcg.com/tournament/6b103e39e0b5cca158bc22b0/details",
    "reg_letto": true
   },
   {
@@ -287,6 +255,22 @@
    "time": "22:00",
    "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b133bfee0b5cca158bc3fbc/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Regulation U December Challenge",
+   "org": "Regulation U Official",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-12",
+   "time": "22:00",
+   "players": 1,
+   "url": "https://play.limitlesstcg.com/tournament/6b103e39e0b5cca158bc22b0/details",
    "reg_letto": true
   },
   {
@@ -333,7 +317,7 @@
    "bo": "Bo3",
    "date": "2026-12-13",
    "time": "06:00",
-   "players": 36,
+   "players": 37,
    "url": "https://play.limitlesstcg.com/tournament/6b0698daada8eea1c94d233d/details",
    "reg_letto": true
   },
@@ -397,7 +381,7 @@
    "bo": "Bo1",
    "date": "2026-12-13",
    "time": "14:30",
-   "players": 8,
+   "players": 9,
    "url": "https://play.limitlesstcg.com/tournament/6b18279e13afd1a674546c2c/details",
    "reg_letto": true
   },
@@ -493,7 +477,7 @@
    "bo": "Bo3",
    "date": "2026-12-13",
    "time": "22:00",
-   "players": 0,
+   "players": 1,
    "url": "https://play.limitlesstcg.com/tournament/6b193af310f9412be58b9054/details",
    "reg_letto": true
   },
@@ -701,7 +685,7 @@
    "bo": "Bo3",
    "date": "2026-12-16",
    "time": "13:00",
-   "players": 18,
+   "players": 19,
    "url": "https://play.limitlesstcg.com/tournament/6b1a489c10f9412be58b9b99/details",
    "reg_letto": true
   },
@@ -844,7 +828,7 @@
    "reg": "M-D",
    "bo": "Bo3",
    "date": "2026-12-18",
-   "time": "18:45",
+   "time": "18:15",
    "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6ac969448a8383117e3e816c/details",
    "reg_letto": true,
@@ -1437,7 +1421,7 @@
    "reg": "M-D",
    "bo": "Bo3",
    "date": "2027-01-08",
-   "time": "18:40",
+   "time": "18:15",
    "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6ac96b0e115c12b73a5a011b/details",
    "reg_letto": true,
@@ -1502,7 +1486,7 @@
    "reg": "M-D",
    "bo": "Bo3",
    "date": "2027-01-15",
-   "time": "18:40",
+   "time": "18:20",
    "players": 3,
    "url": "https://play.limitlesstcg.com/tournament/6ac96e74115c12b73a5a0182/details",
    "reg_letto": true,
@@ -1654,7 +1638,7 @@
    "bo": null,
    "date": "2027-01-30",
    "time": "17:00",
-   "players": 60,
+   "players": 62,
    "url": "https://play.limitlesstcg.com/tournament/6a9efb1ca4272c53be649eb3/details",
    "reg_letto": true
   },
