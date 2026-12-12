@@ -605,6 +605,36 @@ def esito_finale(players, swiss):
     return {"v": v, "f": fi, "s": se}
 
 
+AVVISO_DAY_WORKFLOW = "avviso-inizio-day.yml"   # avviso «Iniziato il Day 1 / Day 2» (canale Regionali)
+
+
+def nome_torneo(ev):
+    """«Regionale di Atlanta», «Internazionale di Londra», «Special Event di Lisbona»... per il testo dell'avviso."""
+    k, c = str(ev.get("kind") or "").lower(), ev.get("city") or ev.get("name") or ""
+    t = "Internazionale" if "international" in k else "Special Event" if "special" in k else "Mondiale" if "world" in k else "Regionale"
+    return "%s di %s" % (t, c) if c else t
+
+
+def avvisa_giorno(ev, old, rounds, day1):
+    """Inizio del Day 1 (escono gli abbinamenti del round 1) e del Day 2 (primo round della fase 2): lancia il flusso che manda l'avviso.
+    Se la diretta trova il torneo gia' avanti non manda niente (sarebbe in ritardo). Non deve MAI bloccare la diretta.
+    Il flusso non manda mai due volte lo stesso avviso (stato in notify_day_state.json)."""
+    try:
+        g = 1 if (1 <= rounds <= 2 and not old.get("rounds")) else 2 if (day1 and not old.get("day1_rounds") and rounds <= day1 + 2) else 0
+        if not g:
+            return False
+        args = ["gh", "workflow", "run", AVVISO_DAY_WORKFLOW, "-f", "tipo=reg", "-f", "id=%s" % ev["id"],
+                "-f", "nome=%s" % nome_torneo(ev), "-f", "giorno=%d" % g, "-f", "data=%s" % (ev.get("start") or "")]
+        p = subprocess.run(args, capture_output=True, text=True, timeout=90)
+        if p.returncode == 0:
+            print("Inizio Day %d di %s: avviso lanciato." % (g, ev.get("city")))
+            return True
+        print("Inizio Day %d: l'avviso non e' partito (%s)." % (g, (p.stderr or p.stdout or "").strip()[:160]))
+    except Exception as ex:
+        print("Inizio Day: l'avviso non e' partito (%s)." % str(ex)[:160])
+    return False
+
+
 def avvisa_finale(ev, players, swiss):
     """Appena la finale della Top 8 e' decisa: lancia il lavoro che manda l'avviso «Vincitore Regionale» (canale winner).
     Non deve MAI bloccare o rompere la diretta: ogni problema si scrive e basta (l'avviso di Limitless resta il piano B)."""
@@ -990,6 +1020,8 @@ def collect(ev, write):
     print("File salvati in %s/ (%s)" % (folder, "cambiati" if any(ch) else "nessuna modifica"))
     if LIVE_ATTIVO and finale_alle and not old.get("finale_alle"):   # la finale e' appena stata decisa: una sola volta
         avvisa_finale(ev, players, swiss)
+    if LIVE_ATTIVO and status == "running":
+        avvisa_giorno(ev, old, swiss_total, day1)
     return any(ch)
 
 # ---------- eventi del round (per pubblicare subito i momenti importanti) ----------
