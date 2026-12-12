@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:33:10+00:00",
+ "updated": "2026-12-12T10:32:53+00:00",
  "events": [
   {
    "name": "🧊 Glacial Shadows • Interno #3 🧊",
@@ -35,7 +35,7 @@
   },
   {
    "name": "˗ˋˏ❤︎ˎˊ˗ Pomelo Late Night Practice (M-D)",
-   "org": "Pomelo",
+   "org": "",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
@@ -45,8 +45,24 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "05:00",
-   "players": 15,
+   "players": 22,
    "url": "https://play.limitlesstcg.com/tournament/6b1c3d4e0b0fde77631db691/details",
+   "bo_letto": true
+  },
+  {
+   "name": "Maddo's Cup #14 | 100€ for the Winner | Reg M-D",
+   "org": "Maddo's Cup",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "100€",
+   "reg": "M-D",
+   "bo": null,
+   "date": "2026-12-12",
+   "time": "10:00",
+   "players": 395,
+   "url": "https://play.limitlesstcg.com/tournament/6af9f938b2fccaf0272d3610/details",
    "reg_letto": true
   },
   {
@@ -66,22 +82,6 @@
    "reg_letto": true
   },
   {
-   "name": "Maddo's Cup #14 | 100€ for the Winner | Reg M-D",
-   "org": "Maddo's Cup",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": true,
-   "prize": "100€",
-   "reg": "M-D",
-   "bo": null,
-   "date": "2026-12-12",
-   "time": "10:00",
-   "players": 395,
-   "url": "https://play.limitlesstcg.com/tournament/6af9f938b2fccaf0272d3610/details",
-   "reg_letto": true
-  },
-  {
    "name": "Wolfey Patreon Tournament - Pokémon Champions #6",
    "org": "Wolfey Sub Server",
    "mode": "online",
@@ -93,7 +93,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "16:00",
-   "players": 61,
+   "players": 60,
    "url": "https://play.limitlesstcg.com/tournament/6b171d6613afd1a6745463e2/details",
    "reg_letto": true
   },
@@ -109,7 +109,7 @@
    "bo": "Bo1",
    "date": "2026-12-12",
    "time": "17:00",
-   "players": 60,
+   "players": 68,
    "url": "https://play.limitlesstcg.com/tournament/6b18276a13afd1a674546c27/details",
    "reg_letto": true
   },
@@ -141,7 +141,7 @@
    "bo": null,
    "date": "2026-12-12",
    "time": "19:00",
-   "players": 16,
+   "players": 17,
    "url": "https://play.limitlesstcg.com/tournament/6b039319ada8eea1c94d0853/details",
    "reg_letto": true
   },
@@ -157,7 +157,7 @@
    "bo": "Bo3",
    "date": "2026-12-12",
    "time": "21:00",
-   "players": 14,
+   "players": 16,
    "url": "https://play.limitlesstcg.com/tournament/6b12e9f7e0b5cca158bc3b1d/details",
    "reg_letto": true
   },
@@ -178,22 +178,6 @@
    "reg_letto": true
   },
   {
-   "name": "Thavorian Trials 16 M-D",
-   "org": "Thavorian Skies",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-12",
-   "time": "22:00",
-   "players": 5,
-   "url": "https://play.limitlesstcg.com/tournament/6b133bfee0b5cca158bc3fbc/details",
-   "reg_letto": true
-  },
-  {
    "name": "Regulation U December Challenge",
    "org": "Regulation U Official",
    "mode": "online",
@@ -207,6 +191,22 @@
    "time": "22:00",
    "players": 1,
    "url": "https://play.limitlesstcg.com/tournament/6b103e39e0b5cca158bc22b0/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Thavorian Trials 16 M-D",
+   "org": "Thavorian Skies",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-12",
+   "time": "22:00",
+   "players": 5,
+   "url": "https://play.limitlesstcg.com/tournament/6b133bfee0b5cca158bc3fbc/details",
    "reg_letto": true
   },
   {
@@ -253,7 +253,7 @@
    "bo": "Bo3",
    "date": "2026-12-13",
    "time": "06:00",
-   "players": 37,
+   "players": 40,
    "url": "https://play.limitlesstcg.com/tournament/6b0698daada8eea1c94d233d/details",
    "reg_letto": true
   },
@@ -269,7 +269,7 @@
    "bo": "Bo3",
    "date": "2026-12-13",
    "time": "12:00",
-   "players": 24,
+   "players": 26,
    "url": "https://play.limitlesstcg.com/tournament/6b157d0a7af758ea4ced1b3f/details",
    "reg_letto": true
   },
@@ -301,7 +301,7 @@
    "bo": "Bo3",
    "date": "2026-12-13",
    "time": "14:00",
-   "players": 14,
+   "players": 15,
    "url": "https://play.limitlesstcg.com/tournament/6b16324a10f9412be58b7a34/details",
    "reg_letto": true
   },
@@ -333,7 +333,7 @@
    "bo": "Bo3",
    "date": "2026-12-13",
    "time": "15:00",
-   "players": 3,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b111428ada8eea1c94d803a/details",
    "reg_letto": true
   },
@@ -755,6 +755,22 @@
    "reg_letto": true
   },
   {
+   "name": "Friday Fight Night 86! $50 Prize & Team Report M-D",
+   "org": "Team Rainbow Gaming",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "$50",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-19",
+   "time": "00:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b1d054ad3a8bbad63667e92/details",
+   "reg_letto": true
+  },
+  {
    "name": "Mamoswine Online 12-18-26",
    "org": "MinnDak VGC",
    "mode": "online",
@@ -798,7 +814,7 @@
    "bo": null,
    "date": "2026-12-19",
    "time": "16:00",
-   "players": 16,
+   "players": 17,
    "url": "https://play.limitlesstcg.com/tournament/6aec7b2b0c463890f304bd09/details",
    "reg_letto": true
   },
