@@ -5,6 +5,30 @@
  ],
  "richieste": [
   {
+   "id": "sto-15503686",
+   "v": 3,
+   "tipo": "storia",
+   "storia": true,
+   "rif": 0,
+   "creata": "2026-12-13T19:30:42Z",
+   "titolo": "Storia: Matthew Henry vince",
+   "sotto": "VR December Challenge #1",
+   "img": "social/img/sto-15503686.jpg",
+   "link": "https://rakings.github.io/VGCrAKings/#stats-vr-vr-dec26",
+   "ig": {
+    "stato": "da approvare",
+    "testo": "Tag:"
+   },
+   "x": {
+    "stato": "da approvare",
+    "testo": "🏆 Matthew Henry (AU) wins VR December Challenge #1!\nTop 8: 2nd Shunsuke Minami, 3rd Federico Camporesi, 4th Ryan Loseto, 5th Louis Markl, 6th Eanna Hayes, 7th Shohei Kimura, 8th Mattia Cognetta\nTeams and results in the app 👇\nhttps://rakings.github.io/VGCrAKings/#stats-vr-vr-dec26\n#PokemonChampions #VGC"
+   },
+   "yt": {
+    "stato": "da approvare",
+    "testo": "Tag #Shorts"
+   }
+  },
+  {
    "id": "mon-202650",
    "v": 3,
    "tipo": "money",
@@ -316,7 +340,8 @@
   "mon-202649",
   "reg-224764828",
   "sto-174879958",
-  "mon-202650"
+  "mon-202650",
+  "sto-15503686"
  ],
  "tornei_dal": "2026-11-16T07:51:42Z",
  "storie_dal": "2026-11-16T08:29:54Z",
