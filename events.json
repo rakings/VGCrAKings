@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:03:23+00:00",
+ "updated": "2026-12-13T18:02:10+00:00",
  "events": [
   {
    "name": "Sunday Showdown #9",
@@ -31,6 +31,22 @@
    "time": "13:00",
    "players": 12,
    "url": "https://play.limitlesstcg.com/tournament/6b1a79c413afd1a674547d1d/details",
+   "bo_letto": true
+  },
+  {
+   "name": "Delites Champions Cup #6 (Reg M-D+Shinies to T4)",
+   "org": "",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-13",
+   "time": "12:00",
+   "players": 62,
+   "url": "https://play.limitlesstcg.com/tournament/6b157d0a7af758ea4ced1b3f/details",
    "bo_letto": true
   },
   {
@@ -98,22 +114,6 @@
    "reg_letto": true
   },
   {
-   "name": "Delites Champions Cup #6 (Reg M-D+Shinies to T4)",
-   "org": "Delites Esports",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-13",
-   "time": "12:00",
-   "players": 73,
-   "url": "https://play.limitlesstcg.com/tournament/6b157d0a7af758ea4ced1b3f/details",
-   "reg_letto": true
-  },
-  {
    "name": "Women's League VGC #24",
    "org": "The Underground",
    "mode": "online",
@@ -141,7 +141,7 @@
    "bo": "Bo3",
    "date": "2026-12-13",
    "time": "21:30",
-   "players": 57,
+   "players": 74,
    "url": "https://play.limitlesstcg.com/tournament/6b1e01250b0fde77631dcba8/details",
    "reg_letto": true
   },
@@ -157,7 +157,7 @@
    "bo": "Bo3",
    "date": "2026-12-13",
    "time": "22:00",
-   "players": 3,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b193af310f9412be58b9054/details",
    "reg_letto": true
   },
@@ -205,7 +205,7 @@
    "bo": "Bo3",
    "date": "2026-12-14",
    "time": "01:00",
-   "players": 8,
+   "players": 9,
    "url": "https://play.limitlesstcg.com/tournament/6b1e1660d3a8bbad636689ed/details",
    "reg_letto": true
   },
@@ -221,7 +221,7 @@
    "bo": "Bo3",
    "date": "2026-12-14",
    "time": "01:30",
-   "players": 1,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b1df2000b0fde77631dcb36/details",
    "reg_letto": true
   },
@@ -237,7 +237,7 @@
    "bo": "Bo3",
    "date": "2026-12-14",
    "time": "02:00",
-   "players": 21,
+   "players": 22,
    "url": "https://play.limitlesstcg.com/tournament/6b175aa410f9412be58b8553/details",
    "reg_letto": true
   },
@@ -333,7 +333,7 @@
    "bo": null,
    "date": "2026-12-14",
    "time": "23:00",
-   "players": 8,
+   "players": 9,
    "url": "https://play.limitlesstcg.com/tournament/6ac16ebf85920e4d25363472/details",
    "reg_letto": true
   },
@@ -445,7 +445,7 @@
    "bo": "Bo3",
    "date": "2026-12-15",
    "time": "19:00",
-   "players": 2,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b1eb65bd3a8bbad63668e30/details",
    "reg_letto": true
   },
@@ -589,7 +589,7 @@
    "bo": "Bo3",
    "date": "2026-12-17",
    "time": "17:00",
-   "players": 3,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b1c22d30b0fde77631db5f4/details",
    "reg_letto": true
   },
@@ -846,7 +846,7 @@
    "bo": "Bo3",
    "date": "2026-12-20",
    "time": "00:00",
-   "players": 18,
+   "players": 19,
    "url": "https://play.limitlesstcg.com/tournament/6b16261613afd1a674545d12/details",
    "reg_letto": true
   },
@@ -958,7 +958,7 @@
    "bo": "Bo3",
    "date": "2026-12-21",
    "time": "13:30",
-   "players": 31,
+   "players": 43,
    "url": "https://play.limitlesstcg.com/tournament/6b1bb051d3a8bbad6366701c/details",
    "reg_letto": true
   },
