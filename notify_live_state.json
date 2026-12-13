@@ -24,6 +24,13 @@
    "city": "Las Vegas",
    "winner": "Raghav Malaviya",
    "t": "2026-12-07T02:13:26Z"
+  },
+  {
+   "id": "vr-dec26",
+   "tipo": "vr",
+   "name": "VR December Challenge #1",
+   "winner": "Matthew Henry",
+   "t": "2026-12-13T18:46:59Z"
   }
  ]
 }
