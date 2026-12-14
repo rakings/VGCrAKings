@@ -568,13 +568,23 @@
    ],
    "sorpresa": 0,
    "stato": ""
+  },
+  "2027-europe-pokemon-international-championships": {
+   "name": "Europe International Championships",
+   "link": "https://rk9.gg/events/pokemon",
+   "waves": [
+    "2026-12-15T19:00:00+00:00",
+    "2026-12-16T09:00:00+00:00"
+   ],
+   "sorpresa": 0,
+   "stato": ""
   }
  },
  "vr_controllo": {
   "ok": true,
-  "quando": "2026-12-14T15:21+00:00",
-  "pagine": 29,
-  "senza_pagina": 3,
+  "quando": "2026-12-14T19:47+00:00",
+  "pagine": 30,
+  "senza_pagina": 2,
   "errori": 0,
   "problemi": []
  }
