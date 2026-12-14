@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T02:35:13+00:00",
+ "updated": "2026-12-14T05:33:19+00:00",
  "events": [
   {
    "name": "Torneo - Juntada diciembre 13",
@@ -18,54 +18,6 @@
    "bo_letto": true
   },
   {
-   "name": "biffpipp’s Battle Frontier - CHAMPS M-D TOUR #2",
-   "org": "",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-13",
-   "time": "22:00",
-   "players": 9,
-   "url": "https://play.limitlesstcg.com/tournament/6b193af310f9412be58b9054/details",
-   "bo_letto": true
-  },
-  {
-   "name": "Women's League VGC #24",
-   "org": "",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-13",
-   "time": "21:00",
-   "players": 12,
-   "url": "https://play.limitlesstcg.com/tournament/6b15b46c10f9412be58b745a/details",
-   "bo_letto": true
-  },
-  {
-   "name": "⛩️Chadweezy95 VGC $15 | SHINY REGIS | TMEp45!⛩️",
-   "org": "Chadweezy95",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": true,
-   "prize": "$15",
-   "reg": "M-C",
-   "bo": "Bo3",
-   "date": "2026-12-13",
-   "time": "21:30",
-   "players": 122,
-   "url": "https://play.limitlesstcg.com/tournament/6b1e01250b0fde77631dcba8/details",
-   "reg_letto": true
-  },
-  {
    "name": "Spotlight Cup #1",
    "org": "Grombrooklyn Gaming",
    "mode": "online",
@@ -80,6 +32,22 @@
    "players": 9,
    "url": "https://play.limitlesstcg.com/tournament/6b111428ada8eea1c94d803a/details",
    "reg_letto": true
+  },
+  {
+   "name": "Texas Tossup #1 [NTX + STX USPA Tryout]",
+   "org": "",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-14",
+   "time": "01:00",
+   "players": 22,
+   "url": "https://play.limitlesstcg.com/tournament/6b1e1660d3a8bbad636689ed/details",
+   "bo_letto": true
   },
   {
    "name": "Sunday Nightmare Invitational 10- MD",
@@ -146,38 +114,6 @@
    "reg_letto": true
   },
   {
-   "name": "Texas Tossup #1 [NTX + STX USPA Tryout]",
-   "org": "SyncTours",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-14",
-   "time": "01:00",
-   "players": 16,
-   "url": "https://play.limitlesstcg.com/tournament/6b1e1660d3a8bbad636689ed/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Test",
-   "org": "Mahir PokéVgc",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": "Bo1",
-   "date": "2026-12-14",
-   "time": "02:07",
-   "players": 1,
-   "url": "https://play.limitlesstcg.com/tournament/6b1f414cd3a8bbad636693eb/details",
-   "reg_letto": true
-  },
-  {
    "name": "Regidrago Rampage - Themed Cup #1",
    "org": "BoTS PTCG Pocket",
    "mode": "online",
@@ -189,7 +125,7 @@
    "bo": "Bo3",
    "date": "2026-12-14",
    "time": "07:30",
-   "players": 45,
+   "players": 47,
    "url": "https://play.limitlesstcg.com/tournament/6b12ebf6ada8eea1c94d8f5e/details",
    "reg_letto": true
   },
@@ -221,7 +157,7 @@
    "bo": "Bo3",
    "date": "2026-12-14",
    "time": "20:00",
-   "players": 10,
+   "players": 12,
    "url": "https://play.limitlesstcg.com/tournament/6b1786df10f9412be58b870a/details",
    "reg_letto": true
   },
@@ -237,7 +173,7 @@
    "bo": null,
    "date": "2026-12-14",
    "time": "23:00",
-   "players": 11,
+   "players": 14,
    "url": "https://play.limitlesstcg.com/tournament/6ac16ebf85920e4d25363472/details",
    "reg_letto": true
   },
@@ -253,7 +189,7 @@
    "bo": "Bo3",
    "date": "2026-12-15",
    "time": "00:30",
-   "players": 3,
+   "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6b1ec13fd3a8bbad63668e84/details",
    "reg_letto": true
   },
@@ -285,7 +221,7 @@
    "bo": "Bo3",
    "date": "2026-12-15",
    "time": "01:30",
-   "players": 7,
+   "players": 8,
    "url": "https://play.limitlesstcg.com/tournament/6b11ca00e0b5cca158bc3006/details",
    "reg_letto": true
   },
@@ -445,7 +381,7 @@
    "bo": "Bo3",
    "date": "2026-12-16",
    "time": "19:00",
-   "players": 23,
+   "players": 24,
    "url": "https://play.limitlesstcg.com/tournament/6afff3f6e0b5cca158bb96d1/details",
    "reg_letto": true
   },
@@ -477,7 +413,7 @@
    "bo": "Bo3",
    "date": "2026-12-17",
    "time": "00:00",
-   "players": 12,
+   "players": 14,
    "url": "https://play.limitlesstcg.com/tournament/6b1aa07613afd1a674547e00/details",
    "reg_letto": true
   },
@@ -493,7 +429,7 @@
    "bo": "Bo3",
    "date": "2026-12-17",
    "time": "00:40",
-   "players": 7,
+   "players": 8,
    "url": "https://play.limitlesstcg.com/tournament/6b1c7eb70b0fde77631db9ef/details",
    "reg_letto": true
   },
@@ -573,7 +509,7 @@
    "bo": "Bo3",
    "date": "2026-12-18",
    "time": "13:00",
-   "players": 27,
+   "players": 29,
    "url": "https://play.limitlesstcg.com/tournament/6b1742a910f9412be58b8333/details",
    "reg_letto": true
   },
@@ -589,7 +525,7 @@
    "bo": "Bo3",
    "date": "2026-12-18",
    "time": "14:00",
-   "players": 2,
+   "players": 3,
    "url": "https://play.limitlesstcg.com/tournament/6b1ef825d3a8bbad63669022/details",
    "reg_letto": true
   },
@@ -627,6 +563,22 @@
    "reg_letto": true
   },
   {
+   "name": "Metal's Meteor Mash-Up #12 - TOP 4 GRAPHIC REG MD",
+   "org": "Metal VGC Weeklies",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-18",
+   "time": "22:00",
+   "players": 4,
+   "url": "https://play.limitlesstcg.com/tournament/6b1f5adad3a8bbad636694f2/details",
+   "reg_letto": true
+  },
+  {
    "name": "Friday Fight Night 86! $50 Prize & Team Report M-D",
    "org": "Team Rainbow Gaming",
    "mode": "online",
@@ -638,7 +590,7 @@
    "bo": "Bo3",
    "date": "2026-12-19",
    "time": "00:00",
-   "players": 17,
+   "players": 19,
    "url": "https://play.limitlesstcg.com/tournament/6b1d054ad3a8bbad63667e92/details",
    "reg_letto": true
   },
@@ -670,7 +622,7 @@
    "bo": "Bo3",
    "date": "2026-12-19",
    "time": "13:00",
-   "players": 29,
+   "players": 31,
    "url": "https://play.limitlesstcg.com/tournament/6b1a489c10f9412be58b9b99/details",
    "reg_letto": true
   },
@@ -723,22 +675,6 @@
    "reg_letto": true
   },
   {
-   "name": "RookideeVGC Qualifier| Prize Shiny Archaludon",
-   "org": "RookideeVGC",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": null,
-   "date": "2026-12-19",
-   "time": "18:00",
-   "players": 5,
-   "url": "https://play.limitlesstcg.com/tournament/6b05129cada8eea1c94d1966/details",
-   "reg_letto": true
-  },
-  {
    "name": "Risen Open League #4 Reg M-D",
    "org": "Risen Esports VGC",
    "mode": "online",
@@ -752,6 +688,22 @@
    "time": "18:00",
    "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b01d2d5ada8eea1c94cfb1b/details",
+   "reg_letto": true
+  },
+  {
+   "name": "RookideeVGC Qualifier| Prize Shiny Archaludon",
+   "org": "RookideeVGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": null,
+   "date": "2026-12-19",
+   "time": "18:00",
+   "players": 5,
+   "url": "https://play.limitlesstcg.com/tournament/6b05129cada8eea1c94d1966/details",
    "reg_letto": true
   },
   {
@@ -798,7 +750,7 @@
    "bo": "Bo3",
    "date": "2026-12-20",
    "time": "00:00",
-   "players": 20,
+   "players": 21,
    "url": "https://play.limitlesstcg.com/tournament/6b16261613afd1a674545d12/details",
    "reg_letto": true
   },
@@ -926,7 +878,7 @@
    "bo": "Bo3",
    "date": "2026-12-21",
    "time": "03:00",
-   "players": 4,
+   "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6b15d5ab13afd1a674545b60/details",
    "reg_letto": true
   },
@@ -942,7 +894,7 @@
    "bo": "Bo3",
    "date": "2026-12-21",
    "time": "13:30",
-   "players": 76,
+   "players": 88,
    "url": "https://play.limitlesstcg.com/tournament/6b1bb051d3a8bbad6366701c/details",
    "reg_letto": true
   },
@@ -1022,7 +974,7 @@
    "bo": "Bo3",
    "date": "2026-12-23",
    "time": "19:00",
-   "players": 3,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6afff40aada8eea1c94ce8cc/details",
    "reg_letto": true
   },
@@ -1070,7 +1022,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "07:00",
-   "players": 18,
+   "players": 21,
    "url": "https://play.limitlesstcg.com/tournament/6b18d3fb13afd1a6745472c7/details",
    "reg_letto": true
   },
@@ -1246,7 +1198,7 @@
    "bo": null,
    "date": "2026-12-31",
    "time": "19:00",
-   "players": 1,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6ae33a4422fd412b92a4f459/details",
    "reg_letto": true
   },
@@ -1542,7 +1494,7 @@
    "bo": null,
    "date": "2027-01-30",
    "time": "17:00",
-   "players": 76,
+   "players": 77,
    "url": "https://play.limitlesstcg.com/tournament/6a9efb1ca4272c53be649eb3/details",
    "reg_letto": true
   },
