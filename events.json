@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:32:51+00:00",
+ "updated": "2026-12-14T12:06:11+00:00",
  "events": [
   {
    "name": "🍬 CARAMELO RARO #9 - Prize Shiny Heatran & Latias",
@@ -34,6 +34,22 @@
    "reg_letto": true
   },
   {
+   "name": "Tartan Takedown 57 - [Champions - Reg M-D]",
+   "org": "Scotland VGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-14",
+   "time": "12:40",
+   "players": 3,
+   "url": "https://play.limitlesstcg.com/tournament/6b1fd5880b0fde77631ddbf9/details",
+   "reg_letto": true
+  },
+  {
    "name": "🎂Prof. Kai’s 4 Year Anniversary 🎂",
    "org": "ProfessorKai’s Tournaments",
    "mode": "online",
@@ -45,7 +61,7 @@
    "bo": null,
    "date": "2026-12-14",
    "time": "18:00",
-   "players": 21,
+   "players": 24,
    "url": "https://play.limitlesstcg.com/tournament/6ae3326080a8f79408d20bc2/details",
    "reg_letto": true
   },
@@ -61,7 +77,7 @@
    "bo": "Bo3",
    "date": "2026-12-14",
    "time": "20:00",
-   "players": 18,
+   "players": 21,
    "url": "https://play.limitlesstcg.com/tournament/6b1786df10f9412be58b870a/details",
    "reg_letto": true
   },
@@ -77,7 +93,7 @@
    "bo": null,
    "date": "2026-12-14",
    "time": "23:00",
-   "players": 18,
+   "players": 20,
    "url": "https://play.limitlesstcg.com/tournament/6ac16ebf85920e4d25363472/details",
    "reg_letto": true
   },
@@ -109,7 +125,7 @@
    "bo": "Bo3",
    "date": "2026-12-15",
    "time": "00:30",
-   "players": 7,
+   "players": 8,
    "url": "https://play.limitlesstcg.com/tournament/6b1ec13fd3a8bbad63668e84/details",
    "reg_letto": true
   },
@@ -125,7 +141,7 @@
    "bo": "Bo3",
    "date": "2026-12-15",
    "time": "01:00",
-   "players": 3,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b1d9b600b0fde77631dc7e1/details",
    "reg_letto": true
   },
@@ -141,7 +157,7 @@
    "bo": "Bo3",
    "date": "2026-12-15",
    "time": "01:30",
-   "players": 11,
+   "players": 12,
    "url": "https://play.limitlesstcg.com/tournament/6b11ca00e0b5cca158bc3006/details",
    "reg_letto": true
   },
@@ -194,22 +210,6 @@
    "reg_letto": true
   },
   {
-   "name": "Beans! #7 M-D Shiny Prizes PAIRINGS PAUSE FOR EUIC",
-   "org": "Bean Battles",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-15",
-   "time": "19:00",
-   "players": 4,
-   "url": "https://play.limitlesstcg.com/tournament/6b185c4213afd1a674546e28/details",
-   "reg_letto": true
-  },
-  {
    "name": "Mons at Noon - #2 - $10 Prize!",
    "org": "Cards At Night",
    "mode": "online",
@@ -223,6 +223,22 @@
    "time": "19:00",
    "players": 9,
    "url": "https://play.limitlesstcg.com/tournament/6b1eb65bd3a8bbad63668e30/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Beans! #7 M-D Shiny Prizes PAIRINGS PAUSE FOR EUIC",
+   "org": "Bean Battles",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-15",
+   "time": "19:00",
+   "players": 4,
+   "url": "https://play.limitlesstcg.com/tournament/6b185c4213afd1a674546e28/details",
    "reg_letto": true
   },
   {
@@ -429,7 +445,7 @@
    "bo": "Bo3",
    "date": "2026-12-18",
    "time": "13:00",
-   "players": 31,
+   "players": 32,
    "url": "https://play.limitlesstcg.com/tournament/6b1742a910f9412be58b8333/details",
    "reg_letto": true
   },
@@ -494,7 +510,7 @@
    "bo": "Bo3",
    "date": "2026-12-18",
    "time": "22:00",
-   "players": 5,
+   "players": 6,
    "url": "https://play.limitlesstcg.com/tournament/6b1f5adad3a8bbad636694f2/details",
    "reg_letto": true
   },
@@ -563,22 +579,6 @@
    "reg_letto": true
   },
   {
-   "name": "PokeBros Invitational 2026",
-   "org": "Nino",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": null,
-   "date": "2026-12-19",
-   "time": "17:00",
-   "players": 0,
-   "url": "https://play.limitlesstcg.com/tournament/pokebros2026/details",
-   "reg_letto": true
-  },
-  {
    "name": "Virtual Cheese League Friendly 12/19/26",
    "org": "SimplyGabby",
    "mode": "online",
@@ -592,6 +592,22 @@
    "time": "17:00",
    "players": 14,
    "url": "https://play.limitlesstcg.com/tournament/6af4db92dcbca32da6c4ea4c/details",
+   "reg_letto": true
+  },
+  {
+   "name": "PokeBros Invitational 2026",
+   "org": "Nino",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": null,
+   "date": "2026-12-19",
+   "time": "17:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/pokebros2026/details",
    "reg_letto": true
   },
   {
@@ -670,7 +686,7 @@
    "bo": "Bo3",
    "date": "2026-12-20",
    "time": "00:00",
-   "players": 21,
+   "players": 22,
    "url": "https://play.limitlesstcg.com/tournament/6b16261613afd1a674545d12/details",
    "reg_letto": true
   },
@@ -814,7 +830,7 @@
    "bo": "Bo3",
    "date": "2026-12-21",
    "time": "13:30",
-   "players": 113,
+   "players": 121,
    "url": "https://play.limitlesstcg.com/tournament/6b1bb051d3a8bbad6366701c/details",
    "reg_letto": true
   },
@@ -1150,7 +1166,7 @@
    "bo": "Bo3",
    "date": "2027-01-02",
    "time": "15:00",
-   "players": 41,
+   "players": 43,
    "url": "https://play.limitlesstcg.com/tournament/6b0e2882ada8eea1c94d69db/details",
    "reg_letto": true
   },
