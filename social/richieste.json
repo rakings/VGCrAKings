@@ -5,6 +5,34 @@
  ],
  "richieste": [
   {
+   "id": "mon-202651",
+   "v": 3,
+   "tipo": "money",
+   "rif": 0,
+   "creata": "2026-12-14T07:30:32Z",
+   "titolo": "Money tournament · 14–20 dicembre",
+   "sotto": "5 tornei, dal premio piu' alto",
+   "img": "social/img/mon-202651-1.jpg",
+   "imgs": [
+    "social/img/mon-202651-1.jpg",
+    "social/img/mon-202651-2.jpg",
+    "social/img/mon-202651-3.jpg"
+   ],
+   "link": "https://rakings.github.io/VGCrAKings/#online",
+   "ig": {
+    "stato": "da approvare",
+    "testo": "💰 Pokémon VGC money tournaments this week · Dec 14–20\n\n1. $ 3,00. · Torneio Posseyddon Brasil R$ 3,00. Inscrição (Sun Dec 20 · 14:00 CET)\n2. £116 · Christmas Charity Tour|M-D|£116 Prize Pot|£5 Entry (Sat Dec 19 · 16:00 CET)\n3. $50 · Friday Fight Night 86! $50 Prize & Team Report M-D (Sat Dec 19 · 00:00 CET)\n4. $10 · Mons at Noon - #2 - $10 Prize! (Tue Dec 15 · 19:00 CET)\n5. Cash · Amyverse VGC Champions Arena #23 Cash Prize! (Mon Dec 14 · 20:00 CET)\n\n🔖 Save it for the week and share it with your teammates.\nSign-ups and reminders: rAKings VGC app, link in bio 📲\n\n#PokemonChampions #PokemonVGC #VGC #MoneyTournament #PokemonTournament"
+   },
+   "x": {
+    "stato": "da approvare",
+    "testo": "💰 Money tournaments of the week (Dec 14–20)\n1) $ 3,00. Torneio Posseyddon Brasil R$ 3,00.…\n2) £116 Christmas Charity Tour|M-D|£116 Prize…\n3) $50 Friday Fight Night 86! $50 Prize & Team…\nAll of them in the app 👇\nhttps://rakings.github.io/VGCrAKings/#online\n#PokemonChampions #VGC"
+   },
+   "yt": {
+    "stato": "da approvare",
+    "testo": "💰 Pokémon VGC money tournaments this week · Dec 14–20 #Shorts"
+   }
+  },
+  {
    "id": "sto-15503686",
    "v": 3,
    "tipo": "storia",
@@ -343,7 +371,8 @@
   "reg-224764828",
   "sto-174879958",
   "mon-202650",
-  "sto-15503686"
+  "sto-15503686",
+  "mon-202651"
  ],
  "tornei_dal": "2026-11-16T07:51:42Z",
  "storie_dal": "2026-11-16T08:29:54Z",
