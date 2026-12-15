@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:02:58+00:00",
+ "updated": "2026-12-15T18:02:08+00:00",
  "events": [
   {
    "name": "Panucho VGC Road To Mérida # 1",
@@ -109,7 +109,7 @@
    "bo": "Bo3",
    "date": "2026-12-15",
    "time": "19:00",
-   "players": 16,
+   "players": 20,
    "url": "https://play.limitlesstcg.com/tournament/6b185c4213afd1a674546e28/details",
    "reg_letto": true
   },
@@ -125,7 +125,7 @@
    "bo": "Bo3",
    "date": "2026-12-15",
    "time": "19:00",
-   "players": 67,
+   "players": 88,
    "url": "https://play.limitlesstcg.com/tournament/6b1eb65bd3a8bbad63668e30/details",
    "reg_letto": true
   },
@@ -141,7 +141,7 @@
    "bo": "Bo3",
    "date": "2026-12-15",
    "time": "20:30",
-   "players": 10,
+   "players": 12,
    "url": "https://play.limitlesstcg.com/tournament/6b1e7416d3a8bbad63668bae/details",
    "reg_letto": true
   },
@@ -157,7 +157,7 @@
    "bo": "Bo3",
    "date": "2026-12-15",
    "time": "21:00",
-   "players": 30,
+   "players": 32,
    "url": "https://play.limitlesstcg.com/tournament/6b1fd5880b0fde77631ddbf9/details",
    "reg_letto": true
   },
@@ -189,7 +189,7 @@
    "bo": "Bo3",
    "date": "2026-12-16",
    "time": "01:30",
-   "players": 19,
+   "players": 20,
    "url": "https://play.limitlesstcg.com/tournament/6b18f54d13afd1a674547345/details",
    "reg_letto": true
   },
@@ -205,7 +205,7 @@
    "bo": "Bo3",
    "date": "2026-12-16",
    "time": "02:00",
-   "players": 0,
+   "players": 1,
    "url": "https://play.limitlesstcg.com/tournament/6b208171d3a8bbad63669e96/details",
    "reg_letto": true
   },
@@ -221,7 +221,7 @@
    "bo": "Bo3",
    "date": "2026-12-16",
    "time": "18:00",
-   "players": 13,
+   "players": 14,
    "url": "https://play.limitlesstcg.com/tournament/6b1d5f7b0b0fde77631dc402/details",
    "reg_letto": true
   },
@@ -237,7 +237,7 @@
    "bo": "Bo3",
    "date": "2026-12-16",
    "time": "19:00",
-   "players": 52,
+   "players": 53,
    "url": "https://play.limitlesstcg.com/tournament/6afff3f6e0b5cca158bb96d1/details",
    "reg_letto": true
   },
@@ -349,7 +349,7 @@
    "bo": null,
    "date": "2026-12-17",
    "time": "19:30",
-   "players": 14,
+   "players": 15,
    "url": "https://play.limitlesstcg.com/tournament/6aeb39a8e94eae0f947470ff/details",
    "reg_letto": true
   },
@@ -365,7 +365,7 @@
    "bo": null,
    "date": "2026-12-18",
    "time": "01:00",
-   "players": 9,
+   "players": 10,
    "url": "https://play.limitlesstcg.com/tournament/6ad8edbe8a8383117e3f0baf/details",
    "reg_letto": true
   },
@@ -381,7 +381,7 @@
    "bo": "Bo3",
    "date": "2026-12-18",
    "time": "13:00",
-   "players": 47,
+   "players": 48,
    "url": "https://play.limitlesstcg.com/tournament/6b1742a910f9412be58b8333/details",
    "reg_letto": true
   },
@@ -446,7 +446,7 @@
    "bo": "Bo3",
    "date": "2026-12-18",
    "time": "21:00",
-   "players": 1,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b205c64d3a8bbad63669c99/details",
    "reg_letto": true
   },
@@ -606,7 +606,7 @@
    "bo": "Bo1",
    "date": "2026-12-19",
    "time": "17:00",
-   "players": 8,
+   "players": 10,
    "url": "https://play.limitlesstcg.com/tournament/6b203e62d3a8bbad63669aa7/details",
    "reg_letto": true
   },
@@ -670,7 +670,7 @@
    "bo": "Bo3",
    "date": "2026-12-19",
    "time": "22:00",
-   "players": 0,
+   "players": 1,
    "url": "https://play.limitlesstcg.com/tournament/6b201074d3a8bbad6366980b/details",
    "reg_letto": true
   },
@@ -771,6 +771,22 @@
    "reg_letto": true
   },
   {
+   "name": "VGC Trainer School; champions M/D #3 ($25 for 1st)",
+   "org": "VGC Trainers School",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "$25",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-20",
+   "time": "17:00",
+   "players": 19,
+   "url": "https://play.limitlesstcg.com/tournament/6b1ff595d3a8bbad63669793/details",
+   "reg_letto": true
+  },
+  {
    "name": "Finisterrae Series Elite Cup VGC #1",
    "org": "FINISTERRAE SERIES",
    "mode": "online",
@@ -784,22 +800,6 @@
    "time": "17:00",
    "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6b0d4aeee0b5cca158bc09dd/details",
-   "reg_letto": true
-  },
-  {
-   "name": "VGC Trainer School; champions M/D #3 ($25 for 1st)",
-   "org": "VGC Trainers School",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": true,
-   "prize": "$25",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-20",
-   "time": "17:00",
-   "players": 18,
-   "url": "https://play.limitlesstcg.com/tournament/6b1ff595d3a8bbad63669793/details",
    "reg_letto": true
   },
   {
@@ -910,7 +910,7 @@
    "bo": "Bo3",
    "date": "2026-12-21",
    "time": "13:30",
-   "players": 203,
+   "players": 205,
    "url": "https://play.limitlesstcg.com/tournament/6b1bb051d3a8bbad6366701c/details",
    "reg_letto": true
   },
@@ -1072,7 +1072,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "07:00",
-   "players": 30,
+   "players": 31,
    "url": "https://play.limitlesstcg.com/tournament/6b18d3fb13afd1a6745472c7/details",
    "reg_letto": true
   },
@@ -1610,7 +1610,7 @@
    "bo": null,
    "date": "2027-01-30",
    "time": "17:00",
-   "players": 188,
+   "players": 190,
    "url": "https://play.limitlesstcg.com/tournament/6a9efb1ca4272c53be649eb3/details",
    "reg_letto": true
   },
