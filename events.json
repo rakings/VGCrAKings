@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:02:53+00:00",
+ "updated": "2026-12-16T18:32:10+00:00",
  "events": [
   {
    "name": "Panucho VGC Road To Mérida # 1",
@@ -50,6 +50,22 @@
    "reg_letto": true
   },
   {
+   "name": "Circuito VGC #10 REG MD | Z2 Gaming",
+   "org": "Z2 Gaming",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-B",
+   "bo": "Bo3",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "players": 19,
+   "url": "https://play.limitlesstcg.com/tournament/6b226e980b0fde77631df22f/details",
+   "reg_letto": true
+  },
+  {
    "name": "Alpensee Tour (Reg M-D) #88",
    "org": "Alpensee eSports e.V.",
    "mode": "online",
@@ -82,22 +98,6 @@
    "reg_letto": true
   },
   {
-   "name": "Circuito VGC #10 REG MD | Z2 Gaming",
-   "org": "Z2 Gaming",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-B",
-   "bo": "Bo3",
-   "date": "2026-12-16",
-   "time": "19:00",
-   "players": 19,
-   "url": "https://play.limitlesstcg.com/tournament/6b226e980b0fde77631df22f/details",
-   "reg_letto": true
-  },
-  {
    "name": "Hatterene Series Weekly #16 2027 - 7PM UTC - M-D",
    "org": "Hatterene Series",
    "mode": "online",
@@ -109,8 +109,24 @@
    "bo": null,
    "date": "2026-12-16",
    "time": "20:00",
-   "players": 7,
+   "players": 9,
    "url": "https://play.limitlesstcg.com/tournament/6b087754e0b5cca158bbe0ce/details",
+   "reg_letto": true
+  },
+  {
+   "name": "🍋Sitrus-Series🍋x USPA 2027|MD|#87|Showdown",
+   "org": "HM4coach & The Boys",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-17",
+   "time": "00:00",
+   "players": 37,
+   "url": "https://play.limitlesstcg.com/tournament/6b1aa07613afd1a674547e00/details",
    "reg_letto": true
   },
   {
@@ -130,22 +146,6 @@
    "reg_letto": true
   },
   {
-   "name": "🍋Sitrus-Series🍋x USPA 2027|MD|#87|Showdown",
-   "org": "HM4coach & The Boys",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-17",
-   "time": "00:00",
-   "players": 34,
-   "url": "https://play.limitlesstcg.com/tournament/6b1aa07613afd1a674547e00/details",
-   "reg_letto": true
-  },
-  {
    "name": "Copa Ranciarda IV",
    "org": "MI.Team",
    "mode": "online",
@@ -157,7 +157,7 @@
    "bo": "Bo3",
    "date": "2026-12-17",
    "time": "00:40",
-   "players": 14,
+   "players": 15,
    "url": "https://play.limitlesstcg.com/tournament/6b1c7eb70b0fde77631db9ef/details",
    "reg_letto": true
   },
@@ -189,7 +189,7 @@
    "bo": "Bo3",
    "date": "2026-12-17",
    "time": "17:00",
-   "players": 9,
+   "players": 10,
    "url": "https://play.limitlesstcg.com/tournament/6b1c22d30b0fde77631db5f4/details",
    "reg_letto": true
   },
@@ -205,7 +205,7 @@
    "bo": null,
    "date": "2026-12-17",
    "time": "19:30",
-   "players": 20,
+   "players": 22,
    "url": "https://play.limitlesstcg.com/tournament/6aeb39a8e94eae0f947470ff/details",
    "reg_letto": true
   },
@@ -237,7 +237,7 @@
    "bo": "Bo3",
    "date": "2026-12-18",
    "time": "13:00",
-   "players": 67,
+   "players": 70,
    "url": "https://play.limitlesstcg.com/tournament/6b1742a910f9412be58b8333/details",
    "reg_letto": true
   },
@@ -494,7 +494,7 @@
    "bo": "Bo1",
    "date": "2026-12-19",
    "time": "17:00",
-   "players": 22,
+   "players": 21,
    "url": "https://play.limitlesstcg.com/tournament/6b203e62d3a8bbad63669aa7/details",
    "reg_letto": true
   },
@@ -526,7 +526,7 @@
    "bo": null,
    "date": "2026-12-19",
    "time": "18:00",
-   "players": 6,
+   "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6b05129cada8eea1c94d1966/details",
    "reg_letto": true
   },
@@ -579,22 +579,6 @@
    "reg_letto": true
   },
   {
-   "name": "[$80] Donuts Grand Championship Qualifier #2",
-   "org": "Donut's Bakery",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": true,
-   "prize": "$80",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-20",
-   "time": "00:00",
-   "players": 43,
-   "url": "https://play.limitlesstcg.com/tournament/6b16261613afd1a674545d12/details",
-   "reg_letto": true
-  },
-  {
    "name": "DMV Open 4",
    "org": "KingDomVGC",
    "mode": "online",
@@ -608,6 +592,22 @@
    "time": "00:00",
    "players": 13,
    "url": "https://play.limitlesstcg.com/tournament/6b18311f13afd1a674546c75/details",
+   "reg_letto": true
+  },
+  {
+   "name": "[$80] Donuts Grand Championship Qualifier #2",
+   "org": "Donut's Bakery",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "$80",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-20",
+   "time": "00:00",
+   "players": 45,
+   "url": "https://play.limitlesstcg.com/tournament/6b16261613afd1a674545d12/details",
    "reg_letto": true
   },
   {
@@ -643,22 +643,6 @@
    "reg_letto": true
   },
   {
-   "name": "Dragonspiral Theorybuilding: Porygon-Z",
-   "org": "Bulba&Rowl",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-20",
-   "time": "14:00",
-   "players": 1,
-   "url": "https://play.limitlesstcg.com/tournament/6b22a2dad3a8bbad6366b0d0/details",
-   "reg_letto": true
-  },
-  {
    "name": "Posseyddon Brasil — 90% de premiação · R$ 3",
    "org": "Posseyddon",
    "mode": "online",
@@ -672,6 +656,22 @@
    "time": "14:00",
    "players": 0,
    "url": "https://play.limitlesstcg.com/tournament/6b1abd4c10f9412be58b9d3a/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Dragonspiral Theorybuilding: Porygon-Z",
+   "org": "Bulba&Rowl",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-20",
+   "time": "14:00",
+   "players": 1,
+   "url": "https://play.limitlesstcg.com/tournament/6b22a2dad3a8bbad6366b0d0/details",
    "reg_letto": true
   },
   {
@@ -691,22 +691,6 @@
    "reg_letto": true
   },
   {
-   "name": "VGC Trainer School; champions M/D #3 ($25 for 1st)",
-   "org": "VGC Trainers School",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": true,
-   "prize": "$25",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-20",
-   "time": "17:00",
-   "players": 28,
-   "url": "https://play.limitlesstcg.com/tournament/6b1ff595d3a8bbad63669793/details",
-   "reg_letto": true
-  },
-  {
    "name": "Finisterrae Series Elite Cup VGC #1",
    "org": "FINISTERRAE SERIES",
    "mode": "online",
@@ -720,6 +704,22 @@
    "time": "17:00",
    "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6b0d4aeee0b5cca158bc09dd/details",
+   "reg_letto": true
+  },
+  {
+   "name": "VGC Trainer School; champions M/D #3 ($25 for 1st)",
+   "org": "VGC Trainers School",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "$25",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-20",
+   "time": "17:00",
+   "players": 29,
+   "url": "https://play.limitlesstcg.com/tournament/6b1ff595d3a8bbad63669793/details",
    "reg_letto": true
   },
   {
@@ -830,7 +830,7 @@
    "bo": "Bo3",
    "date": "2026-12-21",
    "time": "13:30",
-   "players": 248,
+   "players": 249,
    "url": "https://play.limitlesstcg.com/tournament/6b1bb051d3a8bbad6366701c/details",
    "reg_letto": true
   },
@@ -846,7 +846,7 @@
    "bo": "Bo3",
    "date": "2026-12-21",
    "time": "17:00",
-   "players": 68,
+   "players": 72,
    "url": "https://play.limitlesstcg.com/tournament/6b204b200b0fde77631de125/details",
    "reg_letto": true
   },
@@ -1040,7 +1040,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "16:30",
-   "players": 40,
+   "players": 41,
    "url": "https://play.limitlesstcg.com/tournament/6b0ce0d0ada8eea1c94d5d7d/details",
    "reg_letto": true
   },
@@ -1578,7 +1578,7 @@
    "bo": null,
    "date": "2027-01-30",
    "time": "17:00",
-   "players": 224,
+   "players": 225,
    "url": "https://play.limitlesstcg.com/tournament/6a9efb1ca4272c53be649eb3/details",
    "reg_letto": true
   },
