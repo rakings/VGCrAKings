@@ -582,10 +582,11 @@
  },
  "vr_controllo": {
   "ok": true,
-  "quando": "2026-12-16T01:31+00:00",
-  "pagine": 30,
-  "senza_pagina": 2,
-  "errori": 0,
-  "problemi": []
+  "quando": "2026-12-16T07:21+00:00",
+  "pagine": 0,
+  "senza_pagina": 0,
+  "errori": 32,
+  "problemi": [],
+  "nota": "Victory Road non ha risposto a questo giro"
  }
 }
