@@ -991,6 +991,25 @@ def subs_for(topic):
     want = "money=all" if cat == "money" else "money=33" if cat == "money33" else cat
     return [s["id"] for s in subs if want in (s.get("c") or []) and (not one or base in (s.get("h") or []))]
 
+# Segno invisibile (2026-12-16): in fondo al testo di ogni avviso 18 caratteri che non si vedono (spazi a larghezza zero),
+# diversi per ogni avviso. Chi copia e incolla un nostro avviso se li porta dietro: in admin («Di chi e' questo testo?»)
+# si risale all'avviso dalla cronologia (campo «segno»). Stesso formato dei post social (social.py).
+_ZW0, _ZW1, _ZWB = "\u200b", "\u200c", "\u2060"
+
+
+def con_segno(title, body):
+    if _ZWB in (body or ""):
+        return body
+    import hashlib
+    n = int(hashlib.sha1(("%s|%s|%s" % (title, body, time.time())).encode("utf-8")).hexdigest()[:4], 16)
+    return (body or "") + _ZWB + "".join(_ZW1 if (n >> (15 - i)) & 1 else _ZW0 for i in range(16)) + _ZWB
+
+
+def segno_di(testo):
+    m = re.search(_ZWB + "([" + _ZW0 + _ZW1 + "]{16})" + _ZWB, testo or "")
+    return "%04x" % int("".join("1" if c == _ZW1 else "0" for c in m.group(1)), 2) if m else None
+
+
 def log_notif(topic, title, body, click, fname, topics=None):
     """Tiene le ultime notifiche inviate: il sito le mostra nella cronologia (campanella)."""
     if fname == "notifiche_avvisi.json":  # ogni avviso vero diventa anche una Issue con il link "Pubblica su X"
@@ -1008,6 +1027,8 @@ def log_notif(topic, title, body, click, fname, topics=None):
              "body": body, "url": click if (click or "").startswith("http") else ""}
         if topics and len(topics) > 1:
             x["topics"] = topics  # la cronologia la mostra a chi ha attivo anche uno solo di questi canali
+        if segno_di(body):
+            x["segno"] = segno_di(body)
         lst.append(x)
         json.dump(lst[-40:], open(fname, "w", encoding="utf-8"), ensure_ascii=False)
     except Exception as ex:
@@ -1015,6 +1036,7 @@ def log_notif(topic, title, body, click, fname, topics=None):
 
 def deliver(topic, title, body, click):
     """Con Firebase arriva dentro l'app; altrimenti, se c'è NTFY_PREFIX, passa da ntfy."""
+    body = con_segno(title, body)
     if push_on():
         if not subs_on():
             raise RuntimeError("Con Firebase serve l'archivio iscritti (variabile SUBS_URL e segreto SUBS_TOKEN).")
@@ -1025,6 +1047,7 @@ def deliver(topic, title, body, click):
 
 def deliver_multi(topics, title, body, click):
     """Un solo avviso a chi ha attivo almeno uno dei canali (nessuno lo riceve due volte), con una sola riga in cronologia."""
+    body = con_segno(title, body)
     if push_on():
         if not subs_on():
             raise RuntimeError("Con Firebase serve l'archivio iscritti (variabile SUBS_URL e segreto SUBS_TOKEN).")
@@ -1036,6 +1059,7 @@ def deliver_multi(topics, title, body, click):
 
 def deliver_tutti(title, body, click):
     """Avviso OBBLIGATORIO (annunci del sito): arriva a tutti gli iscritti, qualunque spunta abbiano scelto."""
+    body = con_segno(title, body)
     if push_on():
         if not subs_on():
             raise RuntimeError("Con Firebase serve l'archivio iscritti (variabile SUBS_URL e segreto SUBS_TOKEN).")

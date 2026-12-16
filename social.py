@@ -155,13 +155,44 @@ def firma(v):
     return hashlib.sha1(json.dumps([v.get(k) for k in ("t", "s", "c", "d", "top", "n")], ensure_ascii=False).encode("utf-8")).hexdigest()[:8]
 
 
+def squadre_locale(v):
+    """Squadre della Top 8 di un locale (campo tm: {"0": vincitore, "1": 2°, ...}), per posizione:
+    [(nome, [tipi], strumento)] oppure None se quel giocatore non l'ha inviata. Tipi da vgcstats/ref.json;
+    «Barbaracle-Mega» diventa «Mega Barbaracle» (slug mega-barbaracle, come nel sito)."""
+    tm = v.get("tm") or {}
+    if not tm:
+        return None
+    try:
+        ref = load(os.path.join(STATS, "ref.json"), {}).get("t") or {}
+    except Exception:
+        ref = {}
+    out = []
+    for i in range(8):
+        sq = []
+        for p in (tm.get(str(i)) or [])[:6]:
+            n = str((p or {}).get("n") or "").strip()
+            if not n:
+                continue
+            slug = re.sub(r"[^a-z0-9-]+", "", n.lower().replace(" ", "-"))
+            nome = n
+            if "-mega" in slug:
+                base, resto = slug.split("-mega", 1)
+                slug = "mega-" + base + resto
+                if "-Mega" in n:
+                    nome = "Mega " + n.split("-Mega")[0] + n.split("-Mega", 1)[1].replace("-", " ")
+            sq.append((nome, tipi_di(ref, slug), str((p or {}).get("i") or "").strip()))
+        out.append(sq or None)
+    return out
+
+
 def prepara_locale(v, vecchia=None):
     import social_img   # Pillow serve solo qui
     f = firma(v)
     rid = "loc-%d" % v["id"]
     img = "%s/%s-%s.jpg" % (DIR_IMG, rid, f)
     os.makedirs(DIR_IMG, exist_ok=True)
-    social_img.top8(tipo_en(v.get("t", "")), v.get("s", ""), v.get("c", ""), data_en(v.get("d", "")), list(v.get("top") or []), img)
+    social_img.top8(tipo_en(v.get("t", "")), v.get("s", ""), v.get("c", ""), data_en(v.get("d", "")), list(v.get("top") or []), img,
+                    squadre_locale(v))
     link = SITO + "#locali-" + eh("|".join(str(v.get(k, "")) for k in ("t", "s", "c", "d")))
     ig, x = testi_locale(v, link)
     r = vecchia or {"id": rid, "tipo": "locali", "rif": v["id"], "creata": ora()}
@@ -371,7 +402,7 @@ def scadute(d):
     for r in d["richieste"]:
         motivo = None
         try:
-            if r.get("tipo") in ("regionale", "vr"):
+            if r.get("tipo") in ("regionale", "vr", "gc"):
                 g = date.fromisoformat(r["data"]) if r.get("data") else \
                     datetime.strptime(r.get("creata", ""), "%Y-%m-%dT%H:%M:%SZ").date() + timedelta(days=3)
                 if g < oggi:
@@ -634,12 +665,38 @@ def money_settimana(d, ev, adesso, forza=False):
     return 1
 
 
+# Segno invisibile (2026-12-16): in fondo ai testi dei post VR e Regionali si mettono 18 caratteri che non si vedono
+# (spazi a larghezza zero), diversi per ogni post. Chi copia e incolla il nostro testo se li porta dietro senza saperlo:
+# con leggi_segno() sul suo testo si risale al nostro post (id della richiesta salvato in «segno»).
+_ZW0, _ZW1, _ZWB = "\u200b", "\u200c", "\u2060"
+
+
+def segno(rid):
+    import hashlib
+    n = int(hashlib.sha1(str(rid).encode("utf-8")).hexdigest()[:4], 16)
+    return _ZWB + "".join(_ZW1 if (n >> (15 - i)) & 1 else _ZW0 for i in range(16)) + _ZWB, "%04x" % n
+
+
+def leggi_segno(testo):
+    """Codice del segno invisibile trovato in un testo (es. «3fa2»), oppure None."""
+    import re as _r
+    m = _r.search(_ZWB + "([" + _ZW0 + _ZW1 + "]{16})" + _ZWB, testo or "")
+    return "%04x" % int("".join("1" if c == _ZW1 else "0" for c in m.group(1)), 2) if m else None
+
+
 def grande_evento(d, e, tipo, riga3, rid):
     import social_img
     os.makedirs(DIR_IMG, exist_ok=True)
     img = "%s/%s.jpg" % (DIR_IMG, rid)
     nome = e["name"]
-    if tipo == "vr":
+    if tipo == "gc":
+        fino = (" → " + quando_it(e["end"])) if e.get("end") else ""
+        r1 = "Online · %s%s" % (quando_it(e["date"]), fino)
+        link = SITO
+        ig = ""
+        xt = "🌍 %s starts today\n📅 %s%s · online, in-game\nDates and reminders in the app 👇\n%s\n#PokemonChampions #VGC" % (
+            nome, quando_en(e["date"]), (" → " + quando_en(e["end"])) if e.get("end") else "", link)
+    elif tipo == "vr":
         r1 = "Online · %s" % quando_it(e["date"], e.get("time"))
         r2 = "Montepremi" + (" · iscrizione %s €" % ("%.2f" % e["fee"]).replace(".", ",") if isinstance(e.get("fee"), (int, float)) else "")
         link = e.get("signup") or e.get("url") or SITO
@@ -657,21 +714,30 @@ def grande_evento(d, e, tipo, riga3, rid):
               "\n\n%s") % (nome, q3, dove_en(dove) or "TBA", quando_en(e["date"]), hashtag_ig("regionale", rid))
         xt = "🏆 %s · %s\n📍 %s\nFollow it live in the app 👇\n%s\n#PokemonChampions #VGC" % (nome, q3, dove_en(dove), link)
     # righe dell'immagine in inglese
-    if tipo == "vr":
+    if tipo == "gc":
+        e1 = "Online · in-game · %s%s" % (quando_en(e["date"]), (" → " + quando_en(e["end"])) if e.get("end") else "")
+        e2 = ("Regulation " + e["reg"]) if e.get("reg") else ""
+    elif tipo == "vr":
         e1 = "Online · %s" % quando_en(e["date"], e.get("time"))
         e2 = "Prize pool" + (" · Entry €%.2f" % e["fee"] if isinstance(e.get("fee"), (int, float)) else "")
     else:
         e1 = (dove_en(e.get("where")) + " · " if e.get("where") else "") + quando_en(e["date"])
         e2 = "Prizes: " + premio_en(e["prize"]) if e.get("prize") else ""
     e3 = {"iscrizioni aperte": "Registration open", "tra 2 giorni": "In 2 days", "domani": "Tomorrow", "oggi": "Today"}.get(riga3, riga3)
+    if tipo == "gc":
+        e3 = "Starts today"
     storia = tipo != "vr"   # Regionali: storia verticale (sparisce in 24 ore, non resta in bacheca); VR: post come prima
     if storia:
-        social_img.evento_storia("regionale", nome, e1, e2, e3, img)
+        social_img.evento_storia("gc" if tipo == "gc" else "regionale", nome, e1, e2, e3, img)
         ig = "Tag:"         # la storia non ha testo: qui solo gli account da taggare (pulsanti in admin)
     else:
         social_img.evento("vr", nome, e1, e2, e3, img)
+    zw, codice = segno(rid)
+    if not storia:
+        ig = ig[:MAX_IG - len(zw)] + zw
+    xt = xt + zw
     d["richieste"].append({"id": rid, "v": LINGUA_V, "tipo": tipo, "rif": 0, "creata": ora(), "data": e["date"], "titolo": ("Storia: " if storia else "") + nome, "sotto": r1, "img": img, "link": link,
-                           "ig": {"stato": "da approvare", "testo": ig[:MAX_IG]}, "x": {"stato": "da approvare", "testo": xt}})
+                           "ig": {"stato": "da approvare", "testo": ig[:MAX_IG]}, "x": {"stato": "da approvare", "testo": xt}, "segno": codice})
     if storia:
         d["richieste"][-1]["storia"] = True
     log("Nuova richiesta: %s" % nome)
@@ -878,6 +944,12 @@ def tornei(d, adesso=None):
                 fatti.append(rid)
                 if not primo:
                     grande_evento(d, e, "vr", "iscrizioni aperte", rid); nuove += 1
+        elif e.get("type") == "Global Challenge":   # gara online ufficiale: una storia il giorno in cui si comincia a giocare
+            rid = "gc-%d" % numero(e["name"] + e["date"])
+            if g == oggi and rid not in fatti:
+                fatti.append(rid)
+                if not primo:
+                    grande_evento(d, e, "gc", "oggi", rid); nuove += 1
         elif e.get("type") in GRANDI:
             mancano = (g - oggi).days
             rid = "reg-%d" % numero(e["name"] + e["date"])

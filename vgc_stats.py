@@ -845,8 +845,10 @@ def _rk9_sovrapponi(data, ev):
     except Exception as e:
         return riserva("errore: %s" % e, True)
     # giocatori di RK9 con i loro round
-    gioc = {}
+    gioc, doppi = {}, set()
     for r, lista in rounds.items():
+        visti = Counter(rk9_esatto(n) for m in lista for n in (m[0], m[3]) if n)
+        doppi |= {n for n, c in visti.items() if c > 1}   # stesso nome esatto due volte nello stesso round: sono due persone diverse
         for n1, e1, t, n2, e2, rec1, rec2 in lista:
             for n, e, avv, rec in ((n1, e1, n2, rec1), (n2, e2, n1, rec2)):
                 if not n:
@@ -881,12 +883,17 @@ def _rk9_sovrapponi(data, ev):
     norm = {}
     for k in gioc:
         norm.setdefault(rk9_chiave(k), []).append(k)
+    if doppi:
+        print("RK9: nomi uguali in %s (%s): per loro restano i dati di Pokedata." % (ev.get("name"), ", ".join(sorted(doppi))[:200]))
+
     def trova(nome):   # prima il nome esatto, poi quello senza accenti e maiuscole se e' uno solo
         e = rk9_esatto(nome)
+        if e in doppi:
+            return None      # omonimi su RK9: i loro round si mischierebbero, si tengono quelli di Pokedata
         if e in gioc:
             return e
         c = norm.get(rk9_chiave(nome)) or []
-        return c[0] if len(c) == 1 else None
+        return c[0] if len(c) == 1 and c[0] not in doppi else None
     chiavi = [trova(p.get("name")) for p in raw]
     abbinati = sum(1 for k in chiavi if k)
     if raw and abbinati < RK9_MIN_ABBINATI * len(raw):
@@ -912,7 +919,7 @@ def _rk9_sovrapponi(data, ev):
         p["record"] = rk9_record(g)
         if k in posto:
             p["placing"] = posto[k]
-    nuovi = [k for k in gioc if k not in set(chiavi)]
+    nuovi = [k for k in gioc if k not in set(chiavi) and k not in doppi]
     for k in nuovi:   # iscritti che Pokedata non ha ancora: senza squadra
         g = gioc[k]
         raw.append({"name": g["name"], "placing": posto.get(k, len(raw) + 1), "rounds": g["rounds"], "teamlist": [], "record": rk9_record(g)})

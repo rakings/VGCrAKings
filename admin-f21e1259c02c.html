@@ -188,6 +188,11 @@ details.old{margin-top:6px}details.old summary{cursor:pointer;color:var(--mu);fo
     <div class="card"><h2>Statistiche di Instagram</h2><div id="igs"><div class="hint">Carico…</div></div></div>
     <div class="card"><h2>Avvisi automatici di Francesco (Twitch e YouTube)</h2><div id="au"><div class="hint">Carico…</div></div></div>
     <div class="card"><h2>Controlli automatici</h2><div id="ca"><div class="hint">Carico…</div></div></div>
+    <div class="card fm"><h2>🔎 Di chi è questo testo?</h2>
+      <textarea id="seg-t" placeholder="Incolla qui il testo di un post o di un messaggio sospetto (copiato, non riscritto)"></textarea>
+      <button type="button" id="seg-b" style="margin-top:8px">Controlla</button>
+      <div id="seg-r" class="hint" style="margin-top:8px"></div>
+      <p class="hint">I nostri avvisi e i testi dei post VR e Regionali hanno in fondo un segno invisibile, diverso per ognuno. Se qualcuno copia e incolla il nostro testo se lo porta dietro: qui vedi da quale nostro avviso o post viene. Se il testo è stato riscritto a mano il segno non c'è.</p></div>
     <p class="hint">Le statistiche si leggono solo quando apri questa scheda (o premi Aggiorna stando qui): ogni lettura costa due letture di KV ogni 1.000 iscritti, quindi non serve aggiornare di continuo.</p>
   </div>
 
@@ -760,6 +765,18 @@ $("go").addEventListener("click",function(){
   load(t,$("rem").checked)
 });
 $("tk").addEventListener("keydown",function(e){if(e.key==="Enter")$("go").click()});
+/* «Di chi è questo testo?» (2026-12-16): legge il segno invisibile (U+2060 + 16 caratteri a larghezza zero + U+2060)
+   e lo cerca nella cronologia degli avvisi e nelle richieste dei post. Tutto in questa pagina: niente Worker, niente KV. */
+function segLeggi(t){var m=/\u2060([\u200b\u200c]{16})\u2060/.exec(t||"");if(!m)return null;
+  var n=0;for(var i=0;i<16;i++)n=n*2+(m[1].charAt(i)==="\u200c"?1:0);return ("000"+n.toString(16)).slice(-4)}
+$("seg-b").addEventListener("click",function(){var t=$("seg-t").value,c=segLeggi(t),r=$("seg-r");
+  if(!c){r.innerHTML=/[\u200b\u200c\u2060]/.test(t)?"Ci sono caratteri invisibili ma non sono il nostro segno completo (forse il testo è stato tagliato).":"Nessun segno nostro: il testo è stato scritto da loro, oppure riscritto a mano.";return}
+  r.textContent="Segno trovato: "+c+". Cerco…";
+  var g=function(u){return fetch(SITE+u+"?t="+Date.now(),{cache:"no-store"}).then(function(x){return x.ok?x.json():null}).catch(function(){return null})};
+  Promise.all([g("notifiche_avvisi.json"),g("social/richieste.json")]).then(function(v){var h=[];
+    (Array.isArray(v[0])?v[0]:[]).forEach(function(a){if(a&&a.segno===c)h.push("<b>Nostro avviso</b> del "+esc(new Date(a.t).toLocaleString("it-IT"))+": «"+esc(a.title)+"» — "+esc(String(a.body||"").replace(/[\u200b\u200c\u2060]/g,"")))});
+    var rq=v[1]&&(v[1].richieste||v[1]);(Array.isArray(rq)?rq:[]).forEach(function(q){if(q&&q.segno===c)h.push("<b>Nostro post</b> «"+esc(q.titolo||q.id)+"» (richiesta "+esc(q.id)+", creata "+esc(q.creata||"")+")")});
+    r.innerHTML=h.length?"✅ È un testo nostro copiato e incollato.<br>"+h.join("<br>"):"Il segno ("+esc(c)+") è nostro, ma l'avviso o il post è troppo vecchio per essere ancora in cronologia: è comunque un testo copiato da noi."})});
 $("again").addEventListener("click",function(){var t=getTok();if(t){STATS=TAB==="st";load(t,!!(store()&&store().getItem(KEY)))}else{$("res").hidden=true;$("login").hidden=false}});
 $("out").addEventListener("click",function(){clearTok();$("res").hidden=true;$("login").hidden=false;$("tk").value="";msg("Uscito: il codice non e' piu' salvato su questo dispositivo.")});
 try{vai(localStorage.getItem(TKEY)||"loc")}catch(e){vai("loc")}
