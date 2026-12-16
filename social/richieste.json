@@ -52,12 +52,14 @@
     "url": "https://www.instagram.com/stories/"
    },
    "x": {
-    "stato": "da approvare",
-    "testo": "🏆 Matthew Henry (AU) wins VR December Challenge #1!\nTop 8: 2nd Shunsuke Minami, 3rd Federico Camporesi, 4th Ryan Loseto, 5th Louis Markl, 6th Eanna Hayes, 7th Shohei Kimura, 8th Mattia Cognetta\nTeams and results in the app 👇\nhttps://rakings.github.io/VGCrAKings/#stats-vr-vr-dec26\n#PokemonChampions #VGC"
+    "stato": "annullato",
+    "testo": "🏆 Matthew Henry (AU) wins VR December Challenge #1!\nTop 8: 2nd Shunsuke Minami, 3rd Federico Camporesi, 4th Ryan Loseto, 5th Louis Markl, 6th Eanna Hayes, 7th Shohei Kimura, 8th Mattia Cognetta\nTeams and results in the app 👇\nhttps://rakings.github.io/VGCrAKings/#stats-vr-vr-dec26\n#PokemonChampions #VGC",
+    "msg": "notizia ormai vecchia"
    },
    "yt": {
-    "stato": "da approvare",
-    "testo": "Tag #Shorts"
+    "stato": "annullato",
+    "testo": "Tag #Shorts",
+    "msg": "notizia ormai vecchia"
    }
   },
   {
