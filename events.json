@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:03:18+00:00",
+ "updated": "2026-12-18T18:32:07+00:00",
  "events": [
   {
    "name": "VGC Indigo League #11 (Prize: Shiny Zangoose)",
@@ -94,24 +94,8 @@
    "bo": "Bo3",
    "date": "2026-12-18",
    "time": "21:30",
-   "players": 56,
+   "players": 60,
    "url": "https://play.limitlesstcg.com/tournament/6b232b570b0fde77631dfa92/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Metal's Meteor Mash-Up #12 - TOP 4 GRAPHIC REG MD",
-   "org": "Metal VGC Weeklies",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-18",
-   "time": "23:00",
-   "players": 16,
-   "url": "https://play.limitlesstcg.com/tournament/6b1f5adad3a8bbad636694f2/details",
    "reg_letto": true
   },
   {
@@ -163,7 +147,7 @@
    "reg_letto": true
   },
   {
-   "name": "Ohio Omastars Tryout Tour 11/18",
+   "name": "Ohio Omastars Tryout Tour 12/18",
    "org": "Goblin Lair Events",
    "mode": "online",
    "type": "Torneo",
@@ -174,8 +158,24 @@
    "bo": "Bo3",
    "date": "2026-12-19",
    "time": "00:30",
-   "players": 0,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b256292d5f70d6bd1a1b579/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Metal's Meteor Mash-Up #12 - TOP 4 GRAPHIC REG MD",
+   "org": "Metal VGC Weeklies",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-19",
+   "time": "01:00",
+   "players": 16,
+   "url": "https://play.limitlesstcg.com/tournament/6b1f5adad3a8bbad636694f2/details",
    "reg_letto": true
   },
   {
@@ -238,7 +238,7 @@
    "bo": "Bo3",
    "date": "2026-12-19",
    "time": "13:00",
-   "players": 70,
+   "players": 71,
    "url": "https://play.limitlesstcg.com/tournament/6b1a489c10f9412be58b9b99/details",
    "reg_letto": true
   },
@@ -254,7 +254,7 @@
    "bo": "Bo3",
    "date": "2026-12-19",
    "time": "14:30",
-   "players": 28,
+   "players": 27,
    "url": "https://play.limitlesstcg.com/tournament/6b229728d3a8bbad6366b097/details",
    "reg_letto": true
   },
@@ -446,7 +446,7 @@
    "bo": "Bo3",
    "date": "2026-12-20",
    "time": "00:00",
-   "players": 21,
+   "players": 22,
    "url": "https://play.limitlesstcg.com/tournament/6b18311f13afd1a674546c75/details",
    "reg_letto": true
   },
@@ -926,7 +926,7 @@
    "bo": "Bo3",
    "date": "2026-12-23",
    "time": "19:00",
-   "players": 19,
+   "players": 20,
    "url": "https://play.limitlesstcg.com/tournament/6afff40aada8eea1c94ce8cc/details",
    "reg_letto": true
   },
@@ -1093,6 +1093,22 @@
    "reg_letto": true
   },
   {
+   "name": "Alpensee x Bennbuild Draft Tour",
+   "org": "Alpensee eSports e.V.",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-27",
+   "time": "10:00",
+   "players": 6,
+   "url": "https://play.limitlesstcg.com/tournament/6b239381d3a8bbad6366bba2/details",
+   "reg_letto": true
+  },
+  {
    "name": "Xperience Play-Monthly Champions $500 Tournament#2",
    "org": "Xperience Play",
    "mode": "online",
@@ -1200,7 +1216,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "19:00",
-   "players": 6,
+   "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6afff41de0b5cca158bb96d2/details",
    "reg_letto": true
   },
