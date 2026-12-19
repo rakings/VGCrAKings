@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:03:16+00:00",
+ "updated": "2026-12-19T18:32:34+00:00",
  "events": [
   {
    "name": "Practica Merida #1",
@@ -141,7 +141,7 @@
    "bo": "Bo3",
    "date": "2026-12-19",
    "time": "21:00",
-   "players": 37,
+   "players": 43,
    "url": "https://play.limitlesstcg.com/tournament/6b0f1e53ada8eea1c94d6fbf/details",
    "reg_letto": true
   },
@@ -157,7 +157,7 @@
    "bo": "Bo3",
    "date": "2026-12-19",
    "time": "21:00",
-   "players": 17,
+   "players": 21,
    "url": "https://play.limitlesstcg.com/tournament/6b205c64d3a8bbad63669c99/details",
    "reg_letto": true
   },
@@ -240,7 +240,7 @@
    "bo": "Bo3",
    "date": "2026-12-20",
    "time": "00:00",
-   "players": 118,
+   "players": 121,
    "url": "https://play.limitlesstcg.com/tournament/6b16261613afd1a674545d12/details",
    "reg_letto": true
   },
@@ -384,7 +384,7 @@
    "bo": "Bo3",
    "date": "2026-12-20",
    "time": "17:00",
-   "players": 58,
+   "players": 63,
    "url": "https://play.limitlesstcg.com/tournament/6b1ff595d3a8bbad63669793/details",
    "reg_letto": true
   },
@@ -496,7 +496,7 @@
    "bo": "Bo3",
    "date": "2026-12-21",
    "time": "13:30",
-   "players": 318,
+   "players": 320,
    "url": "https://play.limitlesstcg.com/tournament/6b1bb051d3a8bbad6366701c/details",
    "reg_letto": true
   },
@@ -512,7 +512,7 @@
    "bo": "Bo3",
    "date": "2026-12-21",
    "time": "17:00",
-   "players": 142,
+   "players": 144,
    "url": "https://play.limitlesstcg.com/tournament/6b204b200b0fde77631de125/details",
    "reg_letto": true
   },
@@ -1154,7 +1154,7 @@
    "bo": "Bo3",
    "date": "2027-01-02",
    "time": "15:00",
-   "players": 47,
+   "players": 48,
    "url": "https://play.limitlesstcg.com/tournament/6b0e2882ada8eea1c94d69db/details",
    "reg_letto": true
   },
