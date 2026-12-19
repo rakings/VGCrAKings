@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-19T00:22:07+00:00",
+ "updated": "2026-12-19T02:36:15+00:00",
  "events": [
-  {
-   "name": "Champions Collective #21",
-   "org": "",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-18",
-   "time": "19:00",
-   "players": 16,
-   "url": "https://play.limitlesstcg.com/tournament/6b180d6110f9412be58b899a/details",
-   "bo_letto": true
-  },
   {
    "name": "☕🫖🍵MATCHA BYE BYE 2026 TOUR🍵🫖☕",
    "org": "Oak Stadium",
@@ -48,23 +32,6 @@
    "players": 81,
    "url": "https://play.limitlesstcg.com/tournament/6b232b570b0fde77631dfa92/details",
    "reg_letto": true
-  },
-  {
-   "name": "REG. M-D|👑CROWN FIGHT Bo3 TOUR #95👑",
-   "org": "Kampfstube",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-18",
-   "time": "18:30",
-   "players": 74,
-   "url": "https://play.limitlesstcg.com/tournament/6ac969448a8383117e3e816c/details",
-   "reg_letto": true,
-   "bo_letto": true
   },
   {
    "name": "Power Creep Championship prizes for top 4",
@@ -99,24 +66,8 @@
    "reg_letto": true
   },
   {
-   "name": "Friday Fight Night 86! $50 Prize & Team Report M-D",
-   "org": "Team Rainbow Gaming",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": true,
-   "prize": "$50",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-19",
-   "time": "00:00",
-   "players": 127,
-   "url": "https://play.limitlesstcg.com/tournament/6b1d054ad3a8bbad63667e92/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Ohio Omastars Tryout Tour 12/18",
-   "org": "Goblin Lair Events",
+   "name": "Single Elim Friday Night Tour",
+   "org": "",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
@@ -125,14 +76,14 @@
    "reg": null,
    "bo": "Bo3",
    "date": "2026-12-19",
-   "time": "00:30",
-   "players": 11,
-   "url": "https://play.limitlesstcg.com/tournament/6b256292d5f70d6bd1a1b579/details",
-   "reg_letto": true
+   "time": "02:00",
+   "players": 8,
+   "url": "https://play.limitlesstcg.com/tournament/6b20686c0b0fde77631de291/details",
+   "bo_letto": true
   },
   {
-   "name": "Metal's Meteor Mash-Up #12 - TOP 4 GRAPHIC REG MD",
-   "org": "Metal VGC Weeklies",
+   "name": "Texas Throwdown #5 [USPA Tryout]",
+   "org": "SyncTours",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
@@ -141,25 +92,9 @@
    "reg": null,
    "bo": "Bo3",
    "date": "2026-12-19",
-   "time": "01:00",
-   "players": 23,
-   "url": "https://play.limitlesstcg.com/tournament/6b1f5adad3a8bbad636694f2/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Pokemon Dominicana - Champions League #20",
-   "org": "Smilegazer League",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-19",
-   "time": "01:30",
-   "players": 17,
-   "url": "https://play.limitlesstcg.com/tournament/6b2200c30b0fde77631df13b/details",
+   "time": "02:00",
+   "players": 16,
+   "url": "https://play.limitlesstcg.com/tournament/6b258673d5f70d6bd1a1b6f5/details",
    "reg_letto": true
   },
   {
@@ -179,8 +114,8 @@
    "reg_letto": true
   },
   {
-   "name": "Texas Throwdown #5 [USPA Tryout]",
-   "org": "SyncTours",
+   "name": "Pokemon Dominicana - Champions League #20",
+   "org": "Smilegazer League",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
@@ -189,14 +124,14 @@
    "reg": null,
    "bo": "Bo3",
    "date": "2026-12-19",
-   "time": "02:00",
-   "players": 16,
-   "url": "https://play.limitlesstcg.com/tournament/6b258673d5f70d6bd1a1b6f5/details",
+   "time": "01:30",
+   "players": 17,
+   "url": "https://play.limitlesstcg.com/tournament/6b2200c30b0fde77631df13b/details",
    "reg_letto": true
   },
   {
-   "name": "Single Elim Friday Night Tour",
-   "org": "Pomelo",
+   "name": "Metal's Meteor Mash-Up #12 - TOP 4 GRAPHIC REG MD",
+   "org": "Metal VGC Weeklies",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
@@ -205,9 +140,41 @@
    "reg": null,
    "bo": "Bo3",
    "date": "2026-12-19",
-   "time": "02:00",
-   "players": 6,
-   "url": "https://play.limitlesstcg.com/tournament/6b20686c0b0fde77631de291/details",
+   "time": "01:00",
+   "players": 23,
+   "url": "https://play.limitlesstcg.com/tournament/6b1f5adad3a8bbad636694f2/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Ohio Omastars Tryout Tour 12/18",
+   "org": "Goblin Lair Events",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-19",
+   "time": "00:30",
+   "players": 11,
+   "url": "https://play.limitlesstcg.com/tournament/6b256292d5f70d6bd1a1b579/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Friday Fight Night 86! $50 Prize & Team Report M-D",
+   "org": "Team Rainbow Gaming",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "$50",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-19",
+   "time": "00:00",
+   "players": 127,
+   "url": "https://play.limitlesstcg.com/tournament/6b1d054ad3a8bbad63667e92/details",
    "reg_letto": true
   },
   {
@@ -222,7 +189,7 @@
    "bo": "Bo3",
    "date": "2026-12-19",
    "time": "13:00",
-   "players": 79,
+   "players": 86,
    "url": "https://play.limitlesstcg.com/tournament/6b1a489c10f9412be58b9b99/details",
    "reg_letto": true
   },
@@ -238,24 +205,24 @@
    "bo": "Bo3",
    "date": "2026-12-19",
    "time": "14:30",
-   "players": 27,
+   "players": 28,
    "url": "https://play.limitlesstcg.com/tournament/6b229728d3a8bbad6366b097/details",
    "reg_letto": true
   },
   {
-   "name": "PokeBros Invitational 2026",
-   "org": "Nino",
+   "name": "Christmas Charity Tour|M-D|£117 Prize Pot|£5 Entry",
+   "org": "The Brum Drum",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
+   "cash": true,
+   "prize": "£117",
+   "reg": "M-D",
    "bo": null,
    "date": "2026-12-19",
    "time": "17:00",
-   "players": 0,
-   "url": "https://play.limitlesstcg.com/tournament/pokebros2026/details",
+   "players": 28,
+   "url": "https://play.limitlesstcg.com/tournament/6aec7b2b0c463890f304bd09/details",
    "reg_letto": true
   },
   {
@@ -270,7 +237,7 @@
    "bo": "Bo1",
    "date": "2026-12-19",
    "time": "17:00",
-   "players": 40,
+   "players": 43,
    "url": "https://play.limitlesstcg.com/tournament/6b203e62d3a8bbad63669aa7/details",
    "reg_letto": true
   },
@@ -291,19 +258,19 @@
    "reg_letto": true
   },
   {
-   "name": "Christmas Charity Tour|M-D|£117 Prize Pot|£5 Entry",
-   "org": "The Brum Drum",
+   "name": "PokeBros Invitational 2026",
+   "org": "Nino",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
-   "cash": true,
-   "prize": "£117",
-   "reg": "M-D",
+   "cash": null,
+   "prize": "",
+   "reg": null,
    "bo": null,
    "date": "2026-12-19",
    "time": "17:00",
-   "players": 26,
-   "url": "https://play.limitlesstcg.com/tournament/6aec7b2b0c463890f304bd09/details",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/pokebros2026/details",
    "reg_letto": true
   },
   {
@@ -318,7 +285,7 @@
    "bo": null,
    "date": "2026-12-19",
    "time": "18:00",
-   "players": 9,
+   "players": 10,
    "url": "https://play.limitlesstcg.com/tournament/6b05129cada8eea1c94d1966/details",
    "reg_letto": true
   },
@@ -350,7 +317,7 @@
    "bo": "Bo3",
    "date": "2026-12-19",
    "time": "21:00",
-   "players": 8,
+   "players": 9,
    "url": "https://play.limitlesstcg.com/tournament/6b205c64d3a8bbad63669c99/details",
    "reg_letto": true
   },
@@ -398,7 +365,7 @@
    "bo": "Bo3",
    "date": "2026-12-20",
    "time": "00:00",
-   "players": 74,
+   "players": 82,
    "url": "https://play.limitlesstcg.com/tournament/6b16261613afd1a674545d12/details",
    "reg_letto": true
   },
@@ -446,7 +413,7 @@
    "bo": "Bo3",
    "date": "2026-12-20",
    "time": "01:00",
-   "players": 26,
+   "players": 27,
    "url": "https://play.limitlesstcg.com/tournament/6b14d31775e96b8a5f6205fe/details",
    "reg_letto": true
   },
@@ -531,6 +498,22 @@
    "reg_letto": true
   },
   {
+   "name": "VGC Trainer School; champions M/D #3 ($25 for 1st)",
+   "org": "VGC Trainers School",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "$25",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-20",
+   "time": "17:00",
+   "players": 48,
+   "url": "https://play.limitlesstcg.com/tournament/6b1ff595d3a8bbad63669793/details",
+   "reg_letto": true
+  },
+  {
    "name": "Finisterrae Series Elite Cup VGC #1",
    "org": "FINISTERRAE SERIES",
    "mode": "online",
@@ -547,22 +530,6 @@
    "reg_letto": true
   },
   {
-   "name": "VGC Trainer School; champions M/D #3 ($25 for 1st)",
-   "org": "VGC Trainers School",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": true,
-   "prize": "$25",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-20",
-   "time": "17:00",
-   "players": 46,
-   "url": "https://play.limitlesstcg.com/tournament/6b1ff595d3a8bbad63669793/details",
-   "reg_letto": true
-  },
-  {
    "name": "6to Torneo Bimestral - Copa Santa Fe 2026",
    "org": "Santa Fe VGC",
    "mode": "online",
@@ -574,7 +541,7 @@
    "bo": "Bo3",
    "date": "2026-12-20",
    "time": "18:00",
-   "players": 4,
+   "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6b1dc449d3a8bbad63668684/details",
    "reg_letto": true
   },
@@ -654,7 +621,7 @@
    "bo": "Bo3",
    "date": "2026-12-21",
    "time": "03:00",
-   "players": 48,
+   "players": 51,
    "url": "https://play.limitlesstcg.com/tournament/6b15d5ab13afd1a674545b60/details",
    "reg_letto": true
   },
@@ -670,7 +637,7 @@
    "bo": "Bo3",
    "date": "2026-12-21",
    "time": "13:30",
-   "players": 296,
+   "players": 303,
    "url": "https://play.limitlesstcg.com/tournament/6b1bb051d3a8bbad6366701c/details",
    "reg_letto": true
   },
@@ -814,7 +781,7 @@
    "bo": "Bo3",
    "date": "2026-12-22",
    "time": "19:00",
-   "players": 2,
+   "players": 3,
    "url": "https://play.limitlesstcg.com/tournament/6b22d8e2d3a8bbad6366b340/details",
    "reg_letto": true
   },
@@ -942,7 +909,7 @@
    "bo": "Bo3",
    "date": "2026-12-24",
    "time": "00:00",
-   "players": 3,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b1aa02e13afd1a674547dff/details",
    "reg_letto": true
   },
@@ -1008,7 +975,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "07:00",
-   "players": 38,
+   "players": 39,
    "url": "https://play.limitlesstcg.com/tournament/6b18d3fb13afd1a6745472c7/details",
    "reg_letto": true
   },
@@ -1024,8 +991,24 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "16:30",
-   "players": 41,
+   "players": 42,
    "url": "https://play.limitlesstcg.com/tournament/6b0ce0d0ada8eea1c94d5d7d/details",
+   "reg_letto": true
+  },
+  {
+   "name": "VGC UU Regulation M-C \"Florence Regional\"",
+   "org": "VGC UU Circuit",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": "Bo3",
+   "date": "2026-12-26",
+   "time": "18:00",
+   "players": 3,
+   "url": "https://play.limitlesstcg.com/tournament/6b2021770b0fde77631dddf9/details",
    "reg_letto": true
   },
   {
@@ -1061,22 +1044,6 @@
    "reg_letto": true
   },
   {
-   "name": "VGC UU Regulation M-C \"Florence Regional\"",
-   "org": "VGC UU Circuit",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": "Bo3",
-   "date": "2026-12-26",
-   "time": "18:00",
-   "players": 3,
-   "url": "https://play.limitlesstcg.com/tournament/6b2021770b0fde77631dddf9/details",
-   "reg_letto": true
-  },
-  {
    "name": "Cusca Champions Weekly ⚡ M-D #24 (PCVGC)",
    "org": "Cusca eSports",
    "mode": "online",
@@ -1104,7 +1071,7 @@
    "bo": "Bo3",
    "date": "2026-12-27",
    "time": "10:00",
-   "players": 10,
+   "players": 12,
    "url": "https://play.limitlesstcg.com/tournament/6b239381d3a8bbad6366bba2/details",
    "reg_letto": true
   },
