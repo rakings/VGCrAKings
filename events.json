@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:02:44+00:00",
+ "updated": "2026-12-20T18:33:06+00:00",
  "events": [
   {
    "name": "Practica Merida #1",
@@ -64,6 +64,22 @@
    "players": 11,
    "url": "https://play.limitlesstcg.com/tournament/6b256292d5f70d6bd1a1b579/details",
    "reg_letto": true
+  },
+  {
+   "name": "Finisterrae Series Elite Cup VGC #1",
+   "org": "",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-20",
+   "time": "17:00",
+   "players": 8,
+   "url": "https://play.limitlesstcg.com/tournament/6b0d4aeee0b5cca158bc09dd/details",
+   "bo_letto": true
   },
   {
    "name": "Sunday Showdown #10",
@@ -143,22 +159,6 @@
    "time": "17:00",
    "players": 210,
    "url": "https://play.limitlesstcg.com/tournament/6b1ff595d3a8bbad63669793/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Finisterrae Series Elite Cup VGC #1",
-   "org": "FINISTERRAE SERIES",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": "Bo1",
-   "date": "2026-12-20",
-   "time": "17:00",
-   "players": 8,
-   "url": "https://play.limitlesstcg.com/tournament/6b0d4aeee0b5cca158bc09dd/details",
    "reg_letto": true
   },
   {
@@ -253,7 +253,7 @@
    "bo": "Bo3",
    "date": "2026-12-20",
    "time": "22:30",
-   "players": 40,
+   "players": 46,
    "url": "https://play.limitlesstcg.com/tournament/6b276a26d5f70d6bd1a1cce5/details",
    "reg_letto": true
   },
@@ -285,7 +285,7 @@
    "bo": "Bo3",
    "date": "2026-12-21",
    "time": "03:00",
-   "players": 109,
+   "players": 110,
    "url": "https://play.limitlesstcg.com/tournament/6b15d5ab13afd1a674545b60/details",
    "reg_letto": true
   },
@@ -301,7 +301,7 @@
    "bo": "Bo3",
    "date": "2026-12-21",
    "time": "13:30",
-   "players": 386,
+   "players": 390,
    "url": "https://play.limitlesstcg.com/tournament/6b1bb051d3a8bbad6366701c/details",
    "reg_letto": true
   },
@@ -621,7 +621,7 @@
    "bo": "Bo3",
    "date": "2026-12-25",
    "time": "14:30",
-   "players": 32,
+   "players": 33,
    "url": "https://play.limitlesstcg.com/tournament/6b23f3530b0fde77631dfee2/details",
    "reg_letto": true
   },
@@ -1007,7 +1007,7 @@
    "bo": "Bo3",
    "date": "2027-01-02",
    "time": "15:00",
-   "players": 50,
+   "players": 51,
    "url": "https://play.limitlesstcg.com/tournament/6b0e2882ada8eea1c94d69db/details",
    "reg_letto": true
   },
@@ -1369,7 +1369,7 @@
    "bo": null,
    "date": "2027-01-30",
    "time": "17:00",
-   "players": 248,
+   "players": 249,
    "url": "https://play.limitlesstcg.com/tournament/6a9efb1ca4272c53be649eb3/details",
    "reg_letto": true
   },
