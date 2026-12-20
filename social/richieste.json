@@ -5,6 +5,30 @@
  ],
  "richieste": [
   {
+   "id": "sto-10964588",
+   "v": 3,
+   "tipo": "storia",
+   "storia": true,
+   "rif": 0,
+   "creata": "2026-12-20T19:29:39Z",
+   "titolo": "Storia: James Katsaros vince",
+   "sotto": "VR December Challenge #2",
+   "img": "social/img/sto-10964588.jpg",
+   "link": "https://rakings.github.io/VGCrAKings/#stats-vr-vr-dec26-2",
+   "ig": {
+    "stato": "da approvare",
+    "testo": "Tag:"
+   },
+   "x": {
+    "stato": "da approvare",
+    "testo": "🏆 James Katsaros (AU) wins VR December Challenge #2!\nTop 8: 2nd Wataru Igarashi, 3rd Elías El Hani, 4th Louis Markl, 5th Jude Lee, 6th Kynan Campbell, 7th Davide Cognetta, 8th Sybe Klijnstra\nTeams and results in the app 👇\nhttps://rakings.github.io/VGCrAKings/#stats-vr-vr-dec26-2\n#PokemonChampions #VGC"
+   },
+   "yt": {
+    "stato": "da approvare",
+    "testo": "Tag #Shorts"
+   }
+  },
+  {
    "id": "mon-202651",
    "v": 3,
    "tipo": "money",
@@ -378,7 +402,8 @@
   "sto-174879958",
   "mon-202650",
   "sto-15503686",
-  "mon-202651"
+  "mon-202651",
+  "sto-10964588"
  ],
  "tornei_dal": "2026-11-16T07:51:42Z",
  "storie_dal": "2026-11-16T08:29:54Z",
