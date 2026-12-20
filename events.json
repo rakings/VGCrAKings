@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:33:22+00:00",
+ "updated": "2026-12-20T11:21:59+00:00",
  "events": [
   {
    "name": "Practica Merida #1",
@@ -141,7 +141,7 @@
    "bo": "Bo3",
    "date": "2026-12-20",
    "time": "12:00",
-   "players": 14,
+   "players": 22,
    "url": "https://play.limitlesstcg.com/tournament/6b264090d5f70d6bd1a1c112/details",
    "reg_letto": true
   },
@@ -189,24 +189,8 @@
    "bo": "Bo1",
    "date": "2026-12-20",
    "time": "14:30",
-   "players": 22,
+   "players": 25,
    "url": "https://play.limitlesstcg.com/tournament/6b20ed5e0b0fde77631de98b/details",
-   "reg_letto": true
-  },
-  {
-   "name": "VGC Trainer School; champions M/D #3 ($25 for 1st)",
-   "org": "VGC Trainers School",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": true,
-   "prize": "$25",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-20",
-   "time": "17:00",
-   "players": 113,
-   "url": "https://play.limitlesstcg.com/tournament/6b1ff595d3a8bbad63669793/details",
    "reg_letto": true
   },
   {
@@ -223,6 +207,22 @@
    "time": "17:00",
    "players": 8,
    "url": "https://play.limitlesstcg.com/tournament/6b0d4aeee0b5cca158bc09dd/details",
+   "reg_letto": true
+  },
+  {
+   "name": "VGC Trainer School; champions M/D #3 ($25 for 1st)",
+   "org": "VGC Trainers School",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "$25",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-20",
+   "time": "17:00",
+   "players": 127,
+   "url": "https://play.limitlesstcg.com/tournament/6b1ff595d3a8bbad63669793/details",
    "reg_letto": true
   },
   {
@@ -333,7 +333,7 @@
    "bo": "Bo3",
    "date": "2026-12-21",
    "time": "03:00",
-   "players": 90,
+   "players": 92,
    "url": "https://play.limitlesstcg.com/tournament/6b15d5ab13afd1a674545b60/details",
    "reg_letto": true
   },
@@ -349,7 +349,7 @@
    "bo": "Bo3",
    "date": "2026-12-21",
    "time": "13:30",
-   "players": 351,
+   "players": 354,
    "url": "https://play.limitlesstcg.com/tournament/6b1bb051d3a8bbad6366701c/details",
    "reg_letto": true
   },
@@ -461,7 +461,7 @@
    "bo": "Bo3",
    "date": "2026-12-22",
    "time": "13:00",
-   "players": 5,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b1ef0900b0fde77631dd3c2/details",
    "reg_letto": true
   },
@@ -578,6 +578,22 @@
    "reg_letto": true
   },
   {
+   "name": "Alpensee Tour (Reg M-D) #89",
+   "org": "Alpensee eSports e.V.",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-23",
+   "time": "19:00",
+   "players": 26,
+   "url": "https://play.limitlesstcg.com/tournament/6afff40aada8eea1c94ce8cc/details",
+   "reg_letto": true
+  },
+  {
    "name": "Circuito VGC #11 REG MD | Z2 Gaming",
    "org": "Z2 Gaming",
    "mode": "online",
@@ -591,22 +607,6 @@
    "time": "19:00",
    "players": 1,
    "url": "https://play.limitlesstcg.com/tournament/6b23a724d3a8bbad6366bbdc/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Alpensee Tour (Reg M-D) #89",
-   "org": "Alpensee eSports e.V.",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-23",
-   "time": "19:00",
-   "players": 25,
-   "url": "https://play.limitlesstcg.com/tournament/6afff40aada8eea1c94ce8cc/details",
    "reg_letto": true
   },
   {
@@ -642,7 +642,7 @@
    "reg_letto": true
   },
   {
-   "name": "VGC Indigo League #12 (Prize: Shiny Regieleki)",
+   "name": "VGC Indigo League #12 (Prize: Regieleki)",
    "org": "Champions International",
    "mode": "online",
    "type": "Torneo",
@@ -685,7 +685,7 @@
    "bo": "Bo3",
    "date": "2026-12-25",
    "time": "18:00",
-   "players": 6,
+   "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6b2622ded5f70d6bd1a1c064/details",
    "reg_letto": true
   },
@@ -735,7 +735,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "16:30",
-   "players": 52,
+   "players": 54,
    "url": "https://play.limitlesstcg.com/tournament/6b0ce0d0ada8eea1c94d5d7d/details",
    "reg_letto": true
   },
@@ -756,22 +756,6 @@
    "reg_letto": true
   },
   {
-   "name": "Holiday Regulation Tourney| Prize Shiny Froslass",
-   "org": "RookideeVGC",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": null,
-   "date": "2026-12-26",
-   "time": "18:00",
-   "players": 7,
-   "url": "https://play.limitlesstcg.com/tournament/6b051320ada8eea1c94d1967/details",
-   "reg_letto": true
-  },
-  {
    "name": "Make-A-Wish Team Tour",
    "org": "WonderWorld",
    "mode": "online",
@@ -783,8 +767,24 @@
    "bo": null,
    "date": "2026-12-26",
    "time": "18:00",
-   "players": 168,
+   "players": 169,
    "url": "https://play.limitlesstcg.com/tournament/6a7d22852b308b6067b52844/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Holiday Regulation Tourney| Prize Shiny Froslass",
+   "org": "RookideeVGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": null,
+   "date": "2026-12-26",
+   "time": "18:00",
+   "players": 8,
+   "url": "https://play.limitlesstcg.com/tournament/6b051320ada8eea1c94d1967/details",
    "reg_letto": true
   },
   {
@@ -847,7 +847,7 @@
    "bo": "Bo1",
    "date": "2026-12-27",
    "time": "18:00",
-   "players": 10,
+   "players": 11,
    "url": "https://play.limitlesstcg.com/tournament/6b21f646d3a8bbad6366ae18/details",
    "reg_letto": true
   },
