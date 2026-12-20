@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T11:21:59+00:00",
+ "updated": "2026-12-20T12:03:00+00:00",
  "events": [
   {
    "name": "Practica Merida #1",
@@ -82,6 +82,22 @@
    "reg_letto": true
   },
   {
+   "name": "Outlanders Trainers' Camp: Encampment #4",
+   "org": "Outlanders Trainers' Camp",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-20",
+   "time": "12:00",
+   "players": 22,
+   "url": "https://play.limitlesstcg.com/tournament/6b264090d5f70d6bd1a1c112/details",
+   "reg_letto": true
+  },
+  {
    "name": "Extreme Speed M-D",
    "org": "Ewokpadawan",
    "mode": "online",
@@ -130,22 +146,6 @@
    "reg_letto": true
   },
   {
-   "name": "Outlanders Trainers' Camp: Encampment #4",
-   "org": "Outlanders Trainers' Camp",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-20",
-   "time": "12:00",
-   "players": 22,
-   "url": "https://play.limitlesstcg.com/tournament/6b264090d5f70d6bd1a1c112/details",
-   "reg_letto": true
-  },
-  {
    "name": "Posseyddon Brasil — 90% de premiação · R$ 3",
    "org": "Posseyddon",
    "mode": "online",
@@ -173,7 +173,7 @@
    "bo": "Bo3",
    "date": "2026-12-20",
    "time": "14:00",
-   "players": 9,
+   "players": 10,
    "url": "https://play.limitlesstcg.com/tournament/6b22a2dad3a8bbad6366b0d0/details",
    "reg_letto": true
   },
@@ -189,7 +189,7 @@
    "bo": "Bo1",
    "date": "2026-12-20",
    "time": "14:30",
-   "players": 25,
+   "players": 34,
    "url": "https://play.limitlesstcg.com/tournament/6b20ed5e0b0fde77631de98b/details",
    "reg_letto": true
   },
@@ -221,7 +221,7 @@
    "bo": "Bo3",
    "date": "2026-12-20",
    "time": "17:00",
-   "players": 127,
+   "players": 141,
    "url": "https://play.limitlesstcg.com/tournament/6b1ff595d3a8bbad63669793/details",
    "reg_letto": true
   },
@@ -237,7 +237,7 @@
    "bo": "Bo3",
    "date": "2026-12-20",
    "time": "18:00",
-   "players": 5,
+   "players": 6,
    "url": "https://play.limitlesstcg.com/tournament/6b1dc449d3a8bbad63668684/details",
    "reg_letto": true
   },
@@ -301,7 +301,7 @@
    "bo": "Bo3",
    "date": "2026-12-20",
    "time": "22:30",
-   "players": 9,
+   "players": 13,
    "url": "https://play.limitlesstcg.com/tournament/6b276a26d5f70d6bd1a1cce5/details",
    "reg_letto": true
   },
@@ -333,7 +333,7 @@
    "bo": "Bo3",
    "date": "2026-12-21",
    "time": "03:00",
-   "players": 92,
+   "players": 94,
    "url": "https://play.limitlesstcg.com/tournament/6b15d5ab13afd1a674545b60/details",
    "reg_letto": true
   },
@@ -349,7 +349,7 @@
    "bo": "Bo3",
    "date": "2026-12-21",
    "time": "13:30",
-   "players": 354,
+   "players": 355,
    "url": "https://play.limitlesstcg.com/tournament/6b1bb051d3a8bbad6366701c/details",
    "reg_letto": true
   },
@@ -365,7 +365,7 @@
    "bo": "Bo3",
    "date": "2026-12-21",
    "time": "17:00",
-   "players": 150,
+   "players": 152,
    "url": "https://play.limitlesstcg.com/tournament/6b204b200b0fde77631de125/details",
    "reg_letto": true
   },
@@ -477,7 +477,7 @@
    "bo": "Bo3",
    "date": "2026-12-22",
    "time": "17:30",
-   "players": 4,
+   "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6b21b651d3a8bbad6366aa95/details",
    "reg_letto": true
   },
@@ -525,7 +525,7 @@
    "bo": "Bo1",
    "date": "2026-12-23",
    "time": "00:15",
-   "players": 11,
+   "players": 12,
    "url": "https://play.limitlesstcg.com/tournament/6b212e910b0fde77631dea2f/details",
    "reg_letto": true
   },
@@ -589,7 +589,7 @@
    "bo": "Bo3",
    "date": "2026-12-23",
    "time": "19:00",
-   "players": 26,
+   "players": 27,
    "url": "https://play.limitlesstcg.com/tournament/6afff40aada8eea1c94ce8cc/details",
    "reg_letto": true
   },
@@ -740,19 +740,19 @@
    "reg_letto": true
   },
   {
-   "name": "VGC UU Regulation M-C \"Florence Regional\"",
-   "org": "VGC UU Circuit",
+   "name": "Holiday Regulation Tourney| Prize Shiny Froslass",
+   "org": "RookideeVGC",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
    "cash": null,
    "prize": "",
    "reg": "M-C",
-   "bo": "Bo3",
+   "bo": null,
    "date": "2026-12-26",
    "time": "18:00",
-   "players": 3,
-   "url": "https://play.limitlesstcg.com/tournament/6b2021770b0fde77631dddf9/details",
+   "players": 8,
+   "url": "https://play.limitlesstcg.com/tournament/6b051320ada8eea1c94d1967/details",
    "reg_letto": true
   },
   {
@@ -767,24 +767,24 @@
    "bo": null,
    "date": "2026-12-26",
    "time": "18:00",
-   "players": 169,
+   "players": 168,
    "url": "https://play.limitlesstcg.com/tournament/6a7d22852b308b6067b52844/details",
    "reg_letto": true
   },
   {
-   "name": "Holiday Regulation Tourney| Prize Shiny Froslass",
-   "org": "RookideeVGC",
+   "name": "VGC UU Regulation M-C \"Florence Regional\"",
+   "org": "VGC UU Circuit",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
    "cash": null,
    "prize": "",
    "reg": "M-C",
-   "bo": null,
+   "bo": "Bo3",
    "date": "2026-12-26",
    "time": "18:00",
-   "players": 8,
-   "url": "https://play.limitlesstcg.com/tournament/6b051320ada8eea1c94d1967/details",
+   "players": 3,
+   "url": "https://play.limitlesstcg.com/tournament/6b2021770b0fde77631dddf9/details",
    "reg_letto": true
   },
   {
