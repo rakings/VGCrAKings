@@ -5,11 +5,20 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+# un giro alla volta: se GitHub ne fa partire due insieme, il secondo aspetta (niente salvataggi che si scontrano)
+concurrency:
+  group: promemoria
+  cancel-in-progress: false
 jobs:
   remind:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
+      # ref: main = la versione piu' recente al momento del giro (non quella del momento in cui e' stato lanciato):
+      # se GitHub tiene il giro in coda, legge comunque i promemoria gia' inviati dagli altri giri e non li rimanda
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - run: python3 send_reminders.py
         env:
           NTFY_PREFIX: ${{ vars.NTFY_PREFIX }}
@@ -17,9 +26,39 @@ jobs:
           FCM_SERVICE_ACCOUNT: ${{ secrets.FCM_SERVICE_ACCOUNT }}
           SUBS_URL: ${{ vars.SUBS_URL }}
           SUBS_TOKEN: ${{ secrets.SUBS_TOKEN }}
-      - run: |
+      - name: Salva su GitHub (unisce con gli altri giri, niente conflitti)
+        run: |
           git config user.name "bot"
           git config user.email "bot@users.noreply.github.com"
-          [ -f reminder_state.json ] && git add reminder_state.json
-          [ -f notifiche_promemoria.json ] && git add notifiche_promemoria.json
-          git diff --staged --quiet || (git commit -m "Aggiorna promemoria" && git pull --rebase && git push)
+          [ -f reminder_state.json ] || exit 0
+          cp reminder_state.json /tmp/rs.json
+          if [ -f notifiche_promemoria.json ]; then cp notifiche_promemoria.json /tmp/np.json; else echo '[]' > /tmp/np.json; fi
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            # unisce i nostri file con quelli appena salvati da altri: promemoria inviati (tutti) e cronologia (ultimi 40)
+            python3 - <<'EOF'
+          import json
+          def leggi(p, d):
+              try:
+                  return json.load(open(p, encoding="utf-8"))
+              except Exception:
+                  return d
+          s = leggi("reminder_state.json", {})
+          s.update(leggi("/tmp/rs.json", {}))
+          json.dump(s, open("reminder_state.json", "w", encoding="utf-8"))
+          visti, out = set(), []
+          for x in sorted(leggi("notifiche_promemoria.json", []) + leggi("/tmp/np.json", []), key=lambda x: x.get("t", "")):
+              k = (x.get("t"), x.get("topic"), x.get("title"))
+              if k not in visti:
+                  visti.add(k)
+                  out.append(x)
+          json.dump(out[-40:], open("notifiche_promemoria.json", "w", encoding="utf-8"), ensure_ascii=False)
+          EOF
+            git add reminder_state.json notifiche_promemoria.json
+            git diff --staged --quiet && exit 0
+            git commit -q -m "Aggiorna promemoria"
+            git push -q origin HEAD:main && exit 0
+            sleep 6
+          done
+          exit 1
