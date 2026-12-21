@@ -5,6 +5,35 @@
  ],
  "richieste": [
   {
+   "id": "mon-202652",
+   "v": 3,
+   "tipo": "money",
+   "rif": 0,
+   "creata": "2026-12-21T07:30:49Z",
+   "titolo": "Money tournament · 21–27 dicembre",
+   "sotto": "6 tornei, dal premio piu' alto",
+   "img": "social/img/mon-202652-1.jpg",
+   "imgs": [
+    "social/img/mon-202652-1.jpg",
+    "social/img/mon-202652-2.jpg",
+    "social/img/mon-202652-3.jpg",
+    "social/img/mon-202652-4.jpg"
+   ],
+   "link": "https://rakings.github.io/VGCrAKings/#online",
+   "ig": {
+    "stato": "da approvare",
+    "testo": "💰 Pokémon VGC money tournaments this week · Dec 21–27\n\n1. $500 · Xperience Play-Monthly Champions $500 Tournament#2 (Sun Dec 27 · 18:00 CET)\n2. $300 · Chadweezy95 VGC Reg M-D|$300 Cash Tournament! (Sat Dec 26 · 16:30 CET)\n3. $150 · Shaymin's Xmas Showdown $150 USD Prize! (Mon Dec 21 · 13:30 CET)\n4. $100 · Charity Christmas M-D VGC Tournament ($100 Prize) (Mon Dec 21 · 03:00 CET)\n5. $50 · Friday Fight Night 87! $50 Prize & Team Report M-D (Fri Dec 25 · 18:00 CET)\n6. Cash · Amyverse VGC Champions Arena #24 Cash Prize! (Mon Dec 21 · 20:00 CET)\n\n🔖 Save it for the week and share it with your teammates.\nSign-ups and reminders: rAKings VGC app, link in bio 📲\n\n#PokemonChampions #PokemonVGC #VGC #MoneyTournament #PokemonTournament"
+   },
+   "x": {
+    "stato": "da approvare",
+    "testo": "💰 Money tournaments of the week (Dec 21–27)\n1) $500 Xperience Play-Monthly Champions $500…\n2) $300 Chadweezy95 VGC Reg M-D|$300 Cash…\n3) $150 Shaymin's Xmas Showdown $150 USD Prize!\nAll of them in the app 👇\nhttps://rakings.github.io/VGCrAKings/#online\n#PokemonChampions #VGC"
+   },
+   "yt": {
+    "stato": "da approvare",
+    "testo": "💰 Pokémon VGC money tournaments this week · Dec 21–27 #Shorts"
+   }
+  },
+  {
    "id": "sto-10964588",
    "v": 3,
    "tipo": "storia",
@@ -405,7 +434,8 @@
   "mon-202650",
   "sto-15503686",
   "mon-202651",
-  "sto-10964588"
+  "sto-10964588",
+  "mon-202652"
  ],
  "tornei_dal": "2026-11-16T07:51:42Z",
  "storie_dal": "2026-11-16T08:29:54Z",
