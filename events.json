@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T03:21:33+00:00",
+ "updated": "2026-12-21T05:33:10+00:00",
  "events": [
   {
    "name": "Mono Colour Mayhem !!",
@@ -50,38 +50,6 @@
    "bo_letto": true
   },
   {
-   "name": "Women's League VGC #25",
-   "org": "",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-20",
-   "time": "21:00",
-   "players": 3,
-   "url": "https://play.limitlesstcg.com/tournament/6b1f2d900b0fde77631dd6f1/details",
-   "bo_letto": true
-  },
-  {
-   "name": "⛩️Chadweezy95-Reg M-D $30|SHINY REGIS|TM 47!⛩️",
-   "org": "Chadweezy95",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": true,
-   "prize": "$30",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-20",
-   "time": "22:30",
-   "players": 74,
-   "url": "https://play.limitlesstcg.com/tournament/6b276a26d5f70d6bd1a1cce5/details",
-   "reg_letto": true
-  },
-  {
    "name": "6to Torneo Bimestral - Copa Santa Fe 2026",
    "org": "Santa Fe VGC",
    "mode": "online",
@@ -95,38 +63,6 @@
    "time": "18:00",
    "players": 6,
    "url": "https://play.limitlesstcg.com/tournament/6b1dc449d3a8bbad63668684/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Extreme Speed M-D",
-   "org": "Ewokpadawan",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-20",
-   "time": "02:00",
-   "players": 7,
-   "url": "https://play.limitlesstcg.com/tournament/6b24648d0b0fde77631e03b7/details",
-   "reg_letto": true
-  },
-  {
-   "name": "[$80] Donuts Grand Championship Qualifier #2",
-   "org": "Donut's Bakery",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": true,
-   "prize": "$80",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-20",
-   "time": "00:00",
-   "players": 139,
-   "url": "https://play.limitlesstcg.com/tournament/6b16261613afd1a674545d12/details",
    "reg_letto": true
   },
   {
@@ -189,7 +125,7 @@
    "bo": "Bo3",
    "date": "2026-12-21",
    "time": "13:30",
-   "players": 449,
+   "players": 471,
    "url": "https://play.limitlesstcg.com/tournament/6b1bb051d3a8bbad6366701c/details",
    "reg_letto": true
   },
@@ -205,7 +141,7 @@
    "bo": "Bo3",
    "date": "2026-12-21",
    "time": "17:00",
-   "players": 148,
+   "players": 147,
    "url": "https://play.limitlesstcg.com/tournament/6b204b200b0fde77631de125/details",
    "reg_letto": true
   },
@@ -301,7 +237,7 @@
    "bo": "Bo3",
    "date": "2026-12-22",
    "time": "13:00",
-   "players": 7,
+   "players": 8,
    "url": "https://play.limitlesstcg.com/tournament/6b1ef0900b0fde77631dd3c2/details",
    "reg_letto": true
   },
@@ -317,7 +253,7 @@
    "bo": "Bo3",
    "date": "2026-12-22",
    "time": "17:30",
-   "players": 7,
+   "players": 8,
    "url": "https://play.limitlesstcg.com/tournament/6b21b651d3a8bbad6366aa95/details",
    "reg_letto": true
   },
@@ -333,7 +269,7 @@
    "bo": "Bo3",
    "date": "2026-12-22",
    "time": "19:00",
-   "players": 14,
+   "players": 15,
    "url": "https://play.limitlesstcg.com/tournament/6b22d8e2d3a8bbad6366b340/details",
    "reg_letto": true
   },
@@ -381,7 +317,7 @@
    "bo": "Bo3",
    "date": "2026-12-23",
    "time": "00:40",
-   "players": 29,
+   "players": 28,
    "url": "https://play.limitlesstcg.com/tournament/6b24196dd3a8bbad6366bf15/details",
    "reg_letto": true
   },
@@ -525,7 +461,7 @@
    "bo": "Bo3",
    "date": "2026-12-24",
    "time": "02:00",
-   "players": 0,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b2868dd688eccc4e903e960/details",
    "reg_letto": true
   },
@@ -573,7 +509,7 @@
    "bo": "Bo3",
    "date": "2026-12-25",
    "time": "18:00",
-   "players": 14,
+   "players": 17,
    "url": "https://play.limitlesstcg.com/tournament/6b2622ded5f70d6bd1a1c064/details",
    "reg_letto": true
   },
@@ -623,7 +559,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "13:00",
-   "players": 5,
+   "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6b286bf8d5f70d6bd1a1d5ff/details",
    "reg_letto": true
   },
@@ -639,7 +575,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "16:30",
-   "players": 61,
+   "players": 65,
    "url": "https://play.limitlesstcg.com/tournament/6b0ce0d0ada8eea1c94d5d7d/details",
    "reg_letto": true
   },
@@ -751,7 +687,7 @@
    "bo": "Bo3",
    "date": "2026-12-27",
    "time": "13:00",
-   "players": 4,
+   "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6b27fd82d5f70d6bd1a1d0f6/details",
    "reg_letto": true
   },
@@ -1040,7 +976,7 @@
    "bo": null,
    "date": "2027-01-09",
    "time": "10:00",
-   "players": 30,
+   "players": 31,
    "url": "https://play.limitlesstcg.com/tournament/6afa0602ee43ef7891475a12/details",
    "reg_letto": true
   },
