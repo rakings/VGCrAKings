@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:54:31+00:00",
+ "updated": "2026-12-21T20:32:52+00:00",
  "events": [
   {
    "name": "Mono Colour Mayhem !!",
@@ -47,6 +47,22 @@
    "time": "18:00",
    "players": 6,
    "url": "https://play.limitlesstcg.com/tournament/6b1dc449d3a8bbad63668684/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Amyverse VGC Champions Arena #24 ❤️ Cash Prize!",
+   "org": "The Amyverse",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "Cash",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-21",
+   "time": "20:00",
+   "players": 44,
+   "url": "https://play.limitlesstcg.com/tournament/6b20c3070b0fde77631de8ba/details",
    "reg_letto": true
   },
   {
@@ -114,22 +130,6 @@
    "reg_letto": true
   },
   {
-   "name": "Amyverse VGC Champions Arena #24 ❤️ Cash Prize!",
-   "org": "The Amyverse",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": true,
-   "prize": "Cash",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-21",
-   "time": "20:00",
-   "players": 44,
-   "url": "https://play.limitlesstcg.com/tournament/6b20c3070b0fde77631de8ba/details",
-   "reg_letto": true
-  },
-  {
    "name": "RookideeVGC Qualifier| Prize Shiny Incineroar",
    "org": "RookideeVGC",
    "mode": "online",
@@ -141,7 +141,7 @@
    "bo": null,
    "date": "2026-12-21",
    "time": "23:00",
-   "players": 40,
+   "players": 50,
    "url": "https://play.limitlesstcg.com/tournament/6ac16eeb245696afb351590c/details",
    "reg_letto": true
   },
@@ -157,7 +157,7 @@
    "bo": "Bo1",
    "date": "2026-12-22",
    "time": "00:00",
-   "players": 7,
+   "players": 10,
    "url": "https://play.limitlesstcg.com/tournament/6b243ad8d3a8bbad6366c1c7/details",
    "reg_letto": true
   },
@@ -173,7 +173,7 @@
    "bo": "Bo3",
    "date": "2026-12-22",
    "time": "01:30",
-   "players": 8,
+   "players": 9,
    "url": "https://play.limitlesstcg.com/tournament/6b18330913afd1a674546c7e/details",
    "reg_letto": true
   },
@@ -189,7 +189,7 @@
    "bo": "Bo3",
    "date": "2026-12-22",
    "time": "13:00",
-   "players": 15,
+   "players": 16,
    "url": "https://play.limitlesstcg.com/tournament/6b1ef0900b0fde77631dd3c2/details",
    "reg_letto": true
   },
@@ -221,24 +221,8 @@
    "bo": "Bo3",
    "date": "2026-12-22",
    "time": "19:00",
-   "players": 24,
+   "players": 26,
    "url": "https://play.limitlesstcg.com/tournament/6b22d8e2d3a8bbad6366b340/details",
-   "reg_letto": true
-  },
-  {
-   "name": "DMV USPA 2027 tryout tournament",
-   "org": "Yotam",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-23",
-   "time": "00:00",
-   "players": 4,
-   "url": "https://play.limitlesstcg.com/tournament/6b294cc25f0cd3586df6025c/details",
    "reg_letto": true
   },
   {
@@ -255,6 +239,22 @@
    "time": "00:00",
    "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6b1d9ccc0b0fde77631dc7e8/details",
+   "reg_letto": true
+  },
+  {
+   "name": "DMV USPA 2027 tryout tournament",
+   "org": "Yotam",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-23",
+   "time": "00:00",
+   "players": 5,
+   "url": "https://play.limitlesstcg.com/tournament/6b294cc25f0cd3586df6025c/details",
    "reg_letto": true
   },
   {
@@ -349,7 +349,7 @@
    "bo": "Bo3",
    "date": "2026-12-23",
    "time": "18:00",
-   "players": 6,
+   "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6b240ad7d3a8bbad6366be01/details",
    "reg_letto": true
   },
@@ -365,7 +365,7 @@
    "bo": "Bo3",
    "date": "2026-12-23",
    "time": "19:00",
-   "players": 50,
+   "players": 57,
    "url": "https://play.limitlesstcg.com/tournament/6afff40aada8eea1c94ce8cc/details",
    "reg_letto": true
   },
@@ -429,7 +429,7 @@
    "bo": "Bo3",
    "date": "2026-12-24",
    "time": "02:00",
-   "players": 8,
+   "players": 11,
    "url": "https://play.limitlesstcg.com/tournament/6b2868dd688eccc4e903e960/details",
    "reg_letto": true
   },
@@ -477,7 +477,7 @@
    "bo": "Bo3",
    "date": "2026-12-25",
    "time": "18:00",
-   "players": 27,
+   "players": 30,
    "url": "https://play.limitlesstcg.com/tournament/6b2622ded5f70d6bd1a1c064/details",
    "reg_letto": true
   },
@@ -543,7 +543,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "16:30",
-   "players": 73,
+   "players": 72,
    "url": "https://play.limitlesstcg.com/tournament/6b0ce0d0ada8eea1c94d5d7d/details",
    "reg_letto": true
   },
@@ -1273,7 +1273,7 @@
    "bo": null,
    "date": "2027-01-30",
    "time": "17:00",
-   "players": 252,
+   "players": 253,
    "url": "https://play.limitlesstcg.com/tournament/6a9efb1ca4272c53be649eb3/details",
    "reg_letto": true
   },
@@ -1351,7 +1351,8 @@
    "end": "2027-02-28",
    "time": null,
    "where": "Santiago, Cile",
-   "url": "https://serebii.net/playpokemon/2027/santiagoregionalchampionships.shtml"
+   "url": "https://serebii.net/playpokemon/2027/santiagoregionalchampionships.shtml",
+   "opensAt": "2026-12-30T22:00:00Z"
   },
   {
    "name": "Rio de Janeiro Regional Championships",
