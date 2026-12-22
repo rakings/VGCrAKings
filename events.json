@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:33:10+00:00",
+ "updated": "2026-12-22T05:33:16+00:00",
  "events": [
   {
    "name": "6to Torneo Bimestral - Copa Santa Fe 2026",
@@ -19,35 +19,19 @@
   },
   {
    "name": "RookideeVGC Qualifier| Prize Shiny Incineroar",
-   "org": "RookideeVGC",
+   "org": "",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
    "cash": null,
    "prize": "",
    "reg": "M-C",
-   "bo": null,
-   "date": "2026-12-21",
-   "time": "23:00",
-   "players": 50,
-   "url": "https://play.limitlesstcg.com/tournament/6ac16eeb245696afb351590c/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Amyverse VGC Champions Arena #24 ❤️ Cash Prize!",
-   "org": "The Amyverse",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": true,
-   "prize": "Cash",
-   "reg": null,
    "bo": "Bo3",
    "date": "2026-12-21",
-   "time": "20:00",
-   "players": 44,
-   "url": "https://play.limitlesstcg.com/tournament/6b20c3070b0fde77631de8ba/details",
-   "reg_letto": true
+   "time": "23:00",
+   "players": 67,
+   "url": "https://play.limitlesstcg.com/tournament/6ac16eeb245696afb351590c/details",
+   "bo_letto": true
   },
   {
    "name": "Shaymin's Xmas Showdown🎁$150 USD Prize!",
@@ -83,7 +67,7 @@
   },
   {
    "name": "Pokepal Smackdown #166 (Champions) (Reg M-D)",
-   "org": "MI PokéPals",
+   "org": "",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
@@ -93,8 +77,24 @@
    "bo": "Bo3",
    "date": "2026-12-22",
    "time": "01:30",
-   "players": 30,
+   "players": 48,
    "url": "https://play.limitlesstcg.com/tournament/6b18330913afd1a674546c7e/details",
+   "bo_letto": true
+  },
+  {
+   "name": "˗ˋˏ❤︎ˎˊ˗ Pomelo Late Night Practice (M-D)",
+   "org": "Pomelo",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-22",
+   "time": "05:00",
+   "players": 18,
+   "url": "https://play.limitlesstcg.com/tournament/6b29a18c5f0cd3586df6093c/details",
    "reg_letto": true
   },
   {
@@ -114,22 +114,6 @@
    "reg_letto": true
   },
   {
-   "name": "˗ˋˏ❤︎ˎˊ˗ Pomelo Late Night Practice (M-D)",
-   "org": "Pomelo",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-22",
-   "time": "05:00",
-   "players": 18,
-   "url": "https://play.limitlesstcg.com/tournament/6b29a18c5f0cd3586df6093c/details",
-   "reg_letto": true
-  },
-  {
    "name": "ValkrixVGC Rising Champions League #16",
    "org": "Valkrix/ Pokemon Champions VGC",
    "mode": "online",
@@ -141,7 +125,7 @@
    "bo": "Bo3",
    "date": "2026-12-22",
    "time": "13:00",
-   "players": 23,
+   "players": 27,
    "url": "https://play.limitlesstcg.com/tournament/6b1ef0900b0fde77631dd3c2/details",
    "reg_letto": true
   },
@@ -157,7 +141,7 @@
    "bo": "Bo3",
    "date": "2026-12-22",
    "time": "17:30",
-   "players": 13,
+   "players": 12,
    "url": "https://play.limitlesstcg.com/tournament/6b21b651d3a8bbad6366aa95/details",
    "reg_letto": true
   },
@@ -173,8 +157,24 @@
    "bo": "Bo3",
    "date": "2026-12-22",
    "time": "19:00",
-   "players": 29,
+   "players": 33,
    "url": "https://play.limitlesstcg.com/tournament/6b22d8e2d3a8bbad6366b340/details",
+   "reg_letto": true
+  },
+  {
+   "name": "DMV USPA 2027 tryout tournament",
+   "org": "Yotam",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-23",
+   "time": "00:00",
+   "players": 10,
+   "url": "https://play.limitlesstcg.com/tournament/6b294cc25f0cd3586df6025c/details",
    "reg_letto": true
   },
   {
@@ -194,22 +194,6 @@
    "reg_letto": true
   },
   {
-   "name": "DMV USPA 2027 tryout tournament",
-   "org": "Yotam",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-23",
-   "time": "00:00",
-   "players": 9,
-   "url": "https://play.limitlesstcg.com/tournament/6b294cc25f0cd3586df6025c/details",
-   "reg_letto": true
-  },
-  {
    "name": "𝗡𝗲𝗺𝗲 𝗪𝗲𝗲𝗸𝗹𝘆 𝗠-𝐃 𝗧𝗼𝘂𝗿 🏆 #𝟕𝟵",
    "org": "IRGamers",
    "mode": "online",
@@ -221,7 +205,7 @@
    "bo": "Bo1",
    "date": "2026-12-23",
    "time": "00:15",
-   "players": 14,
+   "players": 16,
    "url": "https://play.limitlesstcg.com/tournament/6b212e910b0fde77631dea2f/details",
    "reg_letto": true
   },
@@ -253,7 +237,7 @@
    "bo": "Bo3",
    "date": "2026-12-23",
    "time": "01:30",
-   "players": 3,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b283612d5f70d6bd1a1d347/details",
    "reg_letto": true
   },
@@ -285,7 +269,7 @@
    "bo": "Bo3",
    "date": "2026-12-23",
    "time": "03:15",
-   "players": 4,
+   "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6b2567d2d5f70d6bd1a1b5a6/details",
    "reg_letto": true
   },
@@ -317,7 +301,7 @@
    "bo": "Bo3",
    "date": "2026-12-23",
    "time": "19:00",
-   "players": 59,
+   "players": 60,
    "url": "https://play.limitlesstcg.com/tournament/6afff40aada8eea1c94ce8cc/details",
    "reg_letto": true
   },
@@ -338,7 +322,7 @@
    "reg_letto": true
   },
   {
-   "name": "🍋Sitrus-Series🍋x USPA 2027|MD|#88",
+   "name": "🍋Sitrus-Series🍋x USPA 2027|#88",
    "org": "HM4coach & The Boys",
    "mode": "online",
    "type": "Torneo",
@@ -429,7 +413,7 @@
    "bo": "Bo3",
    "date": "2026-12-25",
    "time": "18:00",
-   "players": 35,
+   "players": 37,
    "url": "https://play.limitlesstcg.com/tournament/6b2622ded5f70d6bd1a1c064/details",
    "reg_letto": true
   },
@@ -479,7 +463,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "13:00",
-   "players": 15,
+   "players": 17,
    "url": "https://play.limitlesstcg.com/tournament/6b286bf8d5f70d6bd1a1d5ff/details",
    "reg_letto": true
   },
@@ -495,24 +479,24 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "16:30",
-   "players": 77,
+   "players": 78,
    "url": "https://play.limitlesstcg.com/tournament/6b0ce0d0ada8eea1c94d5d7d/details",
    "reg_letto": true
   },
   {
-   "name": "VGC UU Regulation M-C \"Florence Regional\"",
-   "org": "VGC UU Circuit",
+   "name": "Make-A-Wish Team Tour",
+   "org": "WonderWorld",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
    "cash": null,
    "prize": "",
-   "reg": "M-C",
-   "bo": "Bo3",
+   "reg": "M-B",
+   "bo": null,
    "date": "2026-12-26",
    "time": "18:00",
-   "players": 3,
-   "url": "https://play.limitlesstcg.com/tournament/6b2021770b0fde77631dddf9/details",
+   "players": 171,
+   "url": "https://play.limitlesstcg.com/tournament/6a7d22852b308b6067b52844/details",
    "reg_letto": true
   },
   {
@@ -532,19 +516,19 @@
    "reg_letto": true
   },
   {
-   "name": "Make-A-Wish Team Tour",
-   "org": "WonderWorld",
+   "name": "VGC UU Regulation M-C \"Florence Regional\"",
+   "org": "VGC UU Circuit",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
    "cash": null,
    "prize": "",
-   "reg": "M-B",
-   "bo": null,
+   "reg": "M-C",
+   "bo": "Bo3",
    "date": "2026-12-26",
    "time": "18:00",
-   "players": 171,
-   "url": "https://play.limitlesstcg.com/tournament/6a7d22852b308b6067b52844/details",
+   "players": 3,
+   "url": "https://play.limitlesstcg.com/tournament/6b2021770b0fde77631dddf9/details",
    "reg_letto": true
   },
   {
@@ -639,7 +623,7 @@
    "bo": "Bo1",
    "date": "2026-12-27",
    "time": "18:00",
-   "players": 16,
+   "players": 17,
    "url": "https://play.limitlesstcg.com/tournament/6b21f646d3a8bbad6366ae18/details",
    "reg_letto": true
   },
@@ -689,6 +673,22 @@
    "time": "18:30",
    "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6b180e8910f9412be58b89a1/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Amyverse VGC Champions Arena #25 ❤️ Cash Prize!",
+   "org": "The Amyverse",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "Cash",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-28",
+   "time": "20:00",
+   "players": 1,
+   "url": "https://play.limitlesstcg.com/tournament/6b29f478ef9304f9b97ab41c/details",
    "reg_letto": true
   },
   {
@@ -772,7 +772,23 @@
    "reg_letto": true
   },
   {
-   "name": "🍋Sitrus-Series🍋x USPA 2027|MD|#89",
+   "name": "Rumbo a Merida - Especial de fin de año -",
+   "org": "Sucker Punch",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": "Bo3",
+   "date": "2026-12-31",
+   "time": "00:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b29eddaef9304f9b97ab38a/details",
+   "reg_letto": true
+  },
+  {
+   "name": "🍋Sitrus-Series🍋x USPA 2027|#89",
    "org": "HM4coach & The Boys",
    "mode": "online",
    "type": "Torneo",
@@ -863,8 +879,24 @@
    "bo": "Bo3",
    "date": "2027-01-02",
    "time": "15:00",
-   "players": 53,
+   "players": 54,
    "url": "https://play.limitlesstcg.com/tournament/6b0e2882ada8eea1c94d69db/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Raichu Rivalry",
+   "org": "Raichu Rivalry VGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2027-01-03",
+   "time": "01:00",
+   "players": 2,
+   "url": "https://play.limitlesstcg.com/tournament/6b2a039b5f0cd3586df60e60/details",
    "reg_letto": true
   },
   {
@@ -881,6 +913,22 @@
    "time": "02:00",
    "players": 0,
    "url": "https://play.limitlesstcg.com/tournament/6b045dd8e0b5cca158bbbb92/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Khun Champions Cup #4",
+   "org": "Khun Cup",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": null,
+   "date": "2027-01-03",
+   "time": "06:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b29fdedef9304f9b97ab46c/details",
    "reg_letto": true
   },
   {
@@ -913,6 +961,22 @@
    "time": "00:00",
    "players": 0,
    "url": "https://play.limitlesstcg.com/tournament/6b2597c2688eccc4e903c9ce/details",
+   "reg_letto": true
+  },
+  {
+   "name": "PokéFolk Champions Battle Night #6 - $500 Prize",
+   "org": "PokéFolk",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "$500",
+   "reg": null,
+   "bo": "Bo1",
+   "date": "2027-01-08",
+   "time": "09:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b29da815f0cd3586df60cec/details",
    "reg_letto": true
   },
   {
@@ -1102,6 +1166,22 @@
    "seniorAt": "2027-01-15T22:00:00Z"
   },
   {
+   "name": "Raichu Rivalry",
+   "org": "Raichu Rivalry VGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2027-01-17",
+   "time": "01:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b2a04e3ef9304f9b97ab47c/details",
+   "reg_letto": true
+  },
+  {
    "name": "Talon's FIGHT CLUB #118 POKEMON CHAMPIONS REG M-D",
    "org": "TalonMasterJ",
    "mode": "online",
@@ -1146,7 +1226,7 @@
    "bo": null,
    "date": "2027-01-23",
    "time": "18:00",
-   "players": 8,
+   "players": 9,
    "url": "https://play.limitlesstcg.com/tournament/6afbd74fb2fccaf0272d49e4/details",
    "reg_letto": true
   },
@@ -1290,6 +1370,38 @@
    "url": "https://serebii.net/playpokemon/2027/aucklandspecialevent.shtml"
   },
   {
+   "name": "Raichu Rivalry",
+   "org": "Raichu Rivalry VGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2027-01-31",
+   "time": "01:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b2a04f5ef9304f9b97ab47d/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Raichu Rivalry",
+   "org": "Raichu Rivalry VGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2027-02-14",
+   "time": "01:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b2a04f55f0cd3586df60e86/details",
+   "reg_letto": true
+  },
+  {
    "name": "Europe International Championships",
    "org": "",
    "mode": "regional",
@@ -1321,6 +1433,22 @@
    "where": "Santiago, Cile",
    "url": "https://serebii.net/playpokemon/2027/santiagoregionalchampionships.shtml",
    "opensAt": "2026-12-30T22:00:00Z"
+  },
+  {
+   "name": "Raichu Rivalry",
+   "org": "Raichu Rivalry VGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2027-02-28",
+   "time": "01:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b2a04f5ef9304f9b97ab47e/details",
+   "reg_letto": true
   },
   {
    "name": "Rio de Janeiro Regional Championships",
