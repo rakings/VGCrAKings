@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:32:53+00:00",
+ "updated": "2026-12-22T12:03:01+00:00",
  "events": [
   {
    "name": "6to Torneo Bimestral - Copa Santa Fe 2026",
@@ -50,20 +50,20 @@
    "reg_letto": true
   },
   {
-   "name": "˗ˋˏ❤︎ˎˊ˗ Pomelo Late Night Practice (M-D)",
-   "org": "",
+   "name": "ValkrixVGC Rising Champions League #16",
+   "org": "Valkrix/ Pokemon Champions VGC",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
    "cash": null,
    "prize": "",
-   "reg": "M-D",
+   "reg": null,
    "bo": "Bo3",
    "date": "2026-12-22",
-   "time": "05:00",
-   "players": 22,
-   "url": "https://play.limitlesstcg.com/tournament/6b29a18c5f0cd3586df6093c/details",
-   "bo_letto": true
+   "time": "13:00",
+   "players": 36,
+   "url": "https://play.limitlesstcg.com/tournament/6b1ef0900b0fde77631dd3c2/details",
+   "reg_letto": true
   },
   {
    "name": "🎄Christmas Intimidators Cup - PORRADARIA EDITION",
@@ -82,22 +82,6 @@
    "reg_letto": true
   },
   {
-   "name": "ValkrixVGC Rising Champions League #16",
-   "org": "Valkrix/ Pokemon Champions VGC",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-22",
-   "time": "13:00",
-   "players": 36,
-   "url": "https://play.limitlesstcg.com/tournament/6b1ef0900b0fde77631dd3c2/details",
-   "reg_letto": true
-  },
-  {
    "name": "VGC UmbreNews 22.12.2026 #45 - Champion",
    "org": "UmbreNews",
    "mode": "online",
@@ -109,7 +93,7 @@
    "bo": "Bo3",
    "date": "2026-12-22",
    "time": "17:30",
-   "players": 15,
+   "players": 19,
    "url": "https://play.limitlesstcg.com/tournament/6b21b651d3a8bbad6366aa95/details",
    "reg_letto": true
   },
@@ -125,24 +109,8 @@
    "bo": "Bo3",
    "date": "2026-12-22",
    "time": "19:00",
-   "players": 37,
+   "players": 40,
    "url": "https://play.limitlesstcg.com/tournament/6b22d8e2d3a8bbad6366b340/details",
-   "reg_letto": true
-  },
-  {
-   "name": "DMV USPA 2027 tryout tournament",
-   "org": "Yotam",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-23",
-   "time": "00:00",
-   "players": 10,
-   "url": "https://play.limitlesstcg.com/tournament/6b294cc25f0cd3586df6025c/details",
    "reg_letto": true
   },
   {
@@ -162,6 +130,22 @@
    "reg_letto": true
   },
   {
+   "name": "DMV USPA 2027 tryout tournament",
+   "org": "Yotam",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-23",
+   "time": "00:00",
+   "players": 10,
+   "url": "https://play.limitlesstcg.com/tournament/6b294cc25f0cd3586df6025c/details",
+   "reg_letto": true
+  },
+  {
    "name": "𝗡𝗲𝗺𝗲 𝗪𝗲𝗲𝗸𝗹𝘆 𝗠-𝐃 𝗧𝗼𝘂𝗿 🏆 #𝟕𝟵",
    "org": "IRGamers",
    "mode": "online",
@@ -173,7 +157,7 @@
    "bo": "Bo1",
    "date": "2026-12-23",
    "time": "00:15",
-   "players": 18,
+   "players": 19,
    "url": "https://play.limitlesstcg.com/tournament/6b212e910b0fde77631dea2f/details",
    "reg_letto": true
   },
@@ -269,7 +253,7 @@
    "bo": "Bo3",
    "date": "2026-12-23",
    "time": "19:00",
-   "players": 63,
+   "players": 64,
    "url": "https://play.limitlesstcg.com/tournament/6afff40aada8eea1c94ce8cc/details",
    "reg_letto": true
   },
@@ -365,7 +349,7 @@
    "bo": "Bo3",
    "date": "2026-12-25",
    "time": "14:30",
-   "players": 38,
+   "players": 39,
    "url": "https://play.limitlesstcg.com/tournament/6b23f3530b0fde77631dfee2/details",
    "reg_letto": true
   },
@@ -381,7 +365,7 @@
    "bo": "Bo3",
    "date": "2026-12-25",
    "time": "18:00",
-   "players": 37,
+   "players": 38,
    "url": "https://play.limitlesstcg.com/tournament/6b2622ded5f70d6bd1a1c064/details",
    "reg_letto": true
   },
@@ -431,7 +415,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "13:00",
-   "players": 17,
+   "players": 18,
    "url": "https://play.limitlesstcg.com/tournament/6b286bf8d5f70d6bd1a1d5ff/details",
    "reg_letto": true
   },
@@ -943,7 +927,7 @@
    "bo": "Bo1",
    "date": "2027-01-08",
    "time": "09:00",
-   "players": 1,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b29da815f0cd3586df60cec/details",
    "reg_letto": true
   },
