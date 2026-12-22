@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-22T21:21:50+00:00",
+ "updated": "2026-12-22T23:32:43+00:00",
  "events": [
-  {
-   "name": "6to Torneo Bimestral - Copa Santa Fe 2026",
-   "org": "Santa Fe VGC",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": "Bo3",
-   "date": "2026-12-20",
-   "time": "18:00",
-   "players": 6,
-   "url": "https://play.limitlesstcg.com/tournament/6b1dc449d3a8bbad63668684/details",
-   "reg_letto": true
-  },
   {
    "name": "Shaymin's Xmas Showdown🎁$150 USD Prize!",
    "org": "Mahir PokéVgc",
@@ -114,6 +98,22 @@
    "reg_letto": true
   },
   {
+   "name": "𝗡𝗲𝗺𝗲 𝗪𝗲𝗲𝗸𝗹𝘆 𝗠-𝐃 𝗧𝗼𝘂𝗿 🏆 #𝟕𝟵",
+   "org": "IRGamers",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo1",
+   "date": "2026-12-23",
+   "time": "00:15",
+   "players": 28,
+   "url": "https://play.limitlesstcg.com/tournament/6b212e910b0fde77631dea2f/details",
+   "reg_letto": true
+  },
+  {
    "name": "🇧🇷 Hit Nexus #7 | Pokémon Champions",
    "org": "Hit Legends TCG",
    "mode": "online",
@@ -146,22 +146,6 @@
    "reg_letto": true
   },
   {
-   "name": "𝗡𝗲𝗺𝗲 𝗪𝗲𝗲𝗸𝗹𝘆 𝗠-𝐃 𝗧𝗼𝘂𝗿 🏆 #𝟕𝟵",
-   "org": "IRGamers",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": "Bo1",
-   "date": "2026-12-23",
-   "time": "00:15",
-   "players": 28,
-   "url": "https://play.limitlesstcg.com/tournament/6b212e910b0fde77631dea2f/details",
-   "reg_letto": true
-  },
-  {
    "name": "VGC: Especial de Navidad",
    "org": "MI.Team",
    "mode": "online",
@@ -189,7 +173,7 @@
    "bo": "Bo3",
    "date": "2026-12-23",
    "time": "01:30",
-   "players": 12,
+   "players": 19,
    "url": "https://play.limitlesstcg.com/tournament/6b283612d5f70d6bd1a1d347/details",
    "reg_letto": true
   },
@@ -205,7 +189,7 @@
    "bo": "Bo3",
    "date": "2026-12-23",
    "time": "02:00",
-   "players": 5,
+   "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6b2887b2d5f70d6bd1a1d86d/details",
    "reg_letto": true
   },
@@ -237,8 +221,24 @@
    "bo": "Bo3",
    "date": "2026-12-23",
    "time": "18:00",
-   "players": 14,
+   "players": 17,
    "url": "https://play.limitlesstcg.com/tournament/6b240ad7d3a8bbad6366be01/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Alpensee Tour (Reg M-D) #89",
+   "org": "Alpensee eSports e.V.",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-23",
+   "time": "19:00",
+   "players": 86,
+   "url": "https://play.limitlesstcg.com/tournament/6afff40aada8eea1c94ce8cc/details",
    "reg_letto": true
   },
   {
@@ -258,22 +258,6 @@
    "reg_letto": true
   },
   {
-   "name": "Alpensee Tour (Reg M-D) #89",
-   "org": "Alpensee eSports e.V.",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-23",
-   "time": "19:00",
-   "players": 82,
-   "url": "https://play.limitlesstcg.com/tournament/6afff40aada8eea1c94ce8cc/details",
-   "reg_letto": true
-  },
-  {
    "name": "Curry Champions VGC #5",
    "org": "Team Curry",
    "mode": "online",
@@ -285,7 +269,7 @@
    "bo": "Bo1",
    "date": "2026-12-24",
    "time": "00:00",
-   "players": 6,
+   "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6b2aaf85ef9304f9b97ab9d2/details",
    "reg_letto": true
   },
@@ -333,7 +317,7 @@
    "bo": "Bo3",
    "date": "2026-12-24",
    "time": "02:00",
-   "players": 17,
+   "players": 19,
    "url": "https://play.limitlesstcg.com/tournament/6b2868dd688eccc4e903e960/details",
    "reg_letto": true
   },
@@ -397,7 +381,7 @@
    "bo": "Bo3",
    "date": "2026-12-25",
    "time": "18:00",
-   "players": 50,
+   "players": 52,
    "url": "https://play.limitlesstcg.com/tournament/6b2622ded5f70d6bd1a1c064/details",
    "reg_letto": true
   },
@@ -463,7 +447,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "16:30",
-   "players": 90,
+   "players": 95,
    "url": "https://play.limitlesstcg.com/tournament/6b0ce0d0ada8eea1c94d5d7d/details",
    "reg_letto": true
   },
@@ -495,7 +479,7 @@
    "bo": null,
    "date": "2026-12-26",
    "time": "18:00",
-   "players": 8,
+   "players": 9,
    "url": "https://play.limitlesstcg.com/tournament/6b051320ada8eea1c94d1967/details",
    "reg_letto": true
   },
@@ -639,7 +623,7 @@
    "bo": "Bo3",
    "date": "2026-12-28",
    "time": "03:00",
-   "players": 4,
+   "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6b28f9d3688eccc4e903ef48/details",
    "reg_letto": true
   },
@@ -692,6 +676,22 @@
    "reg_letto": true
   },
   {
+   "name": "VGC UmbreNews 29.12.2026 #46 - Champion",
+   "org": "UmbreNews",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-29",
+   "time": "17:30",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b2af0d1ef9304f9b97abd31/details",
+   "reg_letto": true
+  },
+  {
    "name": "Champions Collective #24",
    "org": "Champions Collective FR",
    "mode": "online",
@@ -705,6 +705,22 @@
    "time": "18:30",
    "players": 6,
    "url": "https://play.limitlesstcg.com/tournament/6b180f0a13afd1a674546bc8/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Beaniest Battle #10 VGC M-D 4xShiny Prizes",
+   "org": "Bean Battles",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-29",
+   "time": "19:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b2b0043ef9304f9b97abdcc/details",
    "reg_letto": true
   },
   {
@@ -831,7 +847,7 @@
    "bo": "Bo3",
    "date": "2026-12-31",
    "time": "19:30",
-   "players": 1,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b1be39b0b0fde77631db3ca/details",
    "reg_letto": true
   },
@@ -1008,7 +1024,7 @@
    "bo": "Bo3",
    "date": "2027-01-09",
    "time": "18:00",
-   "players": 2,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b1fd2d30b0fde77631ddbbd/details",
    "reg_letto": true
   },
