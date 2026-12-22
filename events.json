@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:33:10+00:00",
+ "updated": "2026-12-22T02:33:10+00:00",
  "events": [
   {
    "name": "6to Torneo Bimestral - Copa Santa Fe 2026",
@@ -50,38 +50,6 @@
    "reg_letto": true
   },
   {
-   "name": "Champions Collective #22",
-   "org": "Champions Collective FR",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-21",
-   "time": "18:30",
-   "players": 50,
-   "url": "https://play.limitlesstcg.com/tournament/6b180e3113afd1a674546bc6/details",
-   "reg_letto": true
-  },
-  {
-   "name": "r/VGC Weighted Monotype Tournament (M-D)",
-   "org": "r/VGC",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-21",
-   "time": "17:00",
-   "players": 163,
-   "url": "https://play.limitlesstcg.com/tournament/6b204b200b0fde77631de125/details",
-   "reg_letto": true
-  },
-  {
    "name": "Shaymin's Xmas Showdown🎁$150 USD Prize!",
    "org": "Mahir PokéVgc",
    "mode": "online",
@@ -114,22 +82,6 @@
    "reg_letto": true
   },
   {
-   "name": "🎄Christmas Intimidators Cup - PORRADARIA EDITION",
-   "org": "INTIMIDATORS VGC",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": "Bo1",
-   "date": "2026-12-22",
-   "time": "00:00",
-   "players": 10,
-   "url": "https://play.limitlesstcg.com/tournament/6b243ad8d3a8bbad6366c1c7/details",
-   "reg_letto": true
-  },
-  {
    "name": "Pokepal Smackdown #166 (Champions) (Reg M-D)",
    "org": "MI PokéPals",
    "mode": "online",
@@ -146,6 +98,22 @@
    "reg_letto": true
   },
   {
+   "name": "🎄Christmas Intimidators Cup - PORRADARIA EDITION",
+   "org": "INTIMIDATORS VGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo1",
+   "date": "2026-12-22",
+   "time": "00:00",
+   "players": 10,
+   "url": "https://play.limitlesstcg.com/tournament/6b243ad8d3a8bbad6366c1c7/details",
+   "reg_letto": true
+  },
+  {
    "name": "˗ˋˏ❤︎ˎˊ˗ Pomelo Late Night Practice (M-D)",
    "org": "Pomelo",
    "mode": "online",
@@ -157,7 +125,7 @@
    "bo": "Bo3",
    "date": "2026-12-22",
    "time": "05:00",
-   "players": 5,
+   "players": 18,
    "url": "https://play.limitlesstcg.com/tournament/6b29a18c5f0cd3586df6093c/details",
    "reg_letto": true
   },
@@ -173,7 +141,7 @@
    "bo": "Bo3",
    "date": "2026-12-22",
    "time": "13:00",
-   "players": 19,
+   "players": 23,
    "url": "https://play.limitlesstcg.com/tournament/6b1ef0900b0fde77631dd3c2/details",
    "reg_letto": true
   },
@@ -189,7 +157,7 @@
    "bo": "Bo3",
    "date": "2026-12-22",
    "time": "17:30",
-   "players": 12,
+   "players": 13,
    "url": "https://play.limitlesstcg.com/tournament/6b21b651d3a8bbad6366aa95/details",
    "reg_letto": true
   },
@@ -205,24 +173,8 @@
    "bo": "Bo3",
    "date": "2026-12-22",
    "time": "19:00",
-   "players": 26,
+   "players": 29,
    "url": "https://play.limitlesstcg.com/tournament/6b22d8e2d3a8bbad6366b340/details",
-   "reg_letto": true
-  },
-  {
-   "name": "DMV USPA 2027 tryout tournament",
-   "org": "Yotam",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-23",
-   "time": "00:00",
-   "players": 8,
-   "url": "https://play.limitlesstcg.com/tournament/6b294cc25f0cd3586df6025c/details",
    "reg_letto": true
   },
   {
@@ -239,6 +191,22 @@
    "time": "00:00",
    "players": 6,
    "url": "https://play.limitlesstcg.com/tournament/6b1d9ccc0b0fde77631dc7e8/details",
+   "reg_letto": true
+  },
+  {
+   "name": "DMV USPA 2027 tryout tournament",
+   "org": "Yotam",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-23",
+   "time": "00:00",
+   "players": 9,
+   "url": "https://play.limitlesstcg.com/tournament/6b294cc25f0cd3586df6025c/details",
    "reg_letto": true
   },
   {
@@ -301,7 +269,7 @@
    "bo": "Bo3",
    "date": "2026-12-23",
    "time": "02:00",
-   "players": 0,
+   "players": 1,
    "url": "https://play.limitlesstcg.com/tournament/6b2887b2d5f70d6bd1a1d86d/details",
    "reg_letto": true
   },
@@ -349,7 +317,7 @@
    "bo": "Bo3",
    "date": "2026-12-23",
    "time": "19:00",
-   "players": 58,
+   "players": 59,
    "url": "https://play.limitlesstcg.com/tournament/6afff40aada8eea1c94ce8cc/details",
    "reg_letto": true
   },
@@ -381,7 +349,7 @@
    "bo": "Bo3",
    "date": "2026-12-24",
    "time": "00:00",
-   "players": 25,
+   "players": 30,
    "url": "https://play.limitlesstcg.com/tournament/6b1aa02e13afd1a674547dff/details",
    "reg_letto": true
   },
@@ -413,7 +381,7 @@
    "bo": "Bo3",
    "date": "2026-12-24",
    "time": "02:00",
-   "players": 11,
+   "players": 13,
    "url": "https://play.limitlesstcg.com/tournament/6b2868dd688eccc4e903e960/details",
    "reg_letto": true
   },
@@ -461,7 +429,7 @@
    "bo": "Bo3",
    "date": "2026-12-25",
    "time": "18:00",
-   "players": 33,
+   "players": 35,
    "url": "https://play.limitlesstcg.com/tournament/6b2622ded5f70d6bd1a1c064/details",
    "reg_letto": true
   },
@@ -495,7 +463,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "07:00",
-   "players": 42,
+   "players": 43,
    "url": "https://play.limitlesstcg.com/tournament/6b18d3fb13afd1a6745472c7/details",
    "reg_letto": true
   },
@@ -511,7 +479,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "13:00",
-   "players": 14,
+   "players": 15,
    "url": "https://play.limitlesstcg.com/tournament/6b286bf8d5f70d6bd1a1d5ff/details",
    "reg_letto": true
   },
@@ -527,24 +495,24 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "16:30",
-   "players": 74,
+   "players": 77,
    "url": "https://play.limitlesstcg.com/tournament/6b0ce0d0ada8eea1c94d5d7d/details",
    "reg_letto": true
   },
   {
-   "name": "Make-A-Wish Team Tour",
-   "org": "WonderWorld",
+   "name": "VGC UU Regulation M-C \"Florence Regional\"",
+   "org": "VGC UU Circuit",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
    "cash": null,
    "prize": "",
-   "reg": "M-B",
-   "bo": null,
+   "reg": "M-C",
+   "bo": "Bo3",
    "date": "2026-12-26",
    "time": "18:00",
-   "players": 171,
-   "url": "https://play.limitlesstcg.com/tournament/6a7d22852b308b6067b52844/details",
+   "players": 3,
+   "url": "https://play.limitlesstcg.com/tournament/6b2021770b0fde77631dddf9/details",
    "reg_letto": true
   },
   {
@@ -564,19 +532,19 @@
    "reg_letto": true
   },
   {
-   "name": "VGC UU Regulation M-C \"Florence Regional\"",
-   "org": "VGC UU Circuit",
+   "name": "Make-A-Wish Team Tour",
+   "org": "WonderWorld",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
    "cash": null,
    "prize": "",
-   "reg": "M-C",
-   "bo": "Bo3",
+   "reg": "M-B",
+   "bo": null,
    "date": "2026-12-26",
    "time": "18:00",
-   "players": 3,
-   "url": "https://play.limitlesstcg.com/tournament/6b2021770b0fde77631dddf9/details",
+   "players": 171,
+   "url": "https://play.limitlesstcg.com/tournament/6a7d22852b308b6067b52844/details",
    "reg_letto": true
   },
   {
@@ -655,7 +623,7 @@
    "bo": "Bo1",
    "date": "2026-12-27",
    "time": "14:30",
-   "players": 22,
+   "players": 23,
    "url": "https://play.limitlesstcg.com/tournament/6b28e1c1688eccc4e903ef0a/details",
    "reg_letto": true
   },
@@ -895,7 +863,7 @@
    "bo": "Bo3",
    "date": "2027-01-02",
    "time": "15:00",
-   "players": 52,
+   "players": 53,
    "url": "https://play.limitlesstcg.com/tournament/6b0e2882ada8eea1c94d69db/details",
    "reg_letto": true
   },
@@ -976,7 +944,7 @@
    "bo": null,
    "date": "2027-01-09",
    "time": "10:00",
-   "players": 32,
+   "players": 33,
    "url": "https://play.limitlesstcg.com/tournament/6afa0602ee43ef7891475a12/details",
    "reg_letto": true
   },
@@ -1273,7 +1241,7 @@
    "bo": null,
    "date": "2027-01-30",
    "time": "17:00",
-   "players": 255,
+   "players": 257,
    "url": "https://play.limitlesstcg.com/tournament/6a9efb1ca4272c53be649eb3/details",
    "reg_letto": true
   },
