@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:02:00+00:00",
+ "updated": "2026-12-23T18:33:30+00:00",
  "events": [
   {
    "name": "Shaymin's Xmas Showdown🎁$150 USD Prize!",
@@ -47,6 +47,22 @@
    "time": "00:00",
    "players": 10,
    "url": "https://play.limitlesstcg.com/tournament/6b243ad8d3a8bbad6366c1c7/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Alpensee Tour (Reg M-D) #89",
+   "org": "Alpensee eSports e.V.",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-23",
+   "time": "19:00",
+   "players": 149,
+   "url": "https://play.limitlesstcg.com/tournament/6afff40aada8eea1c94ce8cc/details",
    "reg_letto": true
   },
   {
@@ -98,22 +114,6 @@
    "reg_letto": true
   },
   {
-   "name": "Alpensee Tour (Reg M-D) #89",
-   "org": "Alpensee eSports e.V.",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-23",
-   "time": "19:00",
-   "players": 149,
-   "url": "https://play.limitlesstcg.com/tournament/6afff40aada8eea1c94ce8cc/details",
-   "reg_letto": true
-  },
-  {
    "name": "🍋Sitrus-Series🍋x USPA 2027|#88",
    "org": "HM4coach & The Boys",
    "mode": "online",
@@ -141,24 +141,8 @@
    "bo": "Bo1",
    "date": "2026-12-24",
    "time": "00:00",
-   "players": 15,
+   "players": 16,
    "url": "https://play.limitlesstcg.com/tournament/6b2aaf85ef9304f9b97ab9d2/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Hatterene Series Weekly #17 2027 - 7PM EST - M-D",
-   "org": "Hatterene Series",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": null,
-   "date": "2026-12-24",
-   "time": "01:00",
-   "players": 7,
-   "url": "https://play.limitlesstcg.com/tournament/6b0877a4ada8eea1c94d32e6/details",
    "reg_letto": true
   },
   {
@@ -178,6 +162,22 @@
    "reg_letto": true
   },
   {
+   "name": "Hatterene Series Weekly #17 2027 - 7PM EST - M-D",
+   "org": "Hatterene Series",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": null,
+   "date": "2026-12-24",
+   "time": "01:00",
+   "players": 7,
+   "url": "https://play.limitlesstcg.com/tournament/6b0877a4ada8eea1c94d32e6/details",
+   "reg_letto": true
+  },
+  {
    "name": "Off Meta Fight Club #16",
    "org": "DevinTLegend",
    "mode": "online",
@@ -189,7 +189,7 @@
    "bo": "Bo3",
    "date": "2026-12-24",
    "time": "02:00",
-   "players": 32,
+   "players": 33,
    "url": "https://play.limitlesstcg.com/tournament/6b2868dd688eccc4e903e960/details",
    "reg_letto": true
   },
@@ -351,7 +351,7 @@
    "bo": null,
    "date": "2026-12-26",
    "time": "18:00",
-   "players": 178,
+   "players": 180,
    "url": "https://play.limitlesstcg.com/tournament/6a7d22852b308b6067b52844/details",
    "reg_letto": true
   },
@@ -596,22 +596,6 @@
    "reg_letto": true
   },
   {
-   "name": "Frosty Cup | VGC-Tournament | NO REG M-D!!!",
-   "org": "RobinVGC",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": null,
-   "date": "2026-12-29",
-   "time": "19:00",
-   "players": 29,
-   "url": "https://play.limitlesstcg.com/tournament/6ae5c6ff0d00101b48bf3255/details",
-   "reg_letto": true
-  },
-  {
    "name": "Beaniest Battle #10 VGC M-D 4xShiny Prizes",
    "org": "Bean Battles",
    "mode": "online",
@@ -625,6 +609,22 @@
    "time": "19:00",
    "players": 1,
    "url": "https://play.limitlesstcg.com/tournament/6b2b0043ef9304f9b97abdcc/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Frosty Cup | VGC-Tournament | NO REG M-D!!!",
+   "org": "RobinVGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": null,
+   "date": "2026-12-29",
+   "time": "19:00",
+   "players": 29,
+   "url": "https://play.limitlesstcg.com/tournament/6ae5c6ff0d00101b48bf3255/details",
    "reg_letto": true
   },
   {
