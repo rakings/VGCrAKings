@@ -53,12 +53,14 @@
     "url": "https://www.instagram.com/stories/"
    },
    "x": {
-    "stato": "da approvare",
-    "testo": "🏆 James Katsaros (AU) wins VR December Challenge #2!\nTop 8: 2nd Wataru Igarashi, 3rd Elías El Hani, 4th Louis Markl, 5th Jude Lee, 6th Kynan Campbell, 7th Davide Cognetta, 8th Sybe Klijnstra\nTeams and results in the app 👇\nhttps://rakings.github.io/VGCrAKings/#stats-vr-vr-dec26-2\n#PokemonChampions #VGC"
+    "stato": "annullato",
+    "testo": "🏆 James Katsaros (AU) wins VR December Challenge #2!\nTop 8: 2nd Wataru Igarashi, 3rd Elías El Hani, 4th Louis Markl, 5th Jude Lee, 6th Kynan Campbell, 7th Davide Cognetta, 8th Sybe Klijnstra\nTeams and results in the app 👇\nhttps://rakings.github.io/VGCrAKings/#stats-vr-vr-dec26-2\n#PokemonChampions #VGC",
+    "msg": "notizia ormai vecchia"
    },
    "yt": {
-    "stato": "da approvare",
-    "testo": "Tag #Shorts"
+    "stato": "annullato",
+    "testo": "Tag #Shorts",
+    "msg": "notizia ormai vecchia"
    }
   },
   {
