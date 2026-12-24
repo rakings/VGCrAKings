@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:02:45+00:00",
+ "updated": "2026-12-24T18:01:58+00:00",
  "events": [
   {
    "name": "Rumbo a Merida #2",
@@ -45,7 +45,7 @@
    "bo": "Bo3",
    "date": "2026-12-25",
    "time": "14:00",
-   "players": 24,
+   "players": 25,
    "url": "https://play.limitlesstcg.com/tournament/6b27907d688eccc4e903e0c5/details",
    "reg_letto": true
   },
@@ -61,7 +61,7 @@
    "bo": "Bo3",
    "date": "2026-12-25",
    "time": "14:30",
-   "players": 57,
+   "players": 56,
    "url": "https://play.limitlesstcg.com/tournament/6b23f3530b0fde77631dfee2/details",
    "reg_letto": true
   },
@@ -93,7 +93,7 @@
    "bo": "Bo3",
    "date": "2026-12-25",
    "time": "18:00",
-   "players": 117,
+   "players": 122,
    "url": "https://play.limitlesstcg.com/tournament/6b2622ded5f70d6bd1a1c064/details",
    "reg_letto": true
   },
@@ -132,22 +132,6 @@
    "reg_letto": true
   },
   {
-   "name": "ValkrixVGC Champions League #14 |2 Shiny Megas|",
-   "org": "ValkrixVGC",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-26",
-   "time": "13:00",
-   "players": 14,
-   "url": "https://play.limitlesstcg.com/tournament/6b2c14ccef9304f9b97ac7b8/details",
-   "reg_letto": true
-  },
-  {
    "name": "Ao Làng LewLewVGC #3",
    "org": "Bulba&Rowl",
    "mode": "online",
@@ -161,6 +145,22 @@
    "time": "13:00",
    "players": 28,
    "url": "https://play.limitlesstcg.com/tournament/6b286bf8d5f70d6bd1a1d5ff/details",
+   "reg_letto": true
+  },
+  {
+   "name": "ValkrixVGC Champions League #14 |2 Shiny Megas|",
+   "org": "ValkrixVGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-26",
+   "time": "13:00",
+   "players": 14,
+   "url": "https://play.limitlesstcg.com/tournament/6b2c14ccef9304f9b97ac7b8/details",
    "reg_letto": true
   },
   {
@@ -191,7 +191,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "16:30",
-   "players": 125,
+   "players": 126,
    "url": "https://play.limitlesstcg.com/tournament/6b0ce0d0ada8eea1c94d5d7d/details",
    "reg_letto": true
   },
@@ -207,8 +207,24 @@
    "bo": null,
    "date": "2026-12-26",
    "time": "18:00",
-   "players": 185,
+   "players": 188,
    "url": "https://play.limitlesstcg.com/tournament/6a7d22852b308b6067b52844/details",
+   "reg_letto": true
+  },
+  {
+   "name": "VGC UU Regulation M-C \"Florence Regional\"",
+   "org": "VGC UU Circuit",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": "Bo3",
+   "date": "2026-12-26",
+   "time": "18:00",
+   "players": 5,
+   "url": "https://play.limitlesstcg.com/tournament/6b2021770b0fde77631dddf9/details",
    "reg_letto": true
   },
   {
@@ -225,22 +241,6 @@
    "time": "18:00",
    "players": 13,
    "url": "https://play.limitlesstcg.com/tournament/6b051320ada8eea1c94d1967/details",
-   "reg_letto": true
-  },
-  {
-   "name": "VGC UU Regulation M-C \"Florence Regional\"",
-   "org": "VGC UU Circuit",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": "Bo3",
-   "date": "2026-12-26",
-   "time": "18:00",
-   "players": 4,
-   "url": "https://play.limitlesstcg.com/tournament/6b2021770b0fde77631dddf9/details",
    "reg_letto": true
   },
   {
@@ -816,7 +816,7 @@
    "bo": "Bo3",
    "date": "2027-01-10",
    "time": "11:00",
-   "players": 6,
+   "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6b169b5110f9412be58b7bb3/details",
    "reg_letto": true
   },
