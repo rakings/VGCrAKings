@@ -5,6 +5,32 @@
  ],
  "richieste": [
   {
+   "id": "gc-47657633",
+   "v": 3,
+   "tipo": "gc",
+   "rif": 0,
+   "creata": "2026-12-24T23:33:54Z",
+   "data": "2026-12-25",
+   "titolo": "Storia: 2027 Global Challenge III",
+   "sotto": "Online · ven 25 dic → lun 28 dic",
+   "img": "social/img/gc-47657633.jpg",
+   "link": "https://rakings.github.io/VGCrAKings/",
+   "ig": {
+    "stato": "da approvare",
+    "testo": "Tag:"
+   },
+   "x": {
+    "stato": "da approvare",
+    "testo": "🌍 2027 Global Challenge III starts today\n📅 Fri Dec 25 → Mon Dec 28 · online, in-game\nDates and reminders in the app 👇\nhttps://rakings.github.io/VGCrAKings/\n#PokemonChampions #VGC⁠‌​‌​​‌‌​​​​​‌‌‌‌⁠"
+   },
+   "segno": "a60f",
+   "storia": true,
+   "yt": {
+    "stato": "da approvare",
+    "testo": "Tag #Shorts"
+   }
+  },
+  {
    "id": "mon-202652",
    "v": 3,
    "tipo": "money",
@@ -441,7 +467,8 @@
   "sto-15503686",
   "mon-202651",
   "sto-10964588",
-  "mon-202652"
+  "mon-202652",
+  "gc-47657633"
  ],
  "tornei_dal": "2026-11-16T07:51:42Z",
  "storie_dal": "2026-11-16T08:29:54Z",
