@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:01:58+00:00",
+ "updated": "2026-12-24T19:21:43+00:00",
  "events": [
   {
    "name": "Rumbo a Merida #2",
@@ -45,7 +45,7 @@
    "bo": "Bo3",
    "date": "2026-12-25",
    "time": "14:00",
-   "players": 25,
+   "players": 27,
    "url": "https://play.limitlesstcg.com/tournament/6b27907d688eccc4e903e0c5/details",
    "reg_letto": true
   },
@@ -132,22 +132,6 @@
    "reg_letto": true
   },
   {
-   "name": "Ao Làng LewLewVGC #3",
-   "org": "Bulba&Rowl",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-26",
-   "time": "13:00",
-   "players": 28,
-   "url": "https://play.limitlesstcg.com/tournament/6b286bf8d5f70d6bd1a1d5ff/details",
-   "reg_letto": true
-  },
-  {
    "name": "ValkrixVGC Champions League #14 |2 Shiny Megas|",
    "org": "ValkrixVGC",
    "mode": "online",
@@ -161,6 +145,22 @@
    "time": "13:00",
    "players": 14,
    "url": "https://play.limitlesstcg.com/tournament/6b2c14ccef9304f9b97ac7b8/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Ao Làng LewLewVGC #3",
+   "org": "Bulba&Rowl",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-26",
+   "time": "13:00",
+   "players": 28,
+   "url": "https://play.limitlesstcg.com/tournament/6b286bf8d5f70d6bd1a1d5ff/details",
    "reg_letto": true
   },
   {
@@ -196,19 +196,19 @@
    "reg_letto": true
   },
   {
-   "name": "Make-A-Wish Team Tour",
-   "org": "WonderWorld",
+   "name": "Holiday Regulation Tourney| Prize Shiny Froslass",
+   "org": "RookideeVGC",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
    "cash": null,
    "prize": "",
-   "reg": "M-B",
+   "reg": "M-C",
    "bo": null,
    "date": "2026-12-26",
    "time": "18:00",
-   "players": 188,
-   "url": "https://play.limitlesstcg.com/tournament/6a7d22852b308b6067b52844/details",
+   "players": 13,
+   "url": "https://play.limitlesstcg.com/tournament/6b051320ada8eea1c94d1967/details",
    "reg_letto": true
   },
   {
@@ -228,19 +228,19 @@
    "reg_letto": true
   },
   {
-   "name": "Holiday Regulation Tourney| Prize Shiny Froslass",
-   "org": "RookideeVGC",
+   "name": "Make-A-Wish Team Tour",
+   "org": "WonderWorld",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
    "cash": null,
    "prize": "",
-   "reg": "M-C",
+   "reg": "M-B",
    "bo": null,
    "date": "2026-12-26",
    "time": "18:00",
-   "players": 13,
-   "url": "https://play.limitlesstcg.com/tournament/6b051320ada8eea1c94d1967/details",
+   "players": 188,
+   "url": "https://play.limitlesstcg.com/tournament/6a7d22852b308b6067b52844/details",
    "reg_letto": true
   },
   {
@@ -559,7 +559,7 @@
    "bo": "Bo3",
    "date": "2026-12-31",
    "time": "00:00",
-   "players": 5,
+   "players": 6,
    "url": "https://play.limitlesstcg.com/tournament/6b254679d5f70d6bd1a1b48a/details",
    "reg_letto": true
   },
