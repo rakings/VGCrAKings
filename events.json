@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:33:10+00:00",
+ "updated": "2026-12-24T15:32:44+00:00",
  "events": [
   {
    "name": "Rumbo a Merida #2",
@@ -15,22 +15,6 @@
    "time": "03:30",
    "players": 9,
    "url": "https://play.limitlesstcg.com/tournament/6b2567d2d5f70d6bd1a1b5a6/details",
-   "reg_letto": true
-  },
-  {
-   "name": "🍋Sitrus-Series🍋x USPA 2027|#88",
-   "org": "HM4coach & The Boys",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-24",
-   "time": "00:00",
-   "players": 69,
-   "url": "https://play.limitlesstcg.com/tournament/6b1aa02e13afd1a674547dff/details",
    "reg_letto": true
   },
   {
@@ -61,7 +45,7 @@
    "bo": "Bo3",
    "date": "2026-12-25",
    "time": "14:00",
-   "players": 19,
+   "players": 22,
    "url": "https://play.limitlesstcg.com/tournament/6b27907d688eccc4e903e0c5/details",
    "reg_letto": true
   },
@@ -77,7 +61,7 @@
    "bo": "Bo3",
    "date": "2026-12-25",
    "time": "14:30",
-   "players": 51,
+   "players": 52,
    "url": "https://play.limitlesstcg.com/tournament/6b23f3530b0fde77631dfee2/details",
    "reg_letto": true
   },
@@ -93,7 +77,7 @@
    "bo": "Bo3",
    "date": "2026-12-25",
    "time": "16:00",
-   "players": 35,
+   "players": 39,
    "url": "https://play.limitlesstcg.com/tournament/6b2a9fceef9304f9b97ab8fb/details",
    "reg_letto": true
   },
@@ -109,7 +93,7 @@
    "bo": "Bo3",
    "date": "2026-12-25",
    "time": "18:00",
-   "players": 111,
+   "players": 114,
    "url": "https://play.limitlesstcg.com/tournament/6b2622ded5f70d6bd1a1c064/details",
    "reg_letto": true
   },
@@ -148,6 +132,22 @@
    "reg_letto": true
   },
   {
+   "name": "Ao Làng LewLewVGC #3",
+   "org": "Bulba&Rowl",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-26",
+   "time": "13:00",
+   "players": 28,
+   "url": "https://play.limitlesstcg.com/tournament/6b286bf8d5f70d6bd1a1d5ff/details",
+   "reg_letto": true
+  },
+  {
    "name": "ValkrixVGC Champions League #14 |2 Shiny Megas|",
    "org": "ValkrixVGC",
    "mode": "online",
@@ -161,22 +161,6 @@
    "time": "13:00",
    "players": 12,
    "url": "https://play.limitlesstcg.com/tournament/6b2c14ccef9304f9b97ac7b8/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Ao Làng LewLewVGC #3",
-   "org": "Bulba&Rowl",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-26",
-   "time": "13:00",
-   "players": 27,
-   "url": "https://play.limitlesstcg.com/tournament/6b286bf8d5f70d6bd1a1d5ff/details",
    "reg_letto": true
   },
   {
@@ -223,7 +207,7 @@
    "bo": null,
    "date": "2026-12-26",
    "time": "18:00",
-   "players": 184,
+   "players": 185,
    "url": "https://play.limitlesstcg.com/tournament/6a7d22852b308b6067b52844/details",
    "reg_letto": true
   },
@@ -239,7 +223,7 @@
    "bo": null,
    "date": "2026-12-26",
    "time": "18:00",
-   "players": 12,
+   "players": 13,
    "url": "https://play.limitlesstcg.com/tournament/6b051320ada8eea1c94d1967/details",
    "reg_letto": true
   },
@@ -319,7 +303,7 @@
    "bo": "Bo3",
    "date": "2026-12-27",
    "time": "13:00",
-   "players": 9,
+   "players": 8,
    "url": "https://play.limitlesstcg.com/tournament/6b27fd82d5f70d6bd1a1d0f6/details",
    "reg_letto": true
   },
@@ -351,7 +335,7 @@
    "bo": "Bo1",
    "date": "2026-12-27",
    "time": "18:00",
-   "players": 22,
+   "players": 23,
    "url": "https://play.limitlesstcg.com/tournament/6b21f646d3a8bbad6366ae18/details",
    "reg_letto": true
   },
@@ -639,7 +623,7 @@
    "bo": null,
    "date": "2027-01-01",
    "time": "01:00",
-   "players": 3,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6ad8eea18a8383117e3f0bb6/details",
    "reg_letto": true
   },
@@ -671,7 +655,7 @@
    "bo": "Bo3",
    "date": "2027-01-03",
    "time": "01:00",
-   "players": 9,
+   "players": 10,
    "url": "https://play.limitlesstcg.com/tournament/6b2a039b5f0cd3586df60e60/details",
    "reg_letto": true
   },
@@ -1097,7 +1081,7 @@
    "bo": null,
    "date": "2027-01-30",
    "time": "17:00",
-   "players": 262,
+   "players": 263,
    "url": "https://play.limitlesstcg.com/tournament/6a9efb1ca4272c53be649eb3/details",
    "reg_letto": true
   },
