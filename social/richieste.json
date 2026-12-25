@@ -16,18 +16,21 @@
    "img": "social/img/gc-47657633.jpg",
    "link": "https://rakings.github.io/VGCrAKings/",
    "ig": {
-    "stato": "da approvare",
-    "testo": "Tag:"
+    "stato": "annullato",
+    "testo": "Tag:",
+    "msg": "il torneo e' gia' passato"
    },
    "x": {
-    "stato": "da approvare",
-    "testo": "🌍 2027 Global Challenge III starts today\n📅 Fri Dec 25 → Mon Dec 28 · online, in-game\nDates and reminders in the app 👇\nhttps://rakings.github.io/VGCrAKings/\n#PokemonChampions #VGC⁠‌​‌​​‌‌​​​​​‌‌‌‌⁠"
+    "stato": "annullato",
+    "testo": "🌍 2027 Global Challenge III starts today\n📅 Fri Dec 25 → Mon Dec 28 · online, in-game\nDates and reminders in the app 👇\nhttps://rakings.github.io/VGCrAKings/\n#PokemonChampions #VGC⁠‌​‌​​‌‌​​​​​‌‌‌‌⁠",
+    "msg": "il torneo e' gia' passato"
    },
    "segno": "a60f",
    "storia": true,
    "yt": {
-    "stato": "da approvare",
-    "testo": "Tag #Shorts"
+    "stato": "annullato",
+    "testo": "Tag #Shorts",
+    "msg": "il torneo e' gia' passato"
    }
   },
   {
