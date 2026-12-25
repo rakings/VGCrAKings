@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:32:59+00:00",
+ "updated": "2026-12-25T05:32:48+00:00",
  "events": [
   {
    "name": "Rumbo a Merida #2",
@@ -45,7 +45,7 @@
    "bo": "Bo3",
    "date": "2026-12-25",
    "time": "14:00",
-   "players": 28,
+   "players": 29,
    "url": "https://play.limitlesstcg.com/tournament/6b27907d688eccc4e903e0c5/details",
    "reg_letto": true
   },
@@ -77,7 +77,7 @@
    "bo": "Bo3",
    "date": "2026-12-25",
    "time": "16:00",
-   "players": 48,
+   "players": 49,
    "url": "https://play.limitlesstcg.com/tournament/6b2a9fceef9304f9b97ab8fb/details",
    "reg_letto": true
   },
@@ -93,7 +93,7 @@
    "bo": "Bo3",
    "date": "2026-12-25",
    "time": "18:00",
-   "players": 142,
+   "players": 144,
    "url": "https://play.limitlesstcg.com/tournament/6b2622ded5f70d6bd1a1c064/details",
    "reg_letto": true
   },
@@ -127,7 +127,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "07:00",
-   "players": 52,
+   "players": 56,
    "url": "https://play.limitlesstcg.com/tournament/6b18d3fb13afd1a6745472c7/details",
    "reg_letto": true
   },
@@ -159,7 +159,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "13:00",
-   "players": 16,
+   "players": 18,
    "url": "https://play.limitlesstcg.com/tournament/6b2c14ccef9304f9b97ac7b8/details",
    "reg_letto": true
   },
@@ -223,7 +223,7 @@
    "bo": null,
    "date": "2026-12-26",
    "time": "18:00",
-   "players": 192,
+   "players": 195,
    "url": "https://play.limitlesstcg.com/tournament/6a7d22852b308b6067b52844/details",
    "reg_letto": true
   },
@@ -431,7 +431,7 @@
    "bo": null,
    "date": "2026-12-28",
    "time": "23:00",
-   "players": 14,
+   "players": 15,
    "url": "https://play.limitlesstcg.com/tournament/6ac16f1d245696afb351590d/details",
    "reg_letto": true
   },
@@ -479,7 +479,7 @@
    "bo": "Bo3",
    "date": "2026-12-29",
    "time": "19:00",
-   "players": 2,
+   "players": 3,
    "url": "https://play.limitlesstcg.com/tournament/6b2b0043ef9304f9b97abdcc/details",
    "reg_letto": true
   },
@@ -639,7 +639,7 @@
    "bo": "Bo3",
    "date": "2027-01-02",
    "time": "15:00",
-   "players": 57,
+   "players": 58,
    "url": "https://play.limitlesstcg.com/tournament/6b0e2882ada8eea1c94d69db/details",
    "reg_letto": true
   },
@@ -655,7 +655,7 @@
    "bo": "Bo3",
    "date": "2027-01-03",
    "time": "01:00",
-   "players": 10,
+   "players": 11,
    "url": "https://play.limitlesstcg.com/tournament/6b2a039b5f0cd3586df60e60/details",
    "reg_letto": true
   },
