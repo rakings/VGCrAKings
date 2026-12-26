@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:33:02+00:00",
+ "updated": "2026-12-26T15:32:59+00:00",
  "events": [
   {
    "name": "XMAS EDITION: OPEN CHAMPIONS LEAGUE - PRIZE",
@@ -53,19 +53,19 @@
   },
   {
    "name": "Outlanders' Side Quest Saturday: Monocup",
-   "org": "Outlanders Trainers' Camp",
+   "org": "",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
    "cash": null,
    "prize": "",
-   "reg": null,
+   "reg": "M-D",
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "13:30",
-   "players": 11,
+   "players": 9,
    "url": "https://play.limitlesstcg.com/tournament/6b2b7020ef9304f9b97ac293/details",
-   "reg_letto": true
+   "bo_letto": true
   },
   {
    "name": "ValkrixVGC Champions League #14 |2 Shiny Megas|",
@@ -100,38 +100,6 @@
    "reg_letto": true
   },
   {
-   "name": "Alroy Circuit 4",
-   "org": "Indonesia VGC",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-26",
-   "time": "07:00",
-   "players": 68,
-   "url": "https://play.limitlesstcg.com/tournament/6b18d3fb13afd1a6745472c7/details",
-   "reg_letto": true
-  },
-  {
-   "name": "⛩️Chadweezy95 VGC Reg M-D|$300 USD Tournament!⛩️",
-   "org": "Chadweezy95",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": true,
-   "prize": "$300",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-26",
-   "time": "16:30",
-   "players": 195,
-   "url": "https://play.limitlesstcg.com/tournament/6b0ce0d0ada8eea1c94d5d7d/details",
-   "reg_letto": true
-  },
-  {
    "name": "Snow Fest Neko",
    "org": "Fiery Sparks",
    "mode": "online",
@@ -148,6 +116,22 @@
    "reg_letto": true
   },
   {
+   "name": "⛩️Chadweezy95 VGC Reg M-D|$300 USD Tournament!⛩️",
+   "org": "Chadweezy95",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "$300",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-26",
+   "time": "17:30",
+   "players": 206,
+   "url": "https://play.limitlesstcg.com/tournament/6b0ce0d0ada8eea1c94d5d7d/details",
+   "reg_letto": true
+  },
+  {
    "name": "Holiday Regulation Tourney| Prize Shiny Froslass",
    "org": "RookideeVGC",
    "mode": "online",
@@ -159,7 +143,7 @@
    "bo": null,
    "date": "2026-12-26",
    "time": "18:00",
-   "players": 23,
+   "players": 29,
    "url": "https://play.limitlesstcg.com/tournament/6b051320ada8eea1c94d1967/details",
    "reg_letto": true
   },
@@ -191,7 +175,7 @@
    "bo": null,
    "date": "2026-12-26",
    "time": "18:00",
-   "players": 227,
+   "players": 233,
    "url": "https://play.limitlesstcg.com/tournament/6a7d22852b308b6067b52844/details",
    "reg_letto": true
   },
@@ -207,7 +191,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "22:00",
-   "players": 8,
+   "players": 9,
    "url": "https://play.limitlesstcg.com/tournament/6b201074d3a8bbad6366980b/details",
    "reg_letto": true
   },
@@ -223,7 +207,7 @@
    "bo": "Bo3",
    "date": "2026-12-27",
    "time": "00:00",
-   "players": 0,
+   "players": 1,
    "url": "https://play.limitlesstcg.com/tournament/6b2eef3505a20e299439aa40/details",
    "reg_letto": true
   },
@@ -271,7 +255,7 @@
    "bo": "Bo3",
    "date": "2026-12-27",
    "time": "13:00",
-   "players": 17,
+   "players": 19,
    "url": "https://play.limitlesstcg.com/tournament/6b27fd82d5f70d6bd1a1d0f6/details",
    "reg_letto": true
   },
@@ -287,7 +271,7 @@
    "bo": "Bo1",
    "date": "2026-12-27",
    "time": "14:30",
-   "players": 34,
+   "players": 39,
    "url": "https://play.limitlesstcg.com/tournament/6b28e1c1688eccc4e903ef0a/details",
    "reg_letto": true
   },
@@ -303,7 +287,7 @@
    "bo": "Bo3",
    "date": "2026-12-27",
    "time": "15:00",
-   "players": 52,
+   "players": 53,
    "url": "https://play.limitlesstcg.com/tournament/6b1f0a51d3a8bbad63669195/details",
    "reg_letto": true
   },
@@ -351,7 +335,7 @@
    "bo": "Bo3",
    "date": "2026-12-28",
    "time": "14:00",
-   "players": 1,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b2b2b29ef9304f9b97ac053/details",
    "reg_letto": true
   },
@@ -463,7 +447,7 @@
    "bo": "Bo3",
    "date": "2026-12-29",
    "time": "19:00",
-   "players": 4,
+   "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6b2b0043ef9304f9b97abdcc/details",
    "reg_letto": true
   },
@@ -495,8 +479,24 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "04:00",
-   "players": 10,
+   "players": 11,
    "url": "https://play.limitlesstcg.com/tournament/6b2eb3d005a20e299439a7bb/details",
+   "reg_letto": true
+  },
+  {
+   "name": "2026 Last Tour! 🎆 - 40€ Amazon Gift Card to 1st",
+   "org": "TenkiPK",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "40€",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-30",
+   "time": "10:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b1eaffc0b0fde77631dd0bc/details",
    "reg_letto": true
   },
   {
@@ -639,7 +639,7 @@
    "bo": "Bo3",
    "date": "2027-01-01",
    "time": "13:00",
-   "players": 10,
+   "players": 11,
    "url": "https://play.limitlesstcg.com/tournament/6b2ea71005a20e299439a756/details",
    "reg_letto": true
   },
@@ -719,7 +719,7 @@
    "bo": null,
    "date": "2027-01-03",
    "time": "06:00",
-   "players": 4,
+   "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6b29fdedef9304f9b97ab46c/details",
    "reg_letto": true
   },
@@ -735,7 +735,7 @@
    "bo": "Bo3",
    "date": "2027-01-04",
    "time": "02:00",
-   "players": 6,
+   "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6b20907fd3a8bbad63669fff/details",
    "reg_letto": true
   },
@@ -751,7 +751,7 @@
    "bo": null,
    "date": "2027-01-04",
    "time": "23:00",
-   "players": 5,
+   "players": 6,
    "url": "https://play.limitlesstcg.com/tournament/6ac16f5c245696afb3515913/details",
    "reg_letto": true
   },
@@ -912,7 +912,7 @@
    "bo": null,
    "date": "2027-01-11",
    "time": "23:00",
-   "players": 3,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6ac16fd0245696afb3515917/details",
    "reg_letto": true
   },
