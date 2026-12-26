@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:02:12+00:00",
+ "updated": "2026-12-26T19:21:27+00:00",
  "events": [
   {
    "name": "XMAS EDITION: OPEN CHAMPIONS LEAGUE - PRIZE",
@@ -175,7 +175,7 @@
    "bo": null,
    "date": "2026-12-26",
    "time": "18:00",
-   "players": 242,
+   "players": 241,
    "url": "https://play.limitlesstcg.com/tournament/6a7d22852b308b6067b52844/details",
    "reg_letto": true
   },
@@ -207,7 +207,7 @@
    "bo": "Bo3",
    "date": "2026-12-27",
    "time": "00:00",
-   "players": 6,
+   "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6b2eef3505a20e299439aa40/details",
    "reg_letto": true
   },
@@ -271,7 +271,7 @@
    "bo": "Bo1",
    "date": "2026-12-27",
    "time": "14:30",
-   "players": 41,
+   "players": 45,
    "url": "https://play.limitlesstcg.com/tournament/6b28e1c1688eccc4e903ef0a/details",
    "reg_letto": true
   },
@@ -287,7 +287,7 @@
    "bo": "Bo3",
    "date": "2026-12-27",
    "time": "15:00",
-   "players": 54,
+   "players": 53,
    "url": "https://play.limitlesstcg.com/tournament/6b1f0a51d3a8bbad63669195/details",
    "reg_letto": true
   },
@@ -303,7 +303,7 @@
    "bo": "Bo1",
    "date": "2026-12-27",
    "time": "18:00",
-   "players": 30,
+   "players": 31,
    "url": "https://play.limitlesstcg.com/tournament/6b21f646d3a8bbad6366ae18/details",
    "reg_letto": true
   },
@@ -335,7 +335,7 @@
    "bo": "Bo3",
    "date": "2026-12-28",
    "time": "14:00",
-   "players": 2,
+   "players": 3,
    "url": "https://play.limitlesstcg.com/tournament/6b2b2b29ef9304f9b97ac053/details",
    "reg_letto": true
   },
@@ -479,7 +479,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "04:00",
-   "players": 12,
+   "players": 13,
    "url": "https://play.limitlesstcg.com/tournament/6b2eb3d005a20e299439a7bb/details",
    "reg_letto": true
   },
@@ -495,7 +495,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "10:00",
-   "players": 12,
+   "players": 15,
    "url": "https://play.limitlesstcg.com/tournament/6b1eaffc0b0fde77631dd0bc/details",
    "reg_letto": true
   },
@@ -655,7 +655,7 @@
    "bo": "Bo3",
    "date": "2027-01-02",
    "time": "00:00",
-   "players": 4,
+   "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6b2f6ca61778cf2281e83189/details",
    "reg_letto": true
   },
