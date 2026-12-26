@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:33:04+00:00",
+ "updated": "2026-12-26T05:32:45+00:00",
  "events": [
   {
    "name": "XMAS EDITION: OPEN CHAMPIONS LEAGUE - PRIZE",
@@ -79,7 +79,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "07:00",
-   "players": 67,
+   "players": 68,
    "url": "https://play.limitlesstcg.com/tournament/6b18d3fb13afd1a6745472c7/details",
    "reg_letto": true
   },
@@ -95,7 +95,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "13:00",
-   "players": 43,
+   "players": 48,
    "url": "https://play.limitlesstcg.com/tournament/6b286bf8d5f70d6bd1a1d5ff/details",
    "reg_letto": true
   },
@@ -111,7 +111,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "13:00",
-   "players": 38,
+   "players": 41,
    "url": "https://play.limitlesstcg.com/tournament/6b2c14ccef9304f9b97ac7b8/details",
    "reg_letto": true
   },
@@ -143,7 +143,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "16:30",
-   "players": 177,
+   "players": 181,
    "url": "https://play.limitlesstcg.com/tournament/6b0ce0d0ada8eea1c94d5d7d/details",
    "reg_letto": true
   },
@@ -159,7 +159,7 @@
    "bo": null,
    "date": "2026-12-26",
    "time": "18:00",
-   "players": 23,
+   "players": 22,
    "url": "https://play.limitlesstcg.com/tournament/6b051320ada8eea1c94d1967/details",
    "reg_letto": true
   },
@@ -175,7 +175,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "18:00",
-   "players": 6,
+   "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6b2021770b0fde77631dddf9/details",
    "reg_letto": true
   },
@@ -191,7 +191,7 @@
    "bo": null,
    "date": "2026-12-26",
    "time": "18:00",
-   "players": 210,
+   "players": 216,
    "url": "https://play.limitlesstcg.com/tournament/6a7d22852b308b6067b52844/details",
    "reg_letto": true
   },
@@ -255,7 +255,7 @@
    "bo": "Bo3",
    "date": "2026-12-27",
    "time": "10:00",
-   "players": 30,
+   "players": 31,
    "url": "https://play.limitlesstcg.com/tournament/6b239381d3a8bbad6366bba2/details",
    "reg_letto": true
   },
@@ -289,6 +289,22 @@
    "time": "14:30",
    "players": 33,
    "url": "https://play.limitlesstcg.com/tournament/6b28e1c1688eccc4e903ef0a/details",
+   "reg_letto": true
+  },
+  {
+   "name": "VGC Argentina - Online #2 Circuito Nacional 2027",
+   "org": "ARGENTINA VGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-27",
+   "time": "15:00",
+   "players": 52,
+   "url": "https://play.limitlesstcg.com/tournament/6b1f0a51d3a8bbad63669195/details",
    "reg_letto": true
   },
   {
@@ -383,7 +399,7 @@
    "bo": null,
    "date": "2026-12-28",
    "time": "23:00",
-   "players": 16,
+   "players": 15,
    "url": "https://play.limitlesstcg.com/tournament/6ac16f1d245696afb351590d/details",
    "reg_letto": true
   },
@@ -479,7 +495,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "04:00",
-   "players": 5,
+   "players": 6,
    "url": "https://play.limitlesstcg.com/tournament/6b2eb3d005a20e299439a7bb/details",
    "reg_letto": true
   },
@@ -623,7 +639,7 @@
    "bo": "Bo3",
    "date": "2027-01-01",
    "time": "13:00",
-   "players": 0,
+   "players": 6,
    "url": "https://play.limitlesstcg.com/tournament/6b2ea71005a20e299439a756/details",
    "reg_letto": true
   },
