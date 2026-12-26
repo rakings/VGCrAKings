@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:32:43+00:00",
+ "updated": "2026-12-26T12:02:56+00:00",
  "events": [
   {
    "name": "XMAS EDITION: OPEN CHAMPIONS LEAGUE - PRIZE",
@@ -79,7 +79,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "13:00",
-   "players": 50,
+   "players": 54,
    "url": "https://play.limitlesstcg.com/tournament/6b286bf8d5f70d6bd1a1d5ff/details",
    "reg_letto": true
   },
@@ -95,7 +95,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "13:00",
-   "players": 54,
+   "players": 62,
    "url": "https://play.limitlesstcg.com/tournament/6b2c14ccef9304f9b97ac7b8/details",
    "reg_letto": true
   },
@@ -111,7 +111,7 @@
    "bo": "Bo3",
    "date": "2026-12-26",
    "time": "13:30",
-   "players": 10,
+   "players": 11,
    "url": "https://play.limitlesstcg.com/tournament/6b2b7020ef9304f9b97ac293/details",
    "reg_letto": true
   },
@@ -132,19 +132,35 @@
    "reg_letto": true
   },
   {
-   "name": "Holiday Regulation Tourney| Prize Shiny Froslass",
-   "org": "RookideeVGC",
+   "name": "Snow Fest Neko",
+   "org": "Fiery Sparks",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
    "cash": null,
    "prize": "",
-   "reg": "M-C",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-26",
+   "time": "17:00",
+   "players": 1,
+   "url": "https://play.limitlesstcg.com/tournament/6b2fa84205a20e299439ae14/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Make-A-Wish Team Tour",
+   "org": "WonderWorld",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-B",
    "bo": null,
    "date": "2026-12-26",
    "time": "18:00",
-   "players": 23,
-   "url": "https://play.limitlesstcg.com/tournament/6b051320ada8eea1c94d1967/details",
+   "players": 223,
+   "url": "https://play.limitlesstcg.com/tournament/6a7d22852b308b6067b52844/details",
    "reg_letto": true
   },
   {
@@ -164,19 +180,19 @@
    "reg_letto": true
   },
   {
-   "name": "Make-A-Wish Team Tour",
-   "org": "WonderWorld",
+   "name": "Holiday Regulation Tourney| Prize Shiny Froslass",
+   "org": "RookideeVGC",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
    "cash": null,
    "prize": "",
-   "reg": "M-B",
+   "reg": "M-C",
    "bo": null,
    "date": "2026-12-26",
    "time": "18:00",
-   "players": 223,
-   "url": "https://play.limitlesstcg.com/tournament/6a7d22852b308b6067b52844/details",
+   "players": 22,
+   "url": "https://play.limitlesstcg.com/tournament/6b051320ada8eea1c94d1967/details",
    "reg_letto": true
   },
   {
@@ -271,7 +287,7 @@
    "bo": "Bo1",
    "date": "2026-12-27",
    "time": "14:30",
-   "players": 33,
+   "players": 34,
    "url": "https://play.limitlesstcg.com/tournament/6b28e1c1688eccc4e903ef0a/details",
    "reg_letto": true
   },
@@ -479,7 +495,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "04:00",
-   "players": 7,
+   "players": 8,
    "url": "https://play.limitlesstcg.com/tournament/6b2eb3d005a20e299439a7bb/details",
    "reg_letto": true
   },
@@ -516,22 +532,6 @@
    "reg_letto": true
   },
   {
-   "name": "Rumbo a Merida - Especial de fin de año -",
-   "org": "Sucker Punch",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": "Bo3",
-   "date": "2026-12-31",
-   "time": "00:00",
-   "players": 1,
-   "url": "https://play.limitlesstcg.com/tournament/6b29eddaef9304f9b97ab38a/details",
-   "reg_letto": true
-  },
-  {
    "name": "🍋Sitrus-Series🍋x USPA 2027|#89",
    "org": "HM4coach & The Boys",
    "mode": "online",
@@ -545,6 +545,22 @@
    "time": "00:00",
    "players": 9,
    "url": "https://play.limitlesstcg.com/tournament/6b254679d5f70d6bd1a1b48a/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Rumbo a Merida - Especial de fin de año -",
+   "org": "Sucker Punch",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-C",
+   "bo": "Bo3",
+   "date": "2026-12-31",
+   "time": "00:00",
+   "players": 1,
+   "url": "https://play.limitlesstcg.com/tournament/6b29eddaef9304f9b97ab38a/details",
    "reg_letto": true
   },
   {
@@ -623,7 +639,7 @@
    "bo": "Bo3",
    "date": "2027-01-01",
    "time": "13:00",
-   "players": 9,
+   "players": 10,
    "url": "https://play.limitlesstcg.com/tournament/6b2ea71005a20e299439a756/details",
    "reg_letto": true
   },
@@ -639,7 +655,7 @@
    "bo": "Bo3",
    "date": "2027-01-02",
    "time": "00:00",
-   "players": 0,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b2f6ca61778cf2281e83189/details",
    "reg_letto": true
   },
