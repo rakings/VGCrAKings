@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:54:46+00:00",
+ "updated": "2026-12-27T20:32:52+00:00",
  "events": [
   {
    "name": "Veteran's Cup - S2",
@@ -52,22 +52,6 @@
    "bo_letto": true
   },
   {
-   "name": "Outlanders Trainers' Camp: Encampment #5",
-   "org": "",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-27",
-   "time": "12:30",
-   "players": 18,
-   "url": "https://play.limitlesstcg.com/tournament/6b3080b205a20e299439bcbd/details",
-   "bo_letto": true
-  },
-  {
    "name": "Xperience Play-Monthly Champions $500 Tournament#2",
    "org": "Xperience Play",
    "mode": "online",
@@ -111,7 +95,7 @@
    "bo": "Bo3",
    "date": "2026-12-28",
    "time": "03:00",
-   "players": 40,
+   "players": 45,
    "url": "https://play.limitlesstcg.com/tournament/6b28f9d3688eccc4e903ef48/details",
    "reg_letto": true
   },
@@ -143,7 +127,7 @@
    "bo": "Bo3",
    "date": "2026-12-28",
    "time": "18:30",
-   "players": 7,
+   "players": 8,
    "url": "https://play.limitlesstcg.com/tournament/6b180e8910f9412be58b89a1/details",
    "reg_letto": true
   },
@@ -175,24 +159,8 @@
    "bo": null,
    "date": "2026-12-28",
    "time": "23:00",
-   "players": 22,
+   "players": 23,
    "url": "https://play.limitlesstcg.com/tournament/6ac16f1d245696afb351590d/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Champions Tour #1",
-   "org": "WonderWorld",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-29",
-   "time": "00:00",
-   "players": 2,
-   "url": "https://play.limitlesstcg.com/tournament/6b31060e05a20e299439c062/details",
    "reg_letto": true
   },
   {
@@ -212,6 +180,22 @@
    "reg_letto": true
   },
   {
+   "name": "Beaniest Battle #10 VGC M-D 4xShiny Prizes",
+   "org": "Bean Battles",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-29",
+   "time": "19:00",
+   "players": 11,
+   "url": "https://play.limitlesstcg.com/tournament/6b2b0043ef9304f9b97abdcc/details",
+   "reg_letto": true
+  },
+  {
    "name": "Frosty Cup | VGC-Tournament | NO REG M-D!!!",
    "org": "RobinVGC",
    "mode": "online",
@@ -225,22 +209,6 @@
    "time": "19:00",
    "players": 38,
    "url": "https://play.limitlesstcg.com/tournament/6ae5c6ff0d00101b48bf3255/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Beaniest Battle #10 VGC M-D 4xShiny Prizes",
-   "org": "Bean Battles",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-29",
-   "time": "19:00",
-   "players": 10,
-   "url": "https://play.limitlesstcg.com/tournament/6b2b0043ef9304f9b97abdcc/details",
    "reg_letto": true
   },
   {
@@ -287,7 +255,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "10:00",
-   "players": 42,
+   "players": 48,
    "url": "https://play.limitlesstcg.com/tournament/6b1eaffc0b0fde77631dd0bc/details",
    "reg_letto": true
   },
@@ -335,7 +303,7 @@
    "bo": "Bo3",
    "date": "2026-12-31",
    "time": "00:00",
-   "players": 10,
+   "players": 12,
    "url": "https://play.limitlesstcg.com/tournament/6b254679d5f70d6bd1a1b48a/details",
    "reg_letto": true
   },
@@ -415,7 +383,7 @@
    "bo": null,
    "date": "2027-01-01",
    "time": "01:00",
-   "players": 8,
+   "players": 9,
    "url": "https://play.limitlesstcg.com/tournament/6ad8eea18a8383117e3f0bb6/details",
    "reg_letto": true
   },
@@ -449,6 +417,22 @@
    "time": "20:00",
    "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b30fe6c1778cf2281e840a4/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Champions Tour #1",
+   "org": "WonderWorld",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2027-01-01",
+   "time": "21:30",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b316c6c05a20e299439c64c/details",
    "reg_letto": true
   },
   {
@@ -527,7 +511,7 @@
    "bo": "Bo3",
    "date": "2027-01-03",
    "time": "00:00",
-   "players": 29,
+   "players": 31,
    "url": "https://play.limitlesstcg.com/tournament/6b28943ad5f70d6bd1a1d8be/details",
    "reg_letto": true
   },
@@ -623,7 +607,7 @@
    "bo": "Bo3",
    "date": "2027-01-04",
    "time": "04:30",
-   "players": 5,
+   "players": 6,
    "url": "https://play.limitlesstcg.com/tournament/6b30d60605a20e299439be94/details",
    "reg_letto": true
   },
