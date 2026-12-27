@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:51:28+00:00",
+ "updated": "2026-12-27T18:54:46+00:00",
  "events": [
   {
    "name": "Veteran's Cup - S2",
@@ -111,7 +111,7 @@
    "bo": "Bo3",
    "date": "2026-12-28",
    "time": "03:00",
-   "players": 39,
+   "players": 40,
    "url": "https://play.limitlesstcg.com/tournament/6b28f9d3688eccc4e903ef48/details",
    "reg_letto": true
   },
@@ -159,7 +159,7 @@
    "bo": "Bo3",
    "date": "2026-12-28",
    "time": "20:00",
-   "players": 13,
+   "players": 14,
    "url": "https://play.limitlesstcg.com/tournament/6b29f478ef9304f9b97ab41c/details",
    "reg_letto": true
   },
@@ -175,7 +175,7 @@
    "bo": null,
    "date": "2026-12-28",
    "time": "23:00",
-   "players": 20,
+   "players": 22,
    "url": "https://play.limitlesstcg.com/tournament/6ac16f1d245696afb351590d/details",
    "reg_letto": true
   },
@@ -223,7 +223,7 @@
    "bo": null,
    "date": "2026-12-29",
    "time": "19:00",
-   "players": 37,
+   "players": 38,
    "url": "https://play.limitlesstcg.com/tournament/6ae5c6ff0d00101b48bf3255/details",
    "reg_letto": true
   },
@@ -287,7 +287,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "10:00",
-   "players": 41,
+   "players": 42,
    "url": "https://play.limitlesstcg.com/tournament/6b1eaffc0b0fde77631dd0bc/details",
    "reg_letto": true
   },
@@ -591,7 +591,7 @@
    "bo": "Bo3",
    "date": "2027-01-03",
    "time": "13:00",
-   "players": 34,
+   "players": 35,
    "url": "https://play.limitlesstcg.com/tournament/6b27fd82d5f70d6bd1a1d0f6/details",
    "reg_letto": true
   },
@@ -623,7 +623,7 @@
    "bo": "Bo3",
    "date": "2027-01-04",
    "time": "04:30",
-   "players": 3,
+   "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6b30d60605a20e299439be94/details",
    "reg_letto": true
   },
@@ -639,7 +639,7 @@
    "bo": "Bo3",
    "date": "2027-01-04",
    "time": "19:00",
-   "players": 1,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b30328f05a20e299439b7ff/details",
    "reg_letto": true
   },
@@ -768,7 +768,7 @@
    "bo": null,
    "date": "2027-01-09",
    "time": "14:00",
-   "players": 44,
+   "players": 45,
    "url": "https://play.limitlesstcg.com/tournament/6afa0602ee43ef7891475a12/details",
    "reg_letto": true
   },
@@ -864,7 +864,7 @@
    "bo": "Bo3",
    "date": "2027-01-11",
    "time": "19:00",
-   "players": 1,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b3032c61778cf2281e83b18/details",
    "reg_letto": true
   },
@@ -1017,7 +1017,7 @@
    "bo": "Bo3",
    "date": "2027-01-18",
    "time": "19:00",
-   "players": 1,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b30331d05a20e299439b808/details",
    "reg_letto": true
   },
@@ -1126,7 +1126,7 @@
    "bo": "Bo3",
    "date": "2027-01-25",
    "time": "19:00",
-   "players": 1,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b30333e1778cf2281e83b19/details",
    "reg_letto": true
   },
@@ -1285,7 +1285,7 @@
    "bo": "Bo3",
    "date": "2027-02-01",
    "time": "19:00",
-   "players": 1,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b30337d05a20e299439b80a/details",
    "reg_letto": true
   },
