@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:02:54+00:00",
+ "updated": "2026-12-27T13:33:10+00:00",
  "events": [
   {
    "name": "Veteran's Cup - S2",
@@ -95,7 +95,7 @@
    "bo": "Bo1",
    "date": "2026-12-27",
    "time": "14:30",
-   "players": 101,
+   "players": 118,
    "url": "https://play.limitlesstcg.com/tournament/6b28e1c1688eccc4e903ef0a/details",
    "reg_letto": true
   },
@@ -111,7 +111,7 @@
    "bo": "Bo3",
    "date": "2026-12-27",
    "time": "15:00",
-   "players": 65,
+   "players": 71,
    "url": "https://play.limitlesstcg.com/tournament/6b1f0a51d3a8bbad63669195/details",
    "reg_letto": true
   },
@@ -127,8 +127,24 @@
    "bo": "Bo1",
    "date": "2026-12-27",
    "time": "18:00",
-   "players": 42,
+   "players": 44,
    "url": "https://play.limitlesstcg.com/tournament/6b21f646d3a8bbad6366ae18/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Champions Tour #1",
+   "org": "WonderWorld",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-28",
+   "time": "00:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b31060e05a20e299439c062/details",
    "reg_letto": true
   },
   {
@@ -143,7 +159,7 @@
    "bo": "Bo3",
    "date": "2026-12-28",
    "time": "03:00",
-   "players": 29,
+   "players": 30,
    "url": "https://play.limitlesstcg.com/tournament/6b28f9d3688eccc4e903ef48/details",
    "reg_letto": true
   },
@@ -239,7 +255,7 @@
    "bo": null,
    "date": "2026-12-29",
    "time": "19:00",
-   "players": 37,
+   "players": 38,
    "url": "https://play.limitlesstcg.com/tournament/6ae5c6ff0d00101b48bf3255/details",
    "reg_letto": true
   },
@@ -303,7 +319,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "10:00",
-   "players": 28,
+   "players": 29,
    "url": "https://play.limitlesstcg.com/tournament/6b1eaffc0b0fde77631dd0bc/details",
    "reg_letto": true
   },
@@ -319,7 +335,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "19:00",
-   "players": 28,
+   "players": 31,
    "url": "https://play.limitlesstcg.com/tournament/6afff41de0b5cca158bb96d2/details",
    "reg_letto": true
   },
@@ -367,7 +383,7 @@
    "bo": "Bo3",
    "date": "2026-12-31",
    "time": "00:00",
-   "players": 1,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b29eddaef9304f9b97ab38a/details",
    "reg_letto": true
   },
@@ -452,6 +468,22 @@
    "reg_letto": true
   },
   {
+   "name": "Battle Buffet's New Year Treat",
+   "org": "Battle Buffet VGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2027-01-01",
+   "time": "20:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b30fe6c1778cf2281e840a4/details",
+   "reg_letto": true
+  },
+  {
    "name": "Friday Fight Night 88! $50 Prize & Team Report M-D",
    "org": "Team Rainbow Gaming",
    "mode": "online",
@@ -511,7 +543,7 @@
    "bo": "Bo3",
    "date": "2027-01-03",
    "time": "00:00",
-   "players": 27,
+   "players": 29,
    "url": "https://play.limitlesstcg.com/tournament/6b28943ad5f70d6bd1a1d8be/details",
    "reg_letto": true
   },
