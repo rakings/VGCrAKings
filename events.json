@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:33:14+00:00",
+ "updated": "2026-12-28T12:51:44+00:00",
  "events": [
   {
    "name": "2027 Global Challenge III",
@@ -20,6 +20,22 @@
    "signup": null
   },
   {
+   "name": "Test",
+   "org": "Grombrooklyn Gaming",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-28",
+   "time": "12:00",
+   "players": 2,
+   "url": "https://play.limitlesstcg.com/tournament/6b32445e05a20e299439cd00/details",
+   "reg_letto": true
+  },
+  {
    "name": "End of Year Celebration Tour",
    "org": "Chandeliere Tours",
    "mode": "online",
@@ -31,7 +47,7 @@
    "bo": "Bo3",
    "date": "2026-12-28",
    "time": "14:00",
-   "players": 21,
+   "players": 24,
    "url": "https://play.limitlesstcg.com/tournament/6b2b2b29ef9304f9b97ac053/details",
    "reg_letto": true
   },
@@ -47,7 +63,7 @@
    "bo": "Bo3",
    "date": "2026-12-28",
    "time": "18:30",
-   "players": 14,
+   "players": 19,
    "url": "https://play.limitlesstcg.com/tournament/6b180e8910f9412be58b89a1/details",
    "reg_letto": true
   },
@@ -63,7 +79,7 @@
    "bo": "Bo3",
    "date": "2026-12-28",
    "time": "20:00",
-   "players": 31,
+   "players": 33,
    "url": "https://play.limitlesstcg.com/tournament/6b29f478ef9304f9b97ab41c/details",
    "reg_letto": true
   },
@@ -79,7 +95,7 @@
    "bo": null,
    "date": "2026-12-28",
    "time": "23:00",
-   "players": 31,
+   "players": 32,
    "url": "https://play.limitlesstcg.com/tournament/6ac16f1d245696afb351590d/details",
    "reg_letto": true
   },
@@ -100,22 +116,6 @@
    "reg_letto": true
   },
   {
-   "name": "Frosty Cup | VGC-Tournament | NO REG M-D!!!",
-   "org": "RobinVGC",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": null,
-   "date": "2026-12-29",
-   "time": "19:00",
-   "players": 39,
-   "url": "https://play.limitlesstcg.com/tournament/6ae5c6ff0d00101b48bf3255/details",
-   "reg_letto": true
-  },
-  {
    "name": "Beaniest Battle #10 VGC M-D 4xShiny Prizes",
    "org": "Bean Battles",
    "mode": "online",
@@ -127,8 +127,24 @@
    "bo": "Bo3",
    "date": "2026-12-29",
    "time": "19:00",
-   "players": 16,
+   "players": 17,
    "url": "https://play.limitlesstcg.com/tournament/6b2b0043ef9304f9b97abdcc/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Frosty Cup | VGC-Tournament | NO REG M-D!!!",
+   "org": "RobinVGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": null,
+   "date": "2026-12-29",
+   "time": "19:00",
+   "players": 43,
+   "url": "https://play.limitlesstcg.com/tournament/6ae5c6ff0d00101b48bf3255/details",
    "reg_letto": true
   },
   {
@@ -175,7 +191,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "10:00",
-   "players": 70,
+   "players": 74,
    "url": "https://play.limitlesstcg.com/tournament/6b1eaffc0b0fde77631dd0bc/details",
    "reg_letto": true
   },
@@ -191,7 +207,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "19:00",
-   "players": 43,
+   "players": 45,
    "url": "https://play.limitlesstcg.com/tournament/6afff41de0b5cca158bb96d2/details",
    "reg_letto": true
   },
@@ -367,7 +383,7 @@
    "bo": "Bo3",
    "date": "2027-01-02",
    "time": "00:00",
-   "players": 23,
+   "players": 24,
    "url": "https://play.limitlesstcg.com/tournament/6b2f6ca61778cf2281e83189/details",
    "reg_letto": true
   },
@@ -479,7 +495,7 @@
    "bo": null,
    "date": "2027-01-03",
    "time": "06:00",
-   "players": 58,
+   "players": 69,
    "url": "https://play.limitlesstcg.com/tournament/6b29fdedef9304f9b97ab46c/details",
    "reg_letto": true
   },
@@ -543,7 +559,7 @@
    "bo": "Bo3",
    "date": "2027-01-04",
    "time": "04:30",
-   "players": 7,
+   "players": 12,
    "url": "https://play.limitlesstcg.com/tournament/6b30d60605a20e299439be94/details",
    "reg_letto": true
   },
@@ -688,7 +704,7 @@
    "bo": null,
    "date": "2027-01-09",
    "time": "14:00",
-   "players": 46,
+   "players": 47,
    "url": "https://play.limitlesstcg.com/tournament/6afa0602ee43ef7891475a12/details",
    "reg_letto": true
   },
