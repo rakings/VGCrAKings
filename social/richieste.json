@@ -5,6 +5,35 @@
  ],
  "richieste": [
   {
+   "id": "mon-202653",
+   "v": 3,
+   "tipo": "money",
+   "rif": 0,
+   "creata": "2026-12-28T07:30:40Z",
+   "titolo": "Money tournament · 28 dic – 3 gen",
+   "sotto": "6 tornei, dal premio piu' alto",
+   "img": "social/img/mon-202653-1.jpg",
+   "imgs": [
+    "social/img/mon-202653-1.jpg",
+    "social/img/mon-202653-2.jpg",
+    "social/img/mon-202653-3.jpg",
+    "social/img/mon-202653-4.jpg"
+   ],
+   "link": "https://rakings.github.io/VGCrAKings/#online",
+   "ig": {
+    "stato": "da approvare",
+    "testo": "💰 Pokémon VGC money tournaments this week · Dec 28 – Jan 3\n\n1. $100 · $100 Roria Conquest VGC Dynamax Series 1 Major (Sat Jan 2 · 15:00 CET)\n2. $80 · $80 MONOTYPE TOURNAMENT Donuts Qualifier #3 (Sun Jan 3 · 00:00 CET)\n3. $50 · Friday Fight Night 88! $50 Prize & Team Report M-D (Sat Jan 2 · 00:00 CET)\n4. 40€ · 2026 Last Tour! - 40€ Amazon Gift Card to 1st (Wed Dec 30 · 10:00 CET)\n5. Cash · Amyverse VGC Champions Arena #25 Cash Prize! (Mon Dec 28 · 20:00 CET)\n6. Cash · IV Clash - $$$ for Indonesian participant (Wed Dec 30 · 04:00 CET)\n\n🔖 Save it for the week and share it with your teammates.\nSign-ups and reminders: rAKings VGC app, link in bio 📲\n\n#PokemonChampions #PokemonVGC #MoneyTournament #VGC #CompetitivePokemon"
+   },
+   "x": {
+    "stato": "da approvare",
+    "testo": "💰 Money tournaments of the week (Dec 28 – Jan 3)\n1) $100 $100 Roria Conquest VGC Dynamax Series…\n2) $80 $80 MONOTYPE TOURNAMENT Donuts…\n3) $50 Friday Fight Night 88! $50 Prize & Team…\nAll of them in the app 👇\nhttps://rakings.github.io/VGCrAKings/#online\n#PokemonChampions #VGC"
+   },
+   "yt": {
+    "stato": "da approvare",
+    "testo": "💰 Pokémon VGC money tournaments this week · Dec 28 – Jan 3 #Shorts"
+   }
+  },
+  {
    "id": "gc-47657633",
    "v": 3,
    "tipo": "gc",
@@ -473,7 +502,8 @@
   "mon-202651",
   "sto-10964588",
   "mon-202652",
-  "gc-47657633"
+  "gc-47657633",
+  "mon-202653"
  ],
  "tornei_dal": "2026-11-16T07:51:42Z",
  "storie_dal": "2026-11-16T08:29:54Z",
