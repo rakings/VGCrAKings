@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:51:44+00:00",
+ "updated": "2026-12-28T13:33:03+00:00",
  "events": [
   {
    "name": "2027 Global Challenge III",
@@ -18,22 +18,6 @@
    "time": null,
    "url": "https://victoryroad.pro/2027-global-challenge-iii/",
    "signup": null
-  },
-  {
-   "name": "Test",
-   "org": "Grombrooklyn Gaming",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-28",
-   "time": "12:00",
-   "players": 2,
-   "url": "https://play.limitlesstcg.com/tournament/6b32445e05a20e299439cd00/details",
-   "reg_letto": true
   },
   {
    "name": "End of Year Celebration Tour",
@@ -63,7 +47,7 @@
    "bo": "Bo3",
    "date": "2026-12-28",
    "time": "18:30",
-   "players": 19,
+   "players": 24,
    "url": "https://play.limitlesstcg.com/tournament/6b180e8910f9412be58b89a1/details",
    "reg_letto": true
   },
@@ -79,7 +63,7 @@
    "bo": "Bo3",
    "date": "2026-12-28",
    "time": "20:00",
-   "players": 33,
+   "players": 37,
    "url": "https://play.limitlesstcg.com/tournament/6b29f478ef9304f9b97ab41c/details",
    "reg_letto": true
   },
@@ -95,7 +79,7 @@
    "bo": null,
    "date": "2026-12-28",
    "time": "23:00",
-   "players": 32,
+   "players": 33,
    "url": "https://play.limitlesstcg.com/tournament/6ac16f1d245696afb351590d/details",
    "reg_letto": true
   },
@@ -191,7 +175,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "10:00",
-   "players": 74,
+   "players": 78,
    "url": "https://play.limitlesstcg.com/tournament/6b1eaffc0b0fde77631dd0bc/details",
    "reg_letto": true
   },
@@ -207,7 +191,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "19:00",
-   "players": 45,
+   "players": 47,
    "url": "https://play.limitlesstcg.com/tournament/6afff41de0b5cca158bb96d2/details",
    "reg_letto": true
   },
@@ -383,7 +367,7 @@
    "bo": "Bo3",
    "date": "2027-01-02",
    "time": "00:00",
-   "players": 24,
+   "players": 25,
    "url": "https://play.limitlesstcg.com/tournament/6b2f6ca61778cf2281e83189/details",
    "reg_letto": true
   },
@@ -447,7 +431,7 @@
    "bo": "Bo3",
    "date": "2027-01-03",
    "time": "00:00",
-   "players": 37,
+   "players": 38,
    "url": "https://play.limitlesstcg.com/tournament/6b28943ad5f70d6bd1a1d8be/details",
    "reg_letto": true
   },
@@ -495,7 +479,7 @@
    "bo": null,
    "date": "2027-01-03",
    "time": "06:00",
-   "players": 69,
+   "players": 72,
    "url": "https://play.limitlesstcg.com/tournament/6b29fdedef9304f9b97ab46c/details",
    "reg_letto": true
   },
@@ -527,7 +511,7 @@
    "bo": "Bo3",
    "date": "2027-01-04",
    "time": "02:00",
-   "players": 9,
+   "players": 10,
    "url": "https://play.limitlesstcg.com/tournament/6b20907fd3a8bbad63669fff/details",
    "reg_letto": true
   },
@@ -559,7 +543,7 @@
    "bo": "Bo3",
    "date": "2027-01-04",
    "time": "04:30",
-   "players": 12,
+   "players": 15,
    "url": "https://play.limitlesstcg.com/tournament/6b30d60605a20e299439be94/details",
    "reg_letto": true
   },
@@ -704,7 +688,7 @@
    "bo": null,
    "date": "2027-01-09",
    "time": "14:00",
-   "players": 47,
+   "players": 50,
    "url": "https://play.limitlesstcg.com/tournament/6afa0602ee43ef7891475a12/details",
    "reg_letto": true
   },
