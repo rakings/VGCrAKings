@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:02:05+00:00",
+ "updated": "2026-12-29T18:32:59+00:00",
  "events": [
   {
    "name": "Shaymin FC",
@@ -18,8 +18,8 @@
    "bo_letto": true
   },
   {
-   "name": "VGC UmbreNews 29.12.2026 #46 - Champion",
-   "org": "UmbreNews",
+   "name": "Beaniest Battle #10 VGC M-D 4xShiny Prizes",
+   "org": "Bean Battles",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
@@ -28,9 +28,9 @@
    "reg": "M-D",
    "bo": "Bo3",
    "date": "2026-12-29",
-   "time": "17:30",
-   "players": 43,
-   "url": "https://play.limitlesstcg.com/tournament/6b2af0d1ef9304f9b97abd31/details",
+   "time": "19:00",
+   "players": 98,
+   "url": "https://play.limitlesstcg.com/tournament/6b2b0043ef9304f9b97abdcc/details",
    "reg_letto": true
   },
   {
@@ -50,8 +50,8 @@
    "reg_letto": true
   },
   {
-   "name": "Beaniest Battle #10 VGC M-D 4xShiny Prizes",
-   "org": "Bean Battles",
+   "name": "VGC UmbreNews 29.12.2026 #46 - Champion",
+   "org": "UmbreNews",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
@@ -60,9 +60,9 @@
    "reg": "M-D",
    "bo": "Bo3",
    "date": "2026-12-29",
-   "time": "19:00",
-   "players": 98,
-   "url": "https://play.limitlesstcg.com/tournament/6b2b0043ef9304f9b97abdcc/details",
+   "time": "17:30",
+   "players": 43,
+   "url": "https://play.limitlesstcg.com/tournament/6b2af0d1ef9304f9b97abd31/details",
    "reg_letto": true
   },
   {
@@ -93,7 +93,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "01:30",
-   "players": 30,
+   "players": 34,
    "url": "https://play.limitlesstcg.com/tournament/6b2edc2805a20e299439a983/details",
    "reg_letto": true
   },
@@ -141,7 +141,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "10:00",
-   "players": 160,
+   "players": 161,
    "url": "https://play.limitlesstcg.com/tournament/6b1eaffc0b0fde77631dd0bc/details",
    "reg_letto": true
   },
@@ -301,7 +301,7 @@
    "bo": null,
    "date": "2027-01-01",
    "time": "01:00",
-   "players": 16,
+   "players": 15,
    "url": "https://play.limitlesstcg.com/tournament/6ad8eea18a8383117e3f0bb6/details",
    "reg_letto": true
   },
@@ -418,22 +418,6 @@
    "reg_letto": true
   },
   {
-   "name": "⛩️Chadweezy95 VGC Reg M-D | $350 USD Tournament!⛩️",
-   "org": "Chadweezy95",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": true,
-   "prize": "$350",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2027-01-02",
-   "time": "18:30",
-   "players": 1,
-   "url": "https://play.limitlesstcg.com/tournament/6b31ab7605a20e299439c8ac/details",
-   "reg_letto": true
-  },
-  {
    "name": "Champions Collective #24",
    "org": "Champions Collective FR",
    "mode": "online",
@@ -447,6 +431,22 @@
    "time": "18:30",
    "players": 8,
    "url": "https://play.limitlesstcg.com/tournament/6b180f0a13afd1a674546bc8/details",
+   "reg_letto": true
+  },
+  {
+   "name": "⛩️Chadweezy95 VGC Reg M-D | $350 USD Tournament!⛩️",
+   "org": "Chadweezy95",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "$350",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2027-01-02",
+   "time": "18:30",
+   "players": 1,
+   "url": "https://play.limitlesstcg.com/tournament/6b31ab7605a20e299439c8ac/details",
    "reg_letto": true
   },
   {
@@ -466,22 +466,6 @@
    "reg_letto": true
   },
   {
-   "name": "[$80] MONOTYPE TOURNAMENT 🏆 Donuts Qualifier #3",
-   "org": "Donut's Bakery",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": true,
-   "prize": "$80",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2027-01-03",
-   "time": "00:00",
-   "players": 42,
-   "url": "https://play.limitlesstcg.com/tournament/6b28943ad5f70d6bd1a1d8be/details",
-   "reg_letto": true
-  },
-  {
    "name": "ValkrixVGC Champions League #15 |Shiny SwordsTrio|",
    "org": "ValkrixVGC",
    "mode": "online",
@@ -495,6 +479,22 @@
    "time": "00:00",
    "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b312c2b1778cf2281e84296/details",
+   "reg_letto": true
+  },
+  {
+   "name": "[$80] MONOTYPE TOURNAMENT 🏆 Donuts Qualifier #3",
+   "org": "Donut's Bakery",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "$80",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2027-01-03",
+   "time": "00:00",
+   "players": 42,
+   "url": "https://play.limitlesstcg.com/tournament/6b28943ad5f70d6bd1a1d8be/details",
    "reg_letto": true
   },
   {
