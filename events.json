@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T15:33:42+00:00",
+ "updated": "2026-12-29T17:03:01+00:00",
  "events": [
   {
    "name": "Shaymin FC",
@@ -45,7 +45,7 @@
    "bo": null,
    "date": "2026-12-29",
    "time": "19:00",
-   "players": 59,
+   "players": 61,
    "url": "https://play.limitlesstcg.com/tournament/6ae5c6ff0d00101b48bf3255/details",
    "reg_letto": true
   },
@@ -61,7 +61,7 @@
    "bo": "Bo3",
    "date": "2026-12-29",
    "time": "19:00",
-   "players": 56,
+   "players": 66,
    "url": "https://play.limitlesstcg.com/tournament/6b2b0043ef9304f9b97abdcc/details",
    "reg_letto": true
   },
@@ -77,7 +77,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "01:00",
-   "players": 10,
+   "players": 11,
    "url": "https://play.limitlesstcg.com/tournament/6b316b1505a20e299439c646/details",
    "reg_letto": true
   },
@@ -93,7 +93,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "01:30",
-   "players": 22,
+   "players": 28,
    "url": "https://play.limitlesstcg.com/tournament/6b2edc2805a20e299439a983/details",
    "reg_letto": true
   },
@@ -109,7 +109,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "02:00",
-   "players": 6,
+   "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6b32fc0f1778cf2281e85a66/details",
    "reg_letto": true
   },
@@ -125,7 +125,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "04:00",
-   "players": 41,
+   "players": 43,
    "url": "https://play.limitlesstcg.com/tournament/6b2eb3d005a20e299439a7bb/details",
    "reg_letto": true
   },
@@ -141,7 +141,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "10:00",
-   "players": 149,
+   "players": 157,
    "url": "https://play.limitlesstcg.com/tournament/6b1eaffc0b0fde77631dd0bc/details",
    "reg_letto": true
   },
@@ -157,7 +157,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "19:00",
-   "players": 65,
+   "players": 73,
    "url": "https://play.limitlesstcg.com/tournament/6afff41de0b5cca158bb96d2/details",
    "reg_letto": true
   },
@@ -189,7 +189,7 @@
    "bo": "Bo3",
    "date": "2026-12-31",
    "time": "00:00",
-   "players": 21,
+   "players": 22,
    "url": "https://play.limitlesstcg.com/tournament/6b254679d5f70d6bd1a1b48a/details",
    "reg_letto": true
   },
@@ -205,7 +205,7 @@
    "bo": "Bo3",
    "date": "2026-12-31",
    "time": "00:00",
-   "players": 2,
+   "players": 3,
    "url": "https://play.limitlesstcg.com/tournament/6b29eddaef9304f9b97ab38a/details",
    "reg_letto": true
   },
@@ -237,7 +237,7 @@
    "bo": "Bo3",
    "date": "2026-12-31",
    "time": "02:00",
-   "players": 9,
+   "players": 10,
    "url": "https://play.limitlesstcg.com/tournament/6b32e89805a20e299439d913/details",
    "reg_letto": true
   },
@@ -381,7 +381,7 @@
    "bo": "Bo3",
    "date": "2027-01-02",
    "time": "00:00",
-   "players": 31,
+   "players": 32,
    "url": "https://play.limitlesstcg.com/tournament/6b2f6ca61778cf2281e83189/details",
    "reg_letto": true
   },
@@ -418,22 +418,6 @@
    "reg_letto": true
   },
   {
-   "name": "⛩️Chadweezy95 VGC Reg M-D | $350 USD Tournament!⛩️",
-   "org": "Chadweezy95",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": true,
-   "prize": "$350",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2027-01-02",
-   "time": "18:30",
-   "players": 1,
-   "url": "https://play.limitlesstcg.com/tournament/6b31ab7605a20e299439c8ac/details",
-   "reg_letto": true
-  },
-  {
    "name": "Champions Collective #24",
    "org": "Champions Collective FR",
    "mode": "online",
@@ -447,6 +431,22 @@
    "time": "18:30",
    "players": 8,
    "url": "https://play.limitlesstcg.com/tournament/6b180f0a13afd1a674546bc8/details",
+   "reg_letto": true
+  },
+  {
+   "name": "⛩️Chadweezy95 VGC Reg M-D | $350 USD Tournament!⛩️",
+   "org": "Chadweezy95",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "$350",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2027-01-02",
+   "time": "18:30",
+   "players": 1,
+   "url": "https://play.limitlesstcg.com/tournament/6b31ab7605a20e299439c8ac/details",
    "reg_letto": true
   },
   {
@@ -466,22 +466,6 @@
    "reg_letto": true
   },
   {
-   "name": "[$80] MONOTYPE TOURNAMENT 🏆 Donuts Qualifier #3",
-   "org": "Donut's Bakery",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": true,
-   "prize": "$80",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2027-01-03",
-   "time": "00:00",
-   "players": 42,
-   "url": "https://play.limitlesstcg.com/tournament/6b28943ad5f70d6bd1a1d8be/details",
-   "reg_letto": true
-  },
-  {
    "name": "ValkrixVGC Champions League #15 |Shiny SwordsTrio|",
    "org": "ValkrixVGC",
    "mode": "online",
@@ -495,6 +479,22 @@
    "time": "00:00",
    "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b312c2b1778cf2281e84296/details",
+   "reg_letto": true
+  },
+  {
+   "name": "[$80] MONOTYPE TOURNAMENT 🏆 Donuts Qualifier #3",
+   "org": "Donut's Bakery",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "$80",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2027-01-03",
+   "time": "00:00",
+   "players": 42,
+   "url": "https://play.limitlesstcg.com/tournament/6b28943ad5f70d6bd1a1d8be/details",
    "reg_letto": true
   },
   {
@@ -557,7 +557,7 @@
    "bo": "Bo3",
    "date": "2027-01-03",
    "time": "13:00",
-   "players": 38,
+   "players": 39,
    "url": "https://play.limitlesstcg.com/tournament/6b27fd82d5f70d6bd1a1d0f6/details",
    "reg_letto": true
   },
@@ -621,7 +621,7 @@
    "bo": "Bo3",
    "date": "2027-01-04",
    "time": "04:30",
-   "players": 22,
+   "players": 23,
    "url": "https://play.limitlesstcg.com/tournament/6b30d60605a20e299439be94/details",
    "reg_letto": true
   },
@@ -1239,7 +1239,7 @@
    "bo": null,
    "date": "2027-01-30",
    "time": "17:00",
-   "players": 268,
+   "players": 269,
    "url": "https://play.limitlesstcg.com/tournament/6a9efb1ca4272c53be649eb3/details",
    "reg_letto": true
   },
@@ -1478,7 +1478,12 @@
    "time": null,
    "where": "Santiago, Cile",
    "url": "https://serebii.net/playpokemon/2027/santiagoregionalchampionships.shtml",
-   "opensAt": "2026-12-30T22:00:00Z"
+   "opensAt": "2026-12-30T22:00:00Z",
+   "signup": "https://rk9.gg/tournament/ST002-vYwqSlddyo5IXF",
+   "signupLabel": "Iscriviti su RK9",
+   "signupAuto": true,
+   "regClose": "2027-02-24",
+   "price": "Junior US$45, Senior US$45, Master US$55"
   },
   {
    "name": "Raichu Rivalry",
