@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:03:01+00:00",
+ "updated": "2026-12-29T18:02:05+00:00",
  "events": [
   {
    "name": "Shaymin FC",
@@ -45,7 +45,7 @@
    "bo": null,
    "date": "2026-12-29",
    "time": "19:00",
-   "players": 61,
+   "players": 62,
    "url": "https://play.limitlesstcg.com/tournament/6ae5c6ff0d00101b48bf3255/details",
    "reg_letto": true
   },
@@ -61,7 +61,7 @@
    "bo": "Bo3",
    "date": "2026-12-29",
    "time": "19:00",
-   "players": 66,
+   "players": 98,
    "url": "https://play.limitlesstcg.com/tournament/6b2b0043ef9304f9b97abdcc/details",
    "reg_letto": true
   },
@@ -93,7 +93,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "01:30",
-   "players": 28,
+   "players": 30,
    "url": "https://play.limitlesstcg.com/tournament/6b2edc2805a20e299439a983/details",
    "reg_letto": true
   },
@@ -109,7 +109,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "02:00",
-   "players": 5,
+   "players": 6,
    "url": "https://play.limitlesstcg.com/tournament/6b32fc0f1778cf2281e85a66/details",
    "reg_letto": true
   },
@@ -141,7 +141,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "10:00",
-   "players": 157,
+   "players": 160,
    "url": "https://play.limitlesstcg.com/tournament/6b1eaffc0b0fde77631dd0bc/details",
    "reg_letto": true
   },
@@ -157,7 +157,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "19:00",
-   "players": 73,
+   "players": 77,
    "url": "https://play.limitlesstcg.com/tournament/6afff41de0b5cca158bb96d2/details",
    "reg_letto": true
   },
@@ -205,7 +205,7 @@
    "bo": "Bo3",
    "date": "2026-12-31",
    "time": "00:00",
-   "players": 3,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b29eddaef9304f9b97ab38a/details",
    "reg_letto": true
   },
@@ -237,7 +237,7 @@
    "bo": "Bo3",
    "date": "2026-12-31",
    "time": "02:00",
-   "players": 10,
+   "players": 11,
    "url": "https://play.limitlesstcg.com/tournament/6b32e89805a20e299439d913/details",
    "reg_letto": true
   },
@@ -365,7 +365,7 @@
    "bo": "Bo3",
    "date": "2027-01-01",
    "time": "20:00",
-   "players": 7,
+   "players": 9,
    "url": "https://play.limitlesstcg.com/tournament/6b33435005a20e299439dead/details",
    "reg_letto": true
   },
@@ -381,7 +381,7 @@
    "bo": "Bo3",
    "date": "2027-01-02",
    "time": "00:00",
-   "players": 32,
+   "players": 33,
    "url": "https://play.limitlesstcg.com/tournament/6b2f6ca61778cf2281e83189/details",
    "reg_letto": true
   },
@@ -418,22 +418,6 @@
    "reg_letto": true
   },
   {
-   "name": "Champions Collective #24",
-   "org": "Champions Collective FR",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2027-01-02",
-   "time": "18:30",
-   "players": 8,
-   "url": "https://play.limitlesstcg.com/tournament/6b180f0a13afd1a674546bc8/details",
-   "reg_letto": true
-  },
-  {
    "name": "⛩️Chadweezy95 VGC Reg M-D | $350 USD Tournament!⛩️",
    "org": "Chadweezy95",
    "mode": "online",
@@ -447,6 +431,22 @@
    "time": "18:30",
    "players": 1,
    "url": "https://play.limitlesstcg.com/tournament/6b31ab7605a20e299439c8ac/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Champions Collective #24",
+   "org": "Champions Collective FR",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2027-01-02",
+   "time": "18:30",
+   "players": 8,
+   "url": "https://play.limitlesstcg.com/tournament/6b180f0a13afd1a674546bc8/details",
    "reg_letto": true
   },
   {
@@ -466,22 +466,6 @@
    "reg_letto": true
   },
   {
-   "name": "ValkrixVGC Champions League #15 |Shiny SwordsTrio|",
-   "org": "ValkrixVGC",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2027-01-03",
-   "time": "00:00",
-   "players": 4,
-   "url": "https://play.limitlesstcg.com/tournament/6b312c2b1778cf2281e84296/details",
-   "reg_letto": true
-  },
-  {
    "name": "[$80] MONOTYPE TOURNAMENT 🏆 Donuts Qualifier #3",
    "org": "Donut's Bakery",
    "mode": "online",
@@ -498,6 +482,22 @@
    "reg_letto": true
   },
   {
+   "name": "ValkrixVGC Champions League #15 |Shiny SwordsTrio|",
+   "org": "ValkrixVGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2027-01-03",
+   "time": "00:00",
+   "players": 4,
+   "url": "https://play.limitlesstcg.com/tournament/6b312c2b1778cf2281e84296/details",
+   "reg_letto": true
+  },
+  {
    "name": "Raichu Rivalry",
    "org": "Raichu Rivalry VGC",
    "mode": "online",
@@ -509,7 +509,7 @@
    "bo": "Bo3",
    "date": "2027-01-03",
    "time": "01:00",
-   "players": 15,
+   "players": 16,
    "url": "https://play.limitlesstcg.com/tournament/6b2a039b5f0cd3586df60e60/details",
    "reg_letto": true
   },
@@ -541,7 +541,7 @@
    "bo": null,
    "date": "2027-01-03",
    "time": "06:00",
-   "players": 89,
+   "players": 92,
    "url": "https://play.limitlesstcg.com/tournament/6b29fdedef9304f9b97ab46c/details",
    "reg_letto": true
   },
@@ -605,7 +605,7 @@
    "bo": "Bo3",
    "date": "2027-01-04",
    "time": "03:00",
-   "players": 1,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b32203e1778cf2281e84df7/details",
    "reg_letto": true
   },
@@ -642,6 +642,22 @@
    "reg_letto": true
   },
   {
+   "name": "Amyverse VGC Champions Arena #26 ❤️ Cash Prize!",
+   "org": "The Amyverse",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": true,
+   "prize": "Cash",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2027-01-04",
+   "time": "20:00",
+   "players": 1,
+   "url": "https://play.limitlesstcg.com/tournament/6b33f35f05a20e299439e3cb/details",
+   "reg_letto": true
+  },
+  {
    "name": "RookideeVGC Qualifier| Prize Shiny Gardevoir",
    "org": "RookideeVGC",
    "mode": "online",
@@ -653,7 +669,7 @@
    "bo": null,
    "date": "2027-01-04",
    "time": "23:00",
-   "players": 6,
+   "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6ac16f5c245696afb3515913/details",
    "reg_letto": true
   },
