@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:33:01+00:00",
+ "updated": "2026-12-29T05:33:08+00:00",
  "events": [
   {
    "name": "RookideeVGC Qualifier| Prize Shiny Metagross",
@@ -61,24 +61,8 @@
    "bo": "Bo3",
    "date": "2026-12-29",
    "time": "17:30",
-   "players": 15,
+   "players": 16,
    "url": "https://play.limitlesstcg.com/tournament/6b2af0d1ef9304f9b97abd31/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Beaniest Battle #10 VGC M-D 4xShiny Prizes",
-   "org": "Bean Battles",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-29",
-   "time": "19:00",
-   "players": 32,
-   "url": "https://play.limitlesstcg.com/tournament/6b2b0043ef9304f9b97abdcc/details",
    "reg_letto": true
   },
   {
@@ -95,6 +79,22 @@
    "time": "19:00",
    "players": 51,
    "url": "https://play.limitlesstcg.com/tournament/6ae5c6ff0d00101b48bf3255/details",
+   "reg_letto": true
+  },
+  {
+   "name": "Beaniest Battle #10 VGC M-D 4xShiny Prizes",
+   "org": "Bean Battles",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-29",
+   "time": "19:00",
+   "players": 35,
+   "url": "https://play.limitlesstcg.com/tournament/6b2b0043ef9304f9b97abdcc/details",
    "reg_letto": true
   },
   {
@@ -125,7 +125,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "01:30",
-   "players": 18,
+   "players": 20,
    "url": "https://play.limitlesstcg.com/tournament/6b2edc2805a20e299439a983/details",
    "reg_letto": true
   },
@@ -141,7 +141,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "02:00",
-   "players": 0,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b32fc0f1778cf2281e85a66/details",
    "reg_letto": true
   },
@@ -173,7 +173,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "10:00",
-   "players": 117,
+   "players": 118,
    "url": "https://play.limitlesstcg.com/tournament/6b1eaffc0b0fde77631dd0bc/details",
    "reg_letto": true
   },
@@ -189,7 +189,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "19:00",
-   "players": 58,
+   "players": 59,
    "url": "https://play.limitlesstcg.com/tournament/6afff41de0b5cca158bb96d2/details",
    "reg_letto": true
   },
@@ -221,7 +221,7 @@
    "bo": "Bo3",
    "date": "2026-12-31",
    "time": "00:00",
-   "players": 18,
+   "players": 21,
    "url": "https://play.limitlesstcg.com/tournament/6b254679d5f70d6bd1a1b48a/details",
    "reg_letto": true
   },
@@ -269,7 +269,7 @@
    "bo": "Bo3",
    "date": "2026-12-31",
    "time": "02:00",
-   "players": 1,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b32e89805a20e299439d913/details",
    "reg_letto": true
   },
@@ -333,7 +333,7 @@
    "bo": null,
    "date": "2027-01-01",
    "time": "01:00",
-   "players": 14,
+   "players": 15,
    "url": "https://play.limitlesstcg.com/tournament/6ad8eea18a8383117e3f0bb6/details",
    "reg_letto": true
   },
@@ -349,7 +349,7 @@
    "bo": "Bo3",
    "date": "2027-01-01",
    "time": "13:00",
-   "players": 17,
+   "players": 20,
    "url": "https://play.limitlesstcg.com/tournament/6b2ea71005a20e299439a756/details",
    "reg_letto": true
   },
@@ -367,6 +367,22 @@
    "time": "17:00",
    "players": 1,
    "url": "https://play.limitlesstcg.com/tournament/6b32346005a20e299439ccbe/details",
+   "reg_letto": true
+  },
+  {
+   "name": "New Year of Pokemon VGC Kickoff",
+   "org": "VGC Blue Moon Tour",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2027-01-01",
+   "time": "20:00",
+   "players": 0,
+   "url": "https://play.limitlesstcg.com/tournament/6b33435005a20e299439dead/details",
    "reg_letto": true
   },
   {
@@ -397,7 +413,7 @@
    "bo": "Bo3",
    "date": "2027-01-02",
    "time": "00:00",
-   "players": 29,
+   "players": 30,
    "url": "https://play.limitlesstcg.com/tournament/6b2f6ca61778cf2281e83189/details",
    "reg_letto": true
   },
@@ -413,7 +429,7 @@
    "bo": "Bo3",
    "date": "2027-01-02",
    "time": "10:00",
-   "players": 3,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b312b0705a20e299439c235/details",
    "reg_letto": true
   },
@@ -429,7 +445,7 @@
    "bo": "Bo3",
    "date": "2027-01-02",
    "time": "15:00",
-   "players": 64,
+   "players": 63,
    "url": "https://play.limitlesstcg.com/tournament/6b0e2882ada8eea1c94d69db/details",
    "reg_letto": true
   },
@@ -466,22 +482,6 @@
    "reg_letto": true
   },
   {
-   "name": "ValkrixVGC Champions League #15 |Shiny SwordsTrio|",
-   "org": "ValkrixVGC",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2027-01-03",
-   "time": "00:00",
-   "players": 4,
-   "url": "https://play.limitlesstcg.com/tournament/6b312c2b1778cf2281e84296/details",
-   "reg_letto": true
-  },
-  {
    "name": "[$80] MONOTYPE TOURNAMENT 🏆 Donuts Qualifier #3",
    "org": "Donut's Bakery",
    "mode": "online",
@@ -495,6 +495,22 @@
    "time": "00:00",
    "players": 41,
    "url": "https://play.limitlesstcg.com/tournament/6b28943ad5f70d6bd1a1d8be/details",
+   "reg_letto": true
+  },
+  {
+   "name": "ValkrixVGC Champions League #15 |Shiny SwordsTrio|",
+   "org": "ValkrixVGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2027-01-03",
+   "time": "00:00",
+   "players": 4,
+   "url": "https://play.limitlesstcg.com/tournament/6b312c2b1778cf2281e84296/details",
    "reg_letto": true
   },
   {
