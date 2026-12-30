@@ -1,41 +1,9 @@
 {
- "updated": "2026-12-30T08:33:12+00:00",
+ "updated": "2026-12-30T10:33:21+00:00",
  "events": [
   {
-   "name": "HeroicTitan’s VGC Battle Arena",
-   "org": "",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-30",
-   "time": "02:00",
-   "players": 8,
-   "url": "https://play.limitlesstcg.com/tournament/6b32fc0f1778cf2281e85a66/details",
-   "bo_letto": true
-  },
-  {
-   "name": "˗ˋˏ❤︎ˎˊ˗ Pomelo Late Night Practice",
-   "org": "Pomelo",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-30",
-   "time": "05:00",
-   "players": 5,
-   "url": "https://play.limitlesstcg.com/tournament/6b3467661778cf2281e86b73/details",
-   "reg_letto": true
-  },
-  {
    "name": "IV Clash - $$$ for Indonesian participant",
-   "org": "Indonesia VGC",
+   "org": "",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
@@ -45,9 +13,9 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "04:00",
-   "players": 53,
+   "players": 37,
    "url": "https://play.limitlesstcg.com/tournament/6b2eb3d005a20e299439a7bb/details",
-   "reg_letto": true
+   "bo_letto": true
   },
   {
    "name": "2026 Last Tour! 🎆 - 40€ Amazon Gift Card to 1st",
@@ -66,6 +34,22 @@
    "reg_letto": true
   },
   {
+   "name": "˗ˋˏ❤︎ˎˊ˗ Pomelo Late Night Practice",
+   "org": "Pomelo",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-30",
+   "time": "05:00",
+   "players": 5,
+   "url": "https://play.limitlesstcg.com/tournament/6b3467661778cf2281e86b73/details",
+   "reg_letto": true
+  },
+  {
    "name": "Alpensee Tour (Reg M-D) #90",
    "org": "Alpensee eSports e.V.",
    "mode": "online",
@@ -77,7 +61,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "19:00",
-   "players": 101,
+   "players": 106,
    "url": "https://play.limitlesstcg.com/tournament/6afff41de0b5cca158bb96d2/details",
    "reg_letto": true
   },
@@ -93,24 +77,8 @@
    "bo": null,
    "date": "2026-12-30",
    "time": "20:00",
-   "players": 1,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b0877caada8eea1c94d32e7/details",
-   "reg_letto": true
-  },
-  {
-   "name": "🍋Sitrus-Series🍋x USPA 2027|#89",
-   "org": "HM4coach & The Boys",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": null,
-   "bo": "Bo3",
-   "date": "2026-12-31",
-   "time": "00:00",
-   "players": 37,
-   "url": "https://play.limitlesstcg.com/tournament/6b254679d5f70d6bd1a1b48a/details",
    "reg_letto": true
   },
   {
@@ -125,8 +93,24 @@
    "bo": "Bo3",
    "date": "2026-12-31",
    "time": "00:00",
-   "players": 9,
+   "players": 10,
    "url": "https://play.limitlesstcg.com/tournament/6b29eddaef9304f9b97ab38a/details",
+   "reg_letto": true
+  },
+  {
+   "name": "🍋Sitrus-Series🍋x USPA 2027|#89",
+   "org": "HM4coach & The Boys",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": null,
+   "bo": "Bo3",
+   "date": "2026-12-31",
+   "time": "00:00",
+   "players": 40,
+   "url": "https://play.limitlesstcg.com/tournament/6b254679d5f70d6bd1a1b48a/details",
    "reg_letto": true
   },
   {
@@ -157,7 +141,7 @@
    "bo": "Bo3",
    "date": "2026-12-31",
    "time": "02:00",
-   "players": 18,
+   "players": 20,
    "url": "https://play.limitlesstcg.com/tournament/6b32e89805a20e299439d913/details",
    "reg_letto": true
   },
@@ -205,7 +189,7 @@
    "bo": "Bo3",
    "date": "2026-12-31",
    "time": "19:30",
-   "players": 6,
+   "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6b1be39b0b0fde77631db3ca/details",
    "reg_letto": true
   },
@@ -253,24 +237,8 @@
    "bo": "Bo3",
    "date": "2027-01-01",
    "time": "17:00",
-   "players": 2,
-   "url": "https://play.limitlesstcg.com/tournament/6b32346005a20e299439ccbe/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Battle Buffet's New Year Treat",
-   "org": "Battle Buffet VGC",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2027-01-01",
-   "time": "20:00",
    "players": 3,
-   "url": "https://play.limitlesstcg.com/tournament/6b30fe6c1778cf2281e840a4/details",
+   "url": "https://play.limitlesstcg.com/tournament/6b32346005a20e299439ccbe/details",
    "reg_letto": true
   },
   {
@@ -290,6 +258,22 @@
    "reg_letto": true
   },
   {
+   "name": "Battle Buffet's New Year Treat",
+   "org": "Battle Buffet VGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2027-01-01",
+   "time": "20:00",
+   "players": 3,
+   "url": "https://play.limitlesstcg.com/tournament/6b30fe6c1778cf2281e840a4/details",
+   "reg_letto": true
+  },
+  {
    "name": "Friday Fight Night 88! $50 Prize & Team Report M-D",
    "org": "Team Rainbow Gaming",
    "mode": "online",
@@ -301,7 +285,7 @@
    "bo": "Bo3",
    "date": "2027-01-02",
    "time": "00:00",
-   "players": 40,
+   "players": 43,
    "url": "https://play.limitlesstcg.com/tournament/6b2f6ca61778cf2281e83189/details",
    "reg_letto": true
   },
@@ -397,7 +381,7 @@
    "bo": "Bo3",
    "date": "2027-01-03",
    "time": "00:00",
-   "players": 46,
+   "players": 47,
    "url": "https://play.limitlesstcg.com/tournament/6b28943ad5f70d6bd1a1d8be/details",
    "reg_letto": true
   },
@@ -557,7 +541,7 @@
    "bo": "Bo3",
    "date": "2027-01-04",
    "time": "04:30",
-   "players": 27,
+   "players": 29,
    "url": "https://play.limitlesstcg.com/tournament/6b30d60605a20e299439be94/details",
    "reg_letto": true
   },
@@ -637,7 +621,7 @@
    "bo": "Bo3",
    "date": "2027-01-05",
    "time": "19:00",
-   "players": 1,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b342bc61778cf2281e86850/details",
    "reg_letto": true
   },
@@ -765,7 +749,7 @@
    "bo": "Bo3",
    "date": "2027-01-08",
    "time": "18:15",
-   "players": 6,
+   "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6ac96b0e115c12b73a5a011b/details",
    "reg_letto": true,
    "bo_letto": true
@@ -782,7 +766,7 @@
    "bo": null,
    "date": "2027-01-09",
    "time": "14:00",
-   "players": 55,
+   "players": 57,
    "url": "https://play.limitlesstcg.com/tournament/6afa0602ee43ef7891475a12/details",
    "reg_letto": true
   },
@@ -814,7 +798,7 @@
    "bo": "Bo3",
    "date": "2027-01-09",
    "time": "18:00",
-   "players": 10,
+   "players": 11,
    "url": "https://play.limitlesstcg.com/tournament/6b1fd2d30b0fde77631ddbbd/details",
    "reg_letto": true
   },
