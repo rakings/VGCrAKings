@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-30T10:33:21+00:00",
+ "updated": "2026-12-30T12:51:55+00:00",
  "events": [
-  {
-   "name": "IV Clash - $$$ for Indonesian participant",
-   "org": "",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": true,
-   "prize": "$$",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-30",
-   "time": "04:00",
-   "players": 37,
-   "url": "https://play.limitlesstcg.com/tournament/6b2eb3d005a20e299439a7bb/details",
-   "bo_letto": true
-  },
   {
    "name": "2026 Last Tour! 🎆 - 40€ Amazon Gift Card to 1st",
    "org": "TenkiPK",
@@ -61,7 +45,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "19:00",
-   "players": 106,
+   "players": 115,
    "url": "https://play.limitlesstcg.com/tournament/6afff41de0b5cca158bb96d2/details",
    "reg_letto": true
   },
@@ -109,7 +93,7 @@
    "bo": "Bo3",
    "date": "2026-12-31",
    "time": "00:00",
-   "players": 40,
+   "players": 41,
    "url": "https://play.limitlesstcg.com/tournament/6b254679d5f70d6bd1a1b48a/details",
    "reg_letto": true
   },
@@ -141,7 +125,7 @@
    "bo": "Bo3",
    "date": "2026-12-31",
    "time": "02:00",
-   "players": 20,
+   "players": 21,
    "url": "https://play.limitlesstcg.com/tournament/6b32e89805a20e299439d913/details",
    "reg_letto": true
   },
@@ -157,7 +141,7 @@
    "bo": null,
    "date": "2026-12-31",
    "time": "18:00",
-   "players": 3,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b265a9a688eccc4e903d39a/details",
    "reg_letto": true
   },
@@ -269,7 +253,7 @@
    "bo": "Bo3",
    "date": "2027-01-01",
    "time": "20:00",
-   "players": 3,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b30fe6c1778cf2281e840a4/details",
    "reg_letto": true
   },
@@ -397,7 +381,7 @@
    "bo": "Bo3",
    "date": "2027-01-03",
    "time": "00:00",
-   "players": 3,
+   "players": 2,
    "url": "https://play.limitlesstcg.com/tournament/6b312c2b1778cf2281e84296/details",
    "reg_letto": true
   },
@@ -541,7 +525,7 @@
    "bo": "Bo3",
    "date": "2027-01-04",
    "time": "04:30",
-   "players": 29,
+   "players": 31,
    "url": "https://play.limitlesstcg.com/tournament/6b30d60605a20e299439be94/details",
    "reg_letto": true
   },
