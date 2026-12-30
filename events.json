@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:33:11+00:00",
+ "updated": "2026-12-30T05:32:52+00:00",
  "events": [
   {
    "name": "VGC UmbreNews 29.12.2026 #46 - Champion",
@@ -19,7 +19,7 @@
   },
   {
    "name": "HeroicTitan’s VGC Battle Arena",
-   "org": "The PokeKitchen Battle Series",
+   "org": "",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
@@ -31,27 +31,11 @@
    "time": "02:00",
    "players": 8,
    "url": "https://play.limitlesstcg.com/tournament/6b32fc0f1778cf2281e85a66/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Tuesday Throwdowns #7",
-   "org": "The #1 Fanatics",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-30",
-   "time": "01:30",
-   "players": 56,
-   "url": "https://play.limitlesstcg.com/tournament/6b2edc2805a20e299439a983/details",
-   "reg_letto": true
+   "bo_letto": true
   },
   {
    "name": "Texas Tossup #2 [Texas USPA Tryout]",
-   "org": "SyncTours",
+   "org": "",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
@@ -63,6 +47,22 @@
    "time": "01:00",
    "players": 13,
    "url": "https://play.limitlesstcg.com/tournament/6b316b1505a20e299439c646/details",
+   "bo_letto": true
+  },
+  {
+   "name": "˗ˋˏ❤︎ˎˊ˗ Pomelo Late Night Practice",
+   "org": "Pomelo",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2026-12-30",
+   "time": "05:00",
+   "players": 5,
+   "url": "https://play.limitlesstcg.com/tournament/6b3467661778cf2281e86b73/details",
    "reg_letto": true
   },
   {
@@ -82,8 +82,8 @@
    "reg_letto": true
   },
   {
-   "name": "˗ˋˏ❤︎ˎˊ˗ Pomelo Late Night Practice",
-   "org": "Pomelo",
+   "name": "Tuesday Throwdowns #7",
+   "org": "The #1 Fanatics",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
@@ -92,9 +92,9 @@
    "reg": "M-D",
    "bo": "Bo3",
    "date": "2026-12-30",
-   "time": "05:00",
-   "players": 5,
-   "url": "https://play.limitlesstcg.com/tournament/6b3467661778cf2281e86b73/details",
+   "time": "01:30",
+   "players": 56,
+   "url": "https://play.limitlesstcg.com/tournament/6b2edc2805a20e299439a983/details",
    "reg_letto": true
   },
   {
@@ -109,7 +109,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "10:00",
-   "players": 198,
+   "players": 210,
    "url": "https://play.limitlesstcg.com/tournament/6b1eaffc0b0fde77631dd0bc/details",
    "reg_letto": true
   },
@@ -125,7 +125,7 @@
    "bo": "Bo3",
    "date": "2026-12-30",
    "time": "19:00",
-   "players": 95,
+   "players": 99,
    "url": "https://play.limitlesstcg.com/tournament/6afff41de0b5cca158bb96d2/details",
    "reg_letto": true
   },
@@ -157,7 +157,7 @@
    "bo": "Bo3",
    "date": "2026-12-31",
    "time": "00:00",
-   "players": 28,
+   "players": 36,
    "url": "https://play.limitlesstcg.com/tournament/6b254679d5f70d6bd1a1b48a/details",
    "reg_letto": true
   },
@@ -205,7 +205,7 @@
    "bo": "Bo3",
    "date": "2026-12-31",
    "time": "02:00",
-   "players": 15,
+   "players": 16,
    "url": "https://play.limitlesstcg.com/tournament/6b32e89805a20e299439d913/details",
    "reg_letto": true
   },
@@ -349,7 +349,7 @@
    "bo": "Bo3",
    "date": "2027-01-02",
    "time": "00:00",
-   "players": 36,
+   "players": 39,
    "url": "https://play.limitlesstcg.com/tournament/6b2f6ca61778cf2281e83189/details",
    "reg_letto": true
   },
@@ -445,7 +445,7 @@
    "bo": "Bo3",
    "date": "2027-01-03",
    "time": "00:00",
-   "players": 42,
+   "players": 44,
    "url": "https://play.limitlesstcg.com/tournament/6b28943ad5f70d6bd1a1d8be/details",
    "reg_letto": true
   },
@@ -509,7 +509,7 @@
    "bo": null,
    "date": "2027-01-03",
    "time": "06:00",
-   "players": 94,
+   "players": 95,
    "url": "https://play.limitlesstcg.com/tournament/6b29fdedef9304f9b97ab46c/details",
    "reg_letto": true
   },
@@ -605,7 +605,7 @@
    "bo": "Bo3",
    "date": "2027-01-04",
    "time": "04:30",
-   "players": 24,
+   "players": 26,
    "url": "https://play.limitlesstcg.com/tournament/6b30d60605a20e299439be94/details",
    "reg_letto": true
   },
