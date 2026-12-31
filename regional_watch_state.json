@@ -597,7 +597,7 @@
     "2026-12-30T22:00:00+00:00"
    ],
    "sorpresa": 0,
-   "stato": ""
+   "stato": "open"
   },
   "2027-san-antonio-pokemon-regional-championships": {
    "name": "San Antonio Regional Championships",
@@ -606,12 +606,12 @@
     "2026-12-31T01:00:00+00:00"
    ],
    "sorpresa": 0,
-   "stato": ""
+   "stato": "open"
   }
  },
  "vr_controllo": {
   "ok": true,
-  "quando": "2026-12-31T15:21+00:00",
+  "quando": "2026-12-31T19:46+00:00",
   "pagine": 30,
   "senza_pagina": 2,
   "errori": 0,
