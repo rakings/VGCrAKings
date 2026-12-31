@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T02:32:45+00:00",
+ "updated": "2026-12-31T05:32:47+00:00",
  "events": [
   {
-   "name": "Hatterene Series Weekly #18 2027 - 7PM UTC - M-D",
+   "name": "VGC: Torneo Fin de Año Reg M-D Monotype",
    "org": "",
    "mode": "online",
    "type": "Torneo",
@@ -11,10 +11,10 @@
    "prize": "",
    "reg": "M-D",
    "bo": "Bo3",
-   "date": "2026-12-30",
-   "time": "20:00",
-   "players": 13,
-   "url": "https://play.limitlesstcg.com/tournament/6b0877caada8eea1c94d32e7/details",
+   "date": "2026-12-31",
+   "time": "00:40",
+   "players": 26,
+   "url": "https://play.limitlesstcg.com/tournament/6b32cd8605a20e299439d786/details",
    "bo_letto": true
   },
   {
@@ -27,10 +27,10 @@
    "prize": "",
    "reg": "M-D",
    "bo": "Bo3",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "time": "05:00",
-   "players": 5,
-   "url": "https://play.limitlesstcg.com/tournament/6b3467661778cf2281e86b73/details",
+   "players": null,
+   "url": "https://play.limitlesstcg.com/tournament/6b35c10605a20e299439fcc1/details",
    "reg_letto": true
   },
   {
@@ -63,22 +63,6 @@
    "time": "02:00",
    "players": 35,
    "url": "https://play.limitlesstcg.com/tournament/6b32e89805a20e299439d913/details",
-   "reg_letto": true
-  },
-  {
-   "name": "VGC: Torneo Fin de Año Reg M-D Monotype",
-   "org": "MI.Team",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-31",
-   "time": "00:40",
-   "players": 28,
-   "url": "https://play.limitlesstcg.com/tournament/6b32cd8605a20e299439d786/details",
    "reg_letto": true
   },
   {
@@ -125,7 +109,7 @@
    "bo": null,
    "date": "2026-12-31",
    "time": "19:00",
-   "players": 17,
+   "players": 22,
    "url": "https://play.limitlesstcg.com/tournament/6ae33a4422fd412b92a4f459/details",
    "reg_letto": true
   },
@@ -141,7 +125,7 @@
    "bo": "Bo3",
    "date": "2026-12-31",
    "time": "19:30",
-   "players": 10,
+   "players": 14,
    "url": "https://play.limitlesstcg.com/tournament/6b1be39b0b0fde77631db3ca/details",
    "reg_letto": true
   },
@@ -157,7 +141,7 @@
    "bo": null,
    "date": "2027-01-01",
    "time": "01:00",
-   "players": 25,
+   "players": 27,
    "url": "https://play.limitlesstcg.com/tournament/6ad8eea18a8383117e3f0bb6/details",
    "reg_letto": true
   },
@@ -189,7 +173,7 @@
    "bo": "Bo3",
    "date": "2027-01-01",
    "time": "17:00",
-   "players": 9,
+   "players": 10,
    "url": "https://play.limitlesstcg.com/tournament/6b32346005a20e299439ccbe/details",
    "reg_letto": true
   },
@@ -237,7 +221,7 @@
    "bo": "Bo3",
    "date": "2027-01-02",
    "time": "00:00",
-   "players": 67,
+   "players": 71,
    "url": "https://play.limitlesstcg.com/tournament/6b2f6ca61778cf2281e83189/details",
    "reg_letto": true
   },
@@ -269,23 +253,23 @@
    "bo": "Bo3",
    "date": "2027-01-02",
    "time": "15:00",
-   "players": 64,
+   "players": 65,
    "url": "https://play.limitlesstcg.com/tournament/6b0e2882ada8eea1c94d69db/details",
    "reg_letto": true
   },
   {
-   "name": "Mask Festival Arena #1 REG - MD",
+   "name": "🏆Prize: $10 Mask Festival Arena #1 Reg - MD 🏆",
    "org": "FS - PedroSlz",
    "mode": "online",
    "type": "Torneo",
    "fee": null,
-   "cash": null,
-   "prize": "",
+   "cash": true,
+   "prize": "$10",
    "reg": "M-D",
    "bo": "Bo1",
    "date": "2027-01-02",
    "time": "17:00",
-   "players": 4,
+   "players": 6,
    "url": "https://play.limitlesstcg.com/tournament/6b3585741778cf2281e8784f/details",
    "reg_letto": true
   },
@@ -349,7 +333,7 @@
    "bo": "Bo3",
    "date": "2027-01-03",
    "time": "00:00",
-   "players": 53,
+   "players": 52,
    "url": "https://play.limitlesstcg.com/tournament/6b28943ad5f70d6bd1a1d8be/details",
    "reg_letto": true
   },
@@ -413,7 +397,7 @@
    "bo": null,
    "date": "2027-01-03",
    "time": "06:00",
-   "players": 102,
+   "players": 103,
    "url": "https://play.limitlesstcg.com/tournament/6b29fdedef9304f9b97ab46c/details",
    "reg_letto": true
   },
@@ -434,6 +418,22 @@
    "reg_letto": true
   },
   {
+   "name": "Sunday Showdown #12",
+   "org": "BoTS PTCG Pocket",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo1",
+   "date": "2027-01-03",
+   "time": "14:30",
+   "players": 5,
+   "url": "https://play.limitlesstcg.com/tournament/6b35dc171778cf2281e87d25/details",
+   "reg_letto": true
+  },
+  {
    "name": "VGC Trainer School; champions M/D #4",
    "org": "VGC Trainers School",
    "mode": "online",
@@ -445,7 +445,7 @@
    "bo": "Bo3",
    "date": "2027-01-03",
    "time": "17:00",
-   "players": 2,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b340d2b05a20e299439e7ac/details",
    "reg_letto": true
   },
@@ -461,7 +461,7 @@
    "bo": "Bo3",
    "date": "2027-01-03",
    "time": "18:00",
-   "players": 8,
+   "players": 10,
    "url": "https://play.limitlesstcg.com/tournament/6b3588ee05a20e299439fa04/details",
    "reg_letto": true
   },
@@ -782,7 +782,7 @@
    "bo": null,
    "date": "2027-01-09",
    "time": "14:00",
-   "players": 62,
+   "players": 63,
    "url": "https://play.limitlesstcg.com/tournament/6afa0602ee43ef7891475a12/details",
    "reg_letto": true
   },
