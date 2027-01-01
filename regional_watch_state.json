@@ -243,12 +243,12 @@
   "2027-santiago-pokemon-regional-championships": {
    "name": "Santiago Regional Championships",
    "link": "https://rk9.gg/event/pokemon-santiago-2027",
-   "opens": "2026-12-30T22:00:00+00:00"
+   "opens": "2027-12-30T22:00:00+00:00"
   },
   "2027-san-antonio-pokemon-regional-championships": {
    "name": "San Antonio Regional Championships",
    "link": "https://rk9.gg/event/pokemon-san-antonio-2027",
-   "opens": "2026-12-31T01:00:00+00:00"
+   "opens": "2027-12-31T01:00:00+00:00"
   }
  },
  "vr": {
@@ -611,7 +611,7 @@
  },
  "vr_controllo": {
   "ok": true,
-  "quando": "2026-12-31T22:36+00:00",
+  "quando": "2027-01-01T01:31+00:00",
   "pagine": 30,
   "senza_pagina": 2,
   "errori": 0,
