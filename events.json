@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:33:05+00:00",
+ "updated": "2027-01-01T15:33:00+00:00",
  "events": [
   {
    "name": "Rumbo a Merida - Especial de fin de año -",
@@ -61,7 +61,7 @@
    "bo": "Bo3",
    "date": "2027-01-01",
    "time": "18:00",
-   "players": 56,
+   "players": 71,
    "url": "https://play.limitlesstcg.com/tournament/6b32346005a20e299439ccbe/details",
    "reg_letto": true
   },
@@ -77,7 +77,7 @@
    "bo": "Bo3",
    "date": "2027-01-01",
    "time": "20:00",
-   "players": 11,
+   "players": 13,
    "url": "https://play.limitlesstcg.com/tournament/6b30fe6c1778cf2281e840a4/details",
    "reg_letto": true
   },
@@ -109,7 +109,7 @@
    "bo": "Bo3",
    "date": "2027-01-01",
    "time": "22:00",
-   "players": 1,
+   "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6b3755311778cf2281e889ca/details",
    "reg_letto": true
   },
@@ -125,7 +125,7 @@
    "bo": "Bo3",
    "date": "2027-01-02",
    "time": "00:00",
-   "players": 135,
+   "players": 149,
    "url": "https://play.limitlesstcg.com/tournament/6b2f6ca61778cf2281e83189/details",
    "reg_letto": true
   },
@@ -141,7 +141,7 @@
    "bo": "Bo3",
    "date": "2027-01-02",
    "time": "10:00",
-   "players": 9,
+   "players": 10,
    "url": "https://play.limitlesstcg.com/tournament/6b312b0705a20e299439c235/details",
    "reg_letto": true
   },
@@ -189,7 +189,7 @@
    "bo": "Bo3",
    "date": "2027-01-02",
    "time": "15:00",
-   "players": 70,
+   "players": 69,
    "url": "https://play.limitlesstcg.com/tournament/6b0e2882ada8eea1c94d69db/details",
    "reg_letto": true
   },
@@ -269,7 +269,7 @@
    "bo": "Bo3",
    "date": "2027-01-03",
    "time": "00:00",
-   "players": 59,
+   "players": 60,
    "url": "https://play.limitlesstcg.com/tournament/6b28943ad5f70d6bd1a1d8be/details",
    "reg_letto": true
   },
@@ -285,7 +285,7 @@
    "bo": "Bo3",
    "date": "2027-01-03",
    "time": "01:00",
-   "players": 22,
+   "players": 23,
    "url": "https://play.limitlesstcg.com/tournament/6b2a039b5f0cd3586df60e60/details",
    "reg_letto": true
   },
@@ -317,7 +317,7 @@
    "bo": null,
    "date": "2027-01-03",
    "time": "06:00",
-   "players": 118,
+   "players": 120,
    "url": "https://play.limitlesstcg.com/tournament/6b29fdedef9304f9b97ab46c/details",
    "reg_letto": true
   },
@@ -349,7 +349,7 @@
    "bo": "Bo1",
    "date": "2027-01-03",
    "time": "14:30",
-   "players": 13,
+   "players": 14,
    "url": "https://play.limitlesstcg.com/tournament/6b35dc171778cf2281e87d25/details",
    "reg_letto": true
   },
@@ -365,7 +365,7 @@
    "bo": "Bo3",
    "date": "2027-01-03",
    "time": "17:00",
-   "players": 5,
+   "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6b340d2b05a20e299439e7ac/details",
    "reg_letto": true
   },
@@ -381,7 +381,7 @@
    "bo": "Bo3",
    "date": "2027-01-03",
    "time": "18:00",
-   "players": 28,
+   "players": 29,
    "url": "https://play.limitlesstcg.com/tournament/6b3588ee05a20e299439fa04/details",
    "reg_letto": true
   },
@@ -589,7 +589,7 @@
    "bo": "Bo3",
    "date": "2027-01-06",
    "time": "19:00",
-   "players": 11,
+   "players": 12,
    "url": "https://play.limitlesstcg.com/tournament/6b34f63305a20e299439f24b/details",
    "reg_letto": true
   },
@@ -878,7 +878,7 @@
    "bo": "Bo3",
    "date": "2027-01-13",
    "time": "19:00",
-   "players": 2,
+   "players": 3,
    "url": "https://play.limitlesstcg.com/tournament/6b34f71105a20e299439f25b/details",
    "reg_letto": true
   },
@@ -1079,7 +1079,7 @@
    "bo": "Bo3",
    "date": "2027-01-20",
    "time": "19:00",
-   "players": 2,
+   "players": 3,
    "url": "https://play.limitlesstcg.com/tournament/6b34f77c05a20e299439f260/details",
    "reg_letto": true
   },
@@ -1236,7 +1236,7 @@
    "bo": "Bo3",
    "date": "2027-01-27",
    "time": "19:00",
-   "players": 2,
+   "players": 3,
    "url": "https://play.limitlesstcg.com/tournament/6b34f7cf05a20e299439f272/details",
    "reg_letto": true
   },
