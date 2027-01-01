@@ -1,54 +1,6 @@
 {
- "updated": "2026-12-31T23:32:55+00:00",
+ "updated": "2027-01-01T02:32:53+00:00",
  "events": [
-  {
-   "name": "London Corviknights VGC Weekly Tour 27!",
-   "org": "",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-31",
-   "time": "19:30",
-   "players": 31,
-   "url": "https://play.limitlesstcg.com/tournament/6b1be39b0b0fde77631db3ca/details",
-   "bo_letto": true
-  },
-  {
-   "name": "💥 Professor Kai's New Years Tour💥",
-   "org": "ProfessorKai’s Tournaments",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-C",
-   "bo": null,
-   "date": "2026-12-31",
-   "time": "19:00",
-   "players": 54,
-   "url": "https://play.limitlesstcg.com/tournament/6ae33a4422fd412b92a4f459/details",
-   "reg_letto": true
-  },
-  {
-   "name": "˗ˋˏ❤︎ˎˊ˗ Pomelo Late Night Practice",
-   "org": "Pomelo",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2026-12-31",
-   "time": "05:00",
-   "players": null,
-   "url": "https://play.limitlesstcg.com/tournament/6b35c10605a20e299439fcc1/details",
-   "reg_letto": true
-  },
   {
    "name": "Rumbo a Merida - Especial de fin de año -",
    "org": "Sucker Punch",
@@ -93,7 +45,7 @@
    "bo": "Bo3",
    "date": "2027-01-01",
    "time": "13:00",
-   "players": 24,
+   "players": 25,
    "url": "https://play.limitlesstcg.com/tournament/6b2ea71005a20e299439a756/details",
    "reg_letto": true
   },
@@ -109,24 +61,8 @@
    "bo": "Bo3",
    "date": "2027-01-01",
    "time": "18:00",
-   "players": 31,
+   "players": 34,
    "url": "https://play.limitlesstcg.com/tournament/6b32346005a20e299439ccbe/details",
-   "reg_letto": true
-  },
-  {
-   "name": "Battle Buffet's New Year Treat",
-   "org": "Battle Buffet VGC",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2027-01-01",
-   "time": "20:00",
-   "players": 9,
-   "url": "https://play.limitlesstcg.com/tournament/6b30fe6c1778cf2281e840a4/details",
    "reg_letto": true
   },
   {
@@ -146,6 +82,22 @@
    "reg_letto": true
   },
   {
+   "name": "Battle Buffet's New Year Treat",
+   "org": "Battle Buffet VGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2027-01-01",
+   "time": "20:00",
+   "players": 11,
+   "url": "https://play.limitlesstcg.com/tournament/6b30fe6c1778cf2281e840a4/details",
+   "reg_letto": true
+  },
+  {
    "name": "Friday Fight Night 88! $50 Prize & Team Report M-D",
    "org": "Team Rainbow Gaming",
    "mode": "online",
@@ -157,7 +109,7 @@
    "bo": "Bo3",
    "date": "2027-01-02",
    "time": "00:00",
-   "players": 103,
+   "players": 110,
    "url": "https://play.limitlesstcg.com/tournament/6b2f6ca61778cf2281e83189/details",
    "reg_letto": true
   },
@@ -221,7 +173,7 @@
    "bo": "Bo3",
    "date": "2027-01-02",
    "time": "15:00",
-   "players": 68,
+   "players": 69,
    "url": "https://play.limitlesstcg.com/tournament/6b0e2882ada8eea1c94d69db/details",
    "reg_letto": true
   },
@@ -285,7 +237,7 @@
    "bo": "Bo3",
    "date": "2027-01-02",
    "time": "22:00",
-   "players": 3,
+   "players": 4,
    "url": "https://play.limitlesstcg.com/tournament/6b330a9a05a20e299439db32/details",
    "reg_letto": true
   },
@@ -301,24 +253,8 @@
    "bo": "Bo3",
    "date": "2027-01-03",
    "time": "00:00",
-   "players": 57,
+   "players": 58,
    "url": "https://play.limitlesstcg.com/tournament/6b28943ad5f70d6bd1a1d8be/details",
-   "reg_letto": true
-  },
-  {
-   "name": "ValkrixVGC Champions League #15 |Shiny SwordsTrio|",
-   "org": "ValkrixVGC",
-   "mode": "online",
-   "type": "Torneo",
-   "fee": null,
-   "cash": null,
-   "prize": "",
-   "reg": "M-D",
-   "bo": "Bo3",
-   "date": "2027-01-03",
-   "time": "00:00",
-   "players": 4,
-   "url": "https://play.limitlesstcg.com/tournament/6b312c2b1778cf2281e84296/details",
    "reg_letto": true
   },
   {
@@ -333,7 +269,7 @@
    "bo": "Bo3",
    "date": "2027-01-03",
    "time": "01:00",
-   "players": 18,
+   "players": 19,
    "url": "https://play.limitlesstcg.com/tournament/6b2a039b5f0cd3586df60e60/details",
    "reg_letto": true
   },
@@ -429,7 +365,7 @@
    "bo": "Bo3",
    "date": "2027-01-03",
    "time": "18:00",
-   "players": 22,
+   "players": 23,
    "url": "https://play.limitlesstcg.com/tournament/6b3588ee05a20e299439fa04/details",
    "reg_letto": true
   },
@@ -477,7 +413,7 @@
    "bo": "Bo3",
    "date": "2027-01-04",
    "time": "03:00",
-   "players": 4,
+   "players": 5,
    "url": "https://play.limitlesstcg.com/tournament/6b32203e1778cf2281e84df7/details",
    "reg_letto": true
   },
@@ -766,7 +702,7 @@
    "bo": null,
    "date": "2027-01-09",
    "time": "14:00",
-   "players": 63,
+   "players": 62,
    "url": "https://play.limitlesstcg.com/tournament/6afa0602ee43ef7891475a12/details",
    "reg_letto": true
   },
@@ -848,6 +784,22 @@
    "time": "11:00",
    "players": 7,
    "url": "https://play.limitlesstcg.com/tournament/6b169b5110f9412be58b7bb3/details",
+   "reg_letto": true
+  },
+  {
+   "name": "ValkrixVGC Champions League #15 |Shiny SwordsTrio|",
+   "org": "ValkrixVGC",
+   "mode": "online",
+   "type": "Torneo",
+   "fee": null,
+   "cash": null,
+   "prize": "",
+   "reg": "M-D",
+   "bo": "Bo3",
+   "date": "2027-01-10",
+   "time": "13:00",
+   "players": 4,
+   "url": "https://play.limitlesstcg.com/tournament/6b312c2b1778cf2281e84296/details",
    "reg_letto": true
   },
   {
@@ -942,7 +894,7 @@
    "bo": "Bo3",
    "date": "2027-01-14",
    "time": "00:00",
-   "players": 0,
+   "players": 1,
    "url": "https://play.limitlesstcg.com/tournament/6b36850905a20e29943a02a1/details",
    "reg_letto": true
   },
@@ -1351,7 +1303,7 @@
    "bo": null,
    "date": "2027-01-30",
    "time": "17:00",
-   "players": 272,
+   "players": 273,
    "url": "https://play.limitlesstcg.com/tournament/6a9efb1ca4272c53be649eb3/details",
    "reg_letto": true
   },
@@ -1718,7 +1670,7 @@
    "time": null,
    "where": "Santiago, Cile",
    "url": "https://serebii.net/playpokemon/2027/santiagoregionalchampionships.shtml",
-   "opensAt": "2026-12-30T22:00:00Z",
+   "opensAt": "2027-12-30T22:00:00Z",
    "signup": "https://rk9.gg/tournament/ST002-vYwqSlddyo5IXF",
    "signupLabel": "Iscriviti su RK9",
    "signupAuto": true,
